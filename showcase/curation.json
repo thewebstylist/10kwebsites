@@ -728,5 +728,70 @@
       "Editorial Type"
     ],
     "page": "WildCargoPetsindex.html"
+  },
+  "subhue": {
+    "name": "SUBHUE One",
+    "kind": "Concept Brand",
+    "blurb": "A fictional sculptural wireless speaker. Scroll and a single bass hit launches eight colors of paint from its woofer.",
+    "industry": [
+      "Products",
+      "Tech"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "WebGL / 3D",
+      "Smooth Scroll"
+    ],
+    "feature": true
+  },
+  "shackwhipper": {
+    "name": "SHACK WHIPPER",
+    "kind": "Concept",
+    "blurb": "An original AI-native sitcom concept. Big charm, questionable timing and a complete Santa Monica sitcom world built for its close-up.",
+    "industry": [
+      "Film & TV",
+      "Entertainment"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Bold Type"
+    ]
+  },
+  "riveroforangeproductions": {
+    "name": "River of Orange Productions",
+    "kind": "Redesign",
+    "blurb": "A publishing house launching its latest graphic novel, Sweet Raven, with comic-book drama and art that leaps off the page.",
+    "industry": [
+      "Artist",
+      "Entertainment"
+    ],
+    "style": [
+      "Parallax",
+      "Bold Type"
+    ]
+  },
+  "room": {
+    "name": "Room",
+    "kind": "Product Prototype",
+    "blurb": "Make a little more room. A calm personal organization and decluttering companion, designed to feel like exhaling.",
+    "industry": [
+      "Tech"
+    ],
+    "style": [
+      "Interactive App"
+    ]
+  },
+  "russellsdemosite": {
+    "name": "Russell's",
+    "kind": "Pitch",
+    "blurb": "Pie, coffee and a booth with your name on it. An Old Pasadena diner and pie shop since 1930, served with warm nostalgia.",
+    "industry": [
+      "Restaurant",
+      "Food & Drink"
+    ],
+    "style": [
+      "Parallax",
+      "Editorial Type"
+    ]
   }
 }
