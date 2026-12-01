@@ -177,6 +177,40 @@
       "video": "media/gourmetcobblerfactory.mp4"
     },
     {
+      "slug": "russellsdemosite",
+      "name": "Russell's",
+      "kind": "Pitch",
+      "blurb": "Pie, coffee and a booth with your name on it. An Old Pasadena diner and pie shop since 1930, served with warm nostalgia.",
+      "industry": [
+        "Restaurant",
+        "Food & Drink"
+      ],
+      "style": [
+        "Parallax",
+        "Editorial Type"
+      ],
+      "date": "2026-11-05",
+      "poster": "media/russellsdemosite.webp",
+      "video": "media/russellsdemosite.mp4"
+    },
+    {
+      "slug": "unionstreetfrenchcafe",
+      "name": "Union Street French Café",
+      "kind": "Redesign",
+      "blurb": "Bonjour, Old Town. A French café and bakery on East Union Street, with buttery video and the easy charm of a Paris corner spot.",
+      "industry": [
+        "Restaurant",
+        "Food & Drink"
+      ],
+      "style": [
+        "Video Hero",
+        "Editorial Type"
+      ],
+      "date": "2026-11-05",
+      "poster": "media/unionstreetfrenchcafe.webp",
+      "video": "media/unionstreetfrenchcafe.mp4"
+    },
+    {
       "slug": "aadap2027",
       "name": "AADAP",
       "kind": "Redesign",
@@ -276,6 +310,23 @@
       "date": "2026-10-09",
       "poster": "media/ghazianlaw.webp",
       "video": "media/ghazianlaw.mp4"
+    },
+    {
+      "slug": "trishandmark",
+      "name": "Trish & Mark",
+      "kind": "Redesign",
+      "blurb": "Partners, speakers and authors with a hope-filled message: it's never too late for love, purpose and connection. Told in warm, scroll-scrubbed film.",
+      "industry": [
+        "Education",
+        "Artist"
+      ],
+      "style": [
+        "Scroll-Scrub Video",
+        "Parallax"
+      ],
+      "date": "2026-10-07",
+      "poster": "media/trishandmark.webp",
+      "video": "media/trishandmark.mp4"
     },
     {
       "slug": "pinkladycreamery",
@@ -835,6 +886,42 @@
       "date": "2026-05-22",
       "poster": "media/neonfranks.webp",
       "video": "media/neonfranks.mp4"
+    },
+    {
+      "slug": "videolistingsai",
+      "name": "VideoListings.Ai",
+      "kind": "Concept Brand",
+      "blurb": "From static to cinematic: a service that turns real estate listing photos into AI-assisted property films.",
+      "industry": [
+        "Real Estate",
+        "Tech"
+      ],
+      "style": [
+        "Video Hero",
+        "Parallax"
+      ],
+      "date": "2026-05-10",
+      "poster": "media/videolistingsai.webp",
+      "video": "media/videolistingsai.mp4"
+    },
+    {
+      "slug": "yachtclub",
+      "name": "Newport Royal Yacht Club",
+      "kind": "Concept Brand",
+      "blurb": "Where the finest traditions of seamanship meet the open sea. Est. 1892 in Newport, Rhode Island, and scrolled like a regatta.",
+      "industry": [
+        "Travel & Luxury",
+        "Hospitality"
+      ],
+      "style": [
+        "GSAP ScrollTrigger",
+        "Smooth Scroll",
+        "Scroll-Scrub Video"
+      ],
+      "feature": true,
+      "date": "2026-04-15",
+      "poster": "media/yachtclub.webp",
+      "video": "media/yachtclub.mp4"
     },
     {
       "slug": "ilanrubin",
