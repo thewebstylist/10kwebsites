@@ -110,6 +110,23 @@
       "video": "media/joannacassidy2027.mp4"
     },
     {
+      "slug": "sterlingestates",
+      "name": "Sterling Estates",
+      "kind": "Concept Brand",
+      "blurb": "Oceanfront and ocean-view homes from Corona del Mar to Dana Point, presented like a Laguna Beach gallery opening.",
+      "industry": [
+        "Real Estate",
+        "Travel & Luxury"
+      ],
+      "style": [
+        "Editorial Type",
+        "Parallax"
+      ],
+      "date": "2026-11-06",
+      "poster": "media/sterlingestates.webp",
+      "video": "media/sterlingestates.mp4"
+    },
+    {
       "slug": "gourmetcobblerfactory",
       "name": "The Gourmet Cobbler Factory",
       "kind": "Redesign",
@@ -293,6 +310,305 @@
       "date": "2026-09-09",
       "poster": "media/allaboutthecinnamon.webp",
       "video": "media/allaboutthecinnamon.mp4"
+    },
+    {
+      "slug": "heliabeauty",
+      "name": "Helia",
+      "kind": "Pitch",
+      "blurb": "Consultation-led skin and aesthetic medicine in a six-room Pasadena Craftsman. Calm, clinical and quietly luxurious.",
+      "industry": [
+        "Beauty",
+        "Healthcare"
+      ],
+      "style": [
+        "Scroll-Scrub Video",
+        "Canvas Animation"
+      ],
+      "date": "2026-08-24",
+      "poster": "media/heliabeauty.webp",
+      "video": "media/heliabeauty.mp4"
+    },
+    {
+      "slug": "ply-spacial-workspace",
+      "name": "PLY Spatial Workspace",
+      "kind": "Product Prototype",
+      "blurb": "An interactive demo of PLY, a collaborative spatial workspace you can actually click around in.",
+      "industry": [
+        "Tech"
+      ],
+      "style": [
+        "Interactive App"
+      ],
+      "date": "2026-08-23",
+      "poster": "media/ply-spacial-workspace.webp",
+      "video": null
+    },
+    {
+      "slug": "luxuryprivateairport",
+      "name": "Morrow",
+      "kind": "Concept Brand",
+      "blurb": "A more pleasurable future of flight. A cinematic private-aviation concept for Santa Monica.",
+      "industry": [
+        "Travel & Luxury"
+      ],
+      "style": [
+        "Scroll-Scrub Video",
+        "Canvas Animation",
+        "Video Hero"
+      ],
+      "date": "2026-08-23",
+      "poster": "media/luxuryprivateairport.webp",
+      "video": "media/luxuryprivateairport.mp4"
+    },
+    {
+      "slug": "northform",
+      "name": "NORTH/FORM",
+      "kind": "Concept Brand",
+      "blurb": "An independent design studio building brand systems, motion and digital product. Swiss-precise type and silky scroll.",
+      "industry": [
+        "Creative Studio"
+      ],
+      "style": [
+        "GSAP ScrollTrigger",
+        "Smooth Scroll",
+        "Scroll-Scrub Video"
+      ],
+      "date": "2026-08-18",
+      "poster": "media/northform.webp",
+      "video": "media/northform.mp4"
+    },
+    {
+      "slug": "carwin-detailing-pasadena",
+      "name": "CarWin Auto Detailing",
+      "kind": "Pitch",
+      "blurb": "Patient, meticulous auto detailing in Pasadena, sold with glossy close-ups and a showroom finish.",
+      "industry": [
+        "Automotive"
+      ],
+      "style": [
+        "Video Hero",
+        "Parallax"
+      ],
+      "date": "2026-08-16",
+      "poster": "media/carwin-detailing-pasadena.webp",
+      "video": "media/carwin-detailing-pasadena.mp4"
+    },
+    {
+      "slug": "nayavoss",
+      "name": "Naya Voss",
+      "kind": "Concept Brand",
+      "blurb": "Live above the noise. A recording artist's world of records and rooftop tour dates, wrapped in WebGL atmosphere.",
+      "industry": [
+        "Music",
+        "Artist"
+      ],
+      "style": [
+        "WebGL / 3D",
+        "Scroll-Scrub Video",
+        "Smooth Scroll"
+      ],
+      "feature": true,
+      "date": "2026-08-14",
+      "poster": "media/nayavoss.webp",
+      "video": "media/nayavoss.mp4"
+    },
+    {
+      "slug": "sophiechoice",
+      "name": "Sophie Choice",
+      "kind": "Concept Brand",
+      "blurb": "Actress, model, activist and a Sterling Creations original. Make yours: a personality-first site with cinematic video at its core.",
+      "industry": [
+        "Film & TV",
+        "Artist"
+      ],
+      "style": [
+        "Video Hero"
+      ],
+      "date": "2026-08-10",
+      "poster": "media/sophiechoice.webp",
+      "video": null
+    },
+    {
+      "slug": "nowthatsawrap-2",
+      "name": "Now That's a Wrap!",
+      "kind": "Concept Brand",
+      "blurb": "Healthy, fresh, to go. A modern Los Angeles wrap concept with scroll-scrubbed food shots that build the order as you go.",
+      "industry": [
+        "Restaurant"
+      ],
+      "style": [
+        "Scroll-Scrub Video",
+        "GSAP ScrollTrigger"
+      ],
+      "date": "2026-08-07",
+      "poster": "media/nowthatsawrap-2.webp",
+      "video": "media/nowthatsawrap-2.mp4"
+    },
+    {
+      "slug": "lavisualstudio",
+      "name": "La Visual Studios",
+      "kind": "Redesign",
+      "blurb": "Love your hood. Independent Los Angeles streetwear for the next generation of creatives.",
+      "industry": [
+        "Fashion"
+      ],
+      "style": [
+        "Video Hero",
+        "Parallax"
+      ],
+      "date": "2026-08-07",
+      "poster": "media/lavisualstudio.webp",
+      "video": "media/lavisualstudio.mp4"
+    },
+    {
+      "slug": "mariaquinonez",
+      "name": "Maria L. Quinonez",
+      "kind": "Redesign",
+      "blurb": "Mobile notary services across Southern California in English and Spanish, made clear, warm and easy to book.",
+      "industry": [
+        "Local Services"
+      ],
+      "style": [
+        "Parallax"
+      ],
+      "date": "2026-07-12",
+      "poster": "media/mariaquinonez.webp",
+      "video": "media/mariaquinonez.mp4"
+    },
+    {
+      "slug": "fable-showcase",
+      "name": "FABLE x25",
+      "kind": "Experiment",
+      "blurb": "Twenty-five fundamentally different websites with zero images. Every visual is generated in code.",
+      "industry": [
+        "Tech",
+        "Creative Studio"
+      ],
+      "style": [
+        "WebGL / 3D",
+        "Canvas Animation"
+      ],
+      "date": "2026-07-09",
+      "poster": "media/fable-showcase.webp",
+      "video": "media/fable-showcase.mp4"
+    },
+    {
+      "slug": "porsche911",
+      "name": "Porsche 911 Cabriolet",
+      "kind": "Concept",
+      "blurb": "The 911 Carrera GTS Cabriolet from every angle. Scroll to drive through the film, the stills and the specs.",
+      "industry": [
+        "Automotive"
+      ],
+      "style": [
+        "Scroll-Scrub Video",
+        "Canvas Animation"
+      ],
+      "feature": true,
+      "date": "2026-07-07",
+      "poster": "media/porsche911.webp",
+      "video": "media/porsche911.mp4"
+    },
+    {
+      "slug": "nocturne",
+      "name": "NOCTÚRNE",
+      "kind": "Concept Brand",
+      "blurb": "A Paris maison de parfum with a single extrait, worn after midnight. Velvet darkness and a slow, perfumed scroll.",
+      "industry": [
+        "Beauty",
+        "Travel & Luxury"
+      ],
+      "style": [
+        "GSAP ScrollTrigger",
+        "Smooth Scroll",
+        "Scroll-Scrub Video"
+      ],
+      "date": "2026-07-05",
+      "poster": "media/nocturne.webp",
+      "video": "media/nocturne.mp4"
+    },
+    {
+      "slug": "atlas-brut",
+      "name": "ATLAS BRUT",
+      "kind": "Concept Brand",
+      "blurb": "A field guide to 20th-century concrete monuments, published as a numbered print edition of 500.",
+      "industry": [
+        "Architecture"
+      ],
+      "style": [
+        "GSAP ScrollTrigger",
+        "Smooth Scroll",
+        "Scroll-Scrub Video"
+      ],
+      "date": "2026-07-05",
+      "poster": "media/atlas-brut.webp",
+      "video": "media/atlas-brut.mp4"
+    },
+    {
+      "slug": "onyx",
+      "name": "ONYX Supply",
+      "kind": "Concept Brand",
+      "blurb": "The Midnight Drop: heavyweight hoodies, cargo pants and a chrome-accent puffer. Built heavy, cut clean.",
+      "industry": [
+        "Fashion"
+      ],
+      "style": [
+        "Scroll-Scrub Video",
+        "Video Hero"
+      ],
+      "date": "2026-07-03",
+      "poster": "media/onyx.webp",
+      "video": "media/onyx.mp4"
+    },
+    {
+      "slug": "abyssal",
+      "name": "ABYSSAL",
+      "kind": "Concept Brand",
+      "blurb": "Eight civilians a year, 3,800 meters down. A descent to the ocean floor aboard the submersible EREBUS, told in one long scroll.",
+      "industry": [
+        "Travel & Luxury"
+      ],
+      "style": [
+        "Scroll-Scrub Video",
+        "Canvas Animation"
+      ],
+      "feature": true,
+      "date": "2026-07-03",
+      "poster": "media/abyssal.webp",
+      "video": "media/abyssal.mp4"
+    },
+    {
+      "slug": "offbookacting2026",
+      "name": "Off Book Acting",
+      "kind": "Redesign",
+      "blurb": "A 2026 sales page for Off Book Acting's Story First 90-day intensive, built to convert working actors.",
+      "industry": [
+        "Film & TV",
+        "Education"
+      ],
+      "style": [
+        "Video Hero",
+        "Parallax"
+      ],
+      "date": "2026-06-19",
+      "poster": "media/offbookacting2026.webp",
+      "video": "media/offbookacting2026.mp4"
+    },
+    {
+      "slug": "myhairhelpersshopifywelcome",
+      "name": "My Hair Helpers",
+      "kind": "Redesign",
+      "blurb": "America's most trusted lice products, rebuilt as a friendly, family-first Shopify welcome page.",
+      "industry": [
+        "E-commerce",
+        "Healthcare"
+      ],
+      "style": [
+        "Parallax"
+      ],
+      "date": "2026-06-09",
+      "poster": "media/myhairhelpersshopifywelcome.webp",
+      "video": "media/myhairhelpersshopifywelcome.mp4"
     }
   ]
 }

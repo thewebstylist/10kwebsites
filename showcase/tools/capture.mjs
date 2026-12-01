@@ -14,6 +14,7 @@ const VW = 1440, VH = 900;          // desktop viewport
 const SETTLE_MS = 3500;             // let intro / hero animations play before the poster
 const SCROLL_MS = 7000;             // length of the scroll pass in the preview
 const HOLD_MS = 1200;               // hold on the hero before scrolling starts
+const SLOW = !!process.env.SLOW;    // longer limits for heavy WebGL pages
 fs.mkdirSync(OUT, { recursive: true });
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -22,23 +23,34 @@ const ff = (args) => {
   if (r.status !== 0) throw new Error('ffmpeg failed: ' + args.join(' '));
 };
 
-async function captureOne(browser, slug) {
-  const url = `${BASE}/${encodeURIComponent(slug)}/index.html`;
+async function captureOne(browser, arg) {
+  // arg is a folder name, or folder@page-path when the homepage isn't index.html
+  const [slug, pagePath = 'index.html'] = arg.split('@');
+  const url = `${BASE}/${encodeURIComponent(slug)}/${pagePath.split('/').map(encodeURIComponent).join('/')}`;
   const ctx = await browser.newContext({ viewport: { width: VW, height: VH }, deviceScaleFactor: 1 });
   const page = await ctx.newPage();
   const result = { slug, url, ok: false };
   try {
-    const resp = await page.goto(url, { waitUntil: 'load', timeout: 45000 });
+    const resp = await page.goto(url, { waitUntil: 'load', timeout: SLOW ? 90000 : 45000 });
     result.status = resp?.status();
     if (!resp || resp.status() >= 400) throw new Error('HTTP ' + resp?.status());
     await page.waitForLoadState('networkidle', { timeout: 15000 }).catch(() => {});
+    // Wait out preloaders (frame-extraction loaders can take ~45s in this headless browser)
+    await page.waitForFunction(() => {
+      const els = [...document.querySelectorAll('#loader,#preloader,.loader,.preloader,#loading,.loading-screen,[data-loader]')];
+      return els.every((el) => {
+        const cs = getComputedStyle(el);
+        return el.classList.contains('done') || el.classList.contains('loaded') || el.classList.contains('hidden') ||
+          cs.display === 'none' || cs.visibility === 'hidden' || parseFloat(cs.opacity) < 0.05 || el.offsetHeight === 0;
+      });
+    }, null, { timeout: 75000, polling: 1000 }).catch(() => { result.loaderTimeout = true; });
     // Start any autoplay videos that headless blocked.
     await page.evaluate(() => document.querySelectorAll('video').forEach((v) => { v.muted = true; v.play?.().catch(() => {}); }));
     await sleep(SETTLE_MS);
 
     // Poster
     const png = path.join(os.tmpdir(), `${slug}-poster.png`);
-    await page.screenshot({ path: png });
+    await page.screenshot({ path: png, timeout: SLOW ? 90000 : 30000 });
     ff(['-i', png, '-vf', 'scale=1200:-1', '-c:v', 'libwebp', '-quality', '82', path.join(OUT, `${slug}.webp`)]);
 
     // Preview: CDP screencast while scrolling with real wheel events (works with Lenis / GSAP / custom scrollers)
@@ -74,7 +86,12 @@ async function captureOne(browser, slug) {
     await cdp.send('Page.stopScreencast');
     await sleep(200);
 
-    if (frames.length < 10) throw new Error('too few frames: ' + frames.length);
+    if (frames.length < 10) {
+      // static page (nothing moved): keep the poster, skip the video
+      fs.rmSync(frameDir, { recursive: true, force: true });
+      fs.rmSync(path.join(OUT, `${slug}.mp4`), { force: true });
+      return Object.assign(result, { ok: true, video: false, title: await page.title(), frames: frames.length });
+    }
     // concat list honoring real timestamps
     const list = frames.map((f, i) => {
       const next = frames[i + 1]?.t ?? f.t + 1 / 30;
@@ -109,7 +126,7 @@ for (const s of slugs) {
   // hard cap per site so one heavy page can't stall the whole run
   const r = await Promise.race([
     captureOne(browser, s),
-    sleep(120000).then(() => ({ slug: s, ok: false, error: 'timed out after 120s' })),
+    sleep(SLOW ? 300000 : 120000).then(() => ({ slug: s, ok: false, error: 'timed out' })),
   ]);
   console.log(JSON.stringify(r));
   results.push(r);
