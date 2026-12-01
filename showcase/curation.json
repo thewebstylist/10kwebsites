@@ -394,7 +394,8 @@
       "Scroll-Scrub Video",
       "Canvas Animation"
     ],
-    "feature": true
+    "feature": true,
+    "manual_media": true
   },
   "nocturne": {
     "name": "NOCTÚRNE",
@@ -717,7 +718,7 @@
   "wildcargopets": {
     "name": "Wild Cargo Pets & Supplies",
     "kind": "Redesign",
-    "blurb": "Palm Beach's premier home for pets and supplies, with coastal navy-and-cream elegance and video that brings the shop floor to life.",
+    "blurb": "For over fifty years, West Palm Beach's family-run home for reptiles, exotics, fish and farm, shown with editorial calm and close-up nature footage.",
     "industry": [
       "Products",
       "Local Services"

@@ -110,6 +110,42 @@
       "video": "media/joannacassidy2027.mp4"
     },
     {
+      "slug": "vincesauto",
+      "name": "Vince's Auto Service",
+      "kind": "Redesign",
+      "blurb": "Family-owned Pasadena auto repair since 1994, rebuilt with scroll-scrubbed shop footage and a free-estimate call to action that never gets lost.",
+      "industry": [
+        "Automotive",
+        "Local Services"
+      ],
+      "style": [
+        "Scroll-Scrub Video",
+        "GSAP ScrollTrigger",
+        "Canvas Animation"
+      ],
+      "date": "2026-11-16",
+      "poster": "media/vincesauto.webp",
+      "video": "media/vincesauto.mp4"
+    },
+    {
+      "slug": "specstacular",
+      "name": "Specstacular Fine Eyewear",
+      "kind": "Redesign",
+      "blurb": "Family-owned fine eyewear in Old Pasadena: lenses crafted onsite, independent designer frames and master repair, styled like a boutique window.",
+      "industry": [
+        "Fashion",
+        "Local Services"
+      ],
+      "style": [
+        "Editorial Type",
+        "Parallax"
+      ],
+      "feature": true,
+      "date": "2026-11-16",
+      "poster": "media/specstacular.webp",
+      "video": "media/specstacular.mp4"
+    },
+    {
       "slug": "sterlingestates",
       "name": "Sterling Estates",
       "kind": "Concept Brand",
@@ -242,6 +278,26 @@
       "date": "2026-10-09",
       "poster": "media/ghazianlaw.webp",
       "video": "media/ghazianlaw.mp4"
+    },
+    {
+      "slug": "pinkladycreamery",
+      "name": "Pink Lady Creamery",
+      "kind": "Redesign",
+      "blurb": "Boutique ice cream catering blending Mediterranean flavors, pistachio, saffron and Dubai chocolate, scooped at weddings and events across Southern California.",
+      "industry": [
+        "Food & Drink",
+        "Restaurant"
+      ],
+      "style": [
+        "Split-Text Reveals",
+        "Parallax"
+      ],
+      "page": "pinkladycreamery-standalone.html",
+      "feature": true,
+      "url": "https://sterlingcdn.b-cdn.net/pinkladycreamery/pinkladycreamery-standalone.html",
+      "date": "2026-10-06",
+      "poster": "media/pinkladycreamery.webp",
+      "video": "media/pinkladycreamery.mp4"
     },
     {
       "slug": "BAM",
@@ -429,6 +485,23 @@
       "video": "media/nayavoss.mp4"
     },
     {
+      "slug": "howtheystarted",
+      "name": "How They Started",
+      "kind": "Redesign",
+      "blurb": "You know their name, not their story. Brandon Kamei's interview show, from New York to Old Town Pasadena, lit like a neon marquee.",
+      "industry": [
+        "Film & TV",
+        "Entertainment"
+      ],
+      "style": [
+        "Video Hero",
+        "Bold Type"
+      ],
+      "date": "2026-08-12",
+      "poster": "media/howtheystarted.webp",
+      "video": "media/howtheystarted.mp4"
+    },
+    {
       "slug": "sophiechoice",
       "name": "Sophie Choice",
       "kind": "Concept Brand",
@@ -540,6 +613,7 @@
         "Canvas Animation"
       ],
       "feature": true,
+      "manual_media": true,
       "date": "2026-07-07",
       "poster": "media/porsche911.webp",
       "video": "media/porsche911.mp4"
@@ -631,6 +705,25 @@
       "video": "media/thewatch.mp4"
     },
     {
+      "slug": "wildcargopets",
+      "name": "Wild Cargo Pets & Supplies",
+      "kind": "Redesign",
+      "blurb": "For over fifty years, West Palm Beach's family-run home for reptiles, exotics, fish and farm, shown with editorial calm and close-up nature footage.",
+      "industry": [
+        "Products",
+        "Local Services"
+      ],
+      "style": [
+        "Video Hero",
+        "Editorial Type"
+      ],
+      "page": "WildCargoPetsindex.html",
+      "url": "https://sterlingcdn.b-cdn.net/wildcargopets/WildCargoPetsindex.html",
+      "date": "2026-06-29",
+      "poster": "media/wildcargopets.webp",
+      "video": "media/wildcargopets.mp4"
+    },
+    {
       "slug": "offbookacting2026",
       "name": "Off Book Acting",
       "kind": "Redesign",
@@ -662,6 +755,121 @@
       "date": "2026-06-09",
       "poster": "media/myhairhelpersshopifywelcome.webp",
       "video": "media/myhairhelpersshopifywelcome.mp4"
+    },
+    {
+      "slug": "imaginegroupai",
+      "name": "IMAGINE",
+      "kind": "Concept Brand",
+      "blurb": "AI-powered narrative infrastructure, presented with generative canvas motion and the confidence of a deep-tech launch.",
+      "industry": [
+        "Tech"
+      ],
+      "style": [
+        "Canvas Animation"
+      ],
+      "date": "2026-05-31",
+      "poster": "media/imaginegroupai.webp",
+      "video": "media/imaginegroupai.mp4"
+    },
+    {
+      "slug": "neonfranks",
+      "name": "NEON FRANK",
+      "kind": "Pitch",
+      "blurb": "A live, investor-style pitch deck website for the organic hot dog glow-up. Every scroll is the next slide.",
+      "industry": [
+        "Food & Drink"
+      ],
+      "style": [
+        "Parallax",
+        "Bold Type"
+      ],
+      "date": "2026-05-22",
+      "poster": "media/neonfranks.webp",
+      "video": "media/neonfranks.mp4"
+    },
+    {
+      "slug": "ilanrubin",
+      "name": "Ilan Rubin",
+      "kind": "Redesign",
+      "blurb": "Grammy-winning multi-instrumentalist, Nine Inch Nails drummer, composer and producer, with a stage-lit site that hits like a drum fill.",
+      "industry": [
+        "Music",
+        "Artist"
+      ],
+      "style": [
+        "Video Hero",
+        "Parallax"
+      ],
+      "date": "2026-04-04",
+      "poster": "media/ilanrubin.webp",
+      "video": "media/ilanrubin.mp4"
+    },
+    {
+      "slug": "lush",
+      "name": "LUSH Living",
+      "kind": "Product Prototype",
+      "blurb": "A premium plant-care tracker: watering schedules, plant health and a botanical collection that grows beautifully.",
+      "industry": [
+        "Tech",
+        "Products"
+      ],
+      "style": [
+        "Interactive App"
+      ],
+      "date": "2026-04-03",
+      "poster": "media/lush.webp",
+      "video": "media/lush.mp4"
+    },
+    {
+      "slug": "christinaschweighofer",
+      "name": "Christina Schweighofer",
+      "kind": "Redesign",
+      "blurb": "An award-winning journalist and Los Angeles memoir ghostwriter, with a site that invites you to finally tell your story.",
+      "industry": [
+        "Artist",
+        "Local Services"
+      ],
+      "style": [
+        "Video Hero",
+        "Editorial Type"
+      ],
+      "date": "2026-04-02",
+      "poster": "media/christinaschweighofer.webp",
+      "video": "media/christinaschweighofer.mp4"
+    },
+    {
+      "slug": "livechosen",
+      "name": "LIVE CHOSEN",
+      "kind": "Redesign",
+      "blurb": "Bold faith, unashamed identity. Premium faith-based streetwear and a sanctuary space, shot like a campaign film.",
+      "industry": [
+        "Fashion"
+      ],
+      "style": [
+        "Video Hero",
+        "Parallax",
+        "Bold Type"
+      ],
+      "date": "2026-03-28",
+      "poster": "media/livechosen.webp",
+      "video": "media/livechosen.mp4"
+    },
+    {
+      "slug": "harley",
+      "name": "Harley-Davidson: A Century of Thunder",
+      "kind": "Concept",
+      "blurb": "120 years of American legend as an interactive visual timeline, from 1903 to the electric era.",
+      "industry": [
+        "Automotive",
+        "Entertainment"
+      ],
+      "style": [
+        "Video Hero",
+        "Interactive"
+      ],
+      "date": "2026-03-23",
+      "poster": "media/harley.webp",
+      "video": "media/harley.mp4"
     }
   ]
 }
