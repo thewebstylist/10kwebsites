@@ -23,7 +23,7 @@ const ff = (args) => {
 };
 
 async function captureOne(browser, slug) {
-  const url = `${BASE}/${slug}/index.html`;
+  const url = `${BASE}/${encodeURIComponent(slug)}/index.html`;
   const ctx = await browser.newContext({ viewport: { width: VW, height: VH }, deviceScaleFactor: 1 });
   const page = await ctx.newPage();
   const result = { slug, url, ok: false };
@@ -55,13 +55,20 @@ async function captureOne(browser, slug) {
     await page.mouse.move(VW / 2, VH / 2);
     await sleep(HOLD_MS);
     const docH = await page.evaluate(() => Math.max(document.documentElement.scrollHeight, document.body.scrollHeight));
-    const travel = Math.min(Math.max(docH - VH, VH * 3), VH * 6); // 3–6 screens
-    const steps = Math.round(SCROLL_MS / 33);
-    for (let i = 0; i < steps; i++) {
-      const p = i / steps; // ease-in-out speed curve
-      const speed = Math.sin(Math.PI * p) * 1.57;
-      await page.mouse.wheel(0, (travel / steps) * speed);
-      await sleep(33);
+    const has3D = await page.evaluate(() => [...document.querySelectorAll('canvas')].some((c) => c.width * c.height > 300000));
+    // Single-screen splash pages and 3D apps (where wheel = zoom) get a live clip instead of a scroll
+    result.mode = docH > VH * 1.3 && !(has3D && docH < VH * 2) ? 'scroll' : 'live';
+    if (result.mode === 'scroll') {
+      const travel = Math.min(Math.max(docH - VH, VH * 3), VH * 6); // 3–6 screens
+      const steps = Math.round(SCROLL_MS / 33);
+      for (let i = 0; i < steps; i++) {
+        const speed = Math.sin(Math.PI * (i / steps)) * 1.57; // ease-in-out
+        await page.mouse.wheel(0, (travel / steps) * speed);
+        await sleep(33);
+      }
+    } else {
+      // gentle cursor drift so hover/parallax effects come alive
+      for (let i = 0; i < 60; i++) { await page.mouse.move(VW * (0.35 + 0.3 * i / 60), VH * (0.45 + 0.1 * Math.sin(i / 9))); await sleep(100); }
     }
     await sleep(600);
     await cdp.send('Page.stopScreencast');
@@ -99,7 +106,11 @@ const slugs = process.argv.slice(2);
 const browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required', '--use-gl=angle', '--use-angle=swiftshader'] });
 const results = [];
 for (const s of slugs) {
-  const r = await captureOne(browser, s);
+  // hard cap per site so one heavy page can't stall the whole run
+  const r = await Promise.race([
+    captureOne(browser, s),
+    sleep(120000).then(() => ({ slug: s, ok: false, error: 'timed out after 120s' })),
+  ]);
   console.log(JSON.stringify(r));
   results.push(r);
 }

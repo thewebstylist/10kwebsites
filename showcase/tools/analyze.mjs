@@ -19,7 +19,7 @@ const strip = (s = '') => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
 const pick = (html, re) => (html.match(re) || [])[1];
 
 export async function analyze(slug) {
-  const url = `${BASE}/${slug}/index.html`;
+  const url = `${BASE}/${encodeURIComponent(slug)}/index.html`;
   const res = await fetch(url);
   if (!res.ok) return { slug, url, ok: false, status: res.status };
   const html = await res.text();
