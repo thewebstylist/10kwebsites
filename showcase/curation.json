@@ -622,7 +622,8 @@
     ],
     "style": [
       "Editorial Type"
-    ]
+    ],
+    "hide": true
   },
   "astervalehouse": {
     "name": "Aster Vale Studio",
@@ -635,7 +636,8 @@
     "style": [
       "Editorial Type",
       "Parallax"
-    ]
+    ],
+    "hide": true
   },
   "ilanrubin": {
     "name": "Ilan Rubin",
