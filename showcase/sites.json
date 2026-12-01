@@ -262,6 +262,22 @@
       "video": "media/BAM.mp4"
     },
     {
+      "slug": "kilnandleaf",
+      "name": "Kiln & Leaf",
+      "kind": "Concept Brand",
+      "blurb": "Small-batch tea and wood-fired ceramics. Walk a dawn tea garden over a koi pond and follow one hand-picked leaf all the way to the bowl.",
+      "industry": [
+        "Products"
+      ],
+      "style": [
+        "Scroll Story",
+        "WebGL / 3D"
+      ],
+      "date": "2026-09-30",
+      "poster": "media/kilnandleaf.webp",
+      "video": null
+    },
+    {
       "slug": "pinnaclerefund",
       "name": "Pinnacle Refund",
       "kind": "Redesign",
@@ -426,7 +442,7 @@
       ],
       "date": "2026-08-10",
       "poster": "media/sophiechoice.webp",
-      "video": null
+      "video": "media/sophiechoice.mp4"
     },
     {
       "slug": "nowthatsawrap-2",
@@ -459,6 +475,25 @@
       "date": "2026-08-07",
       "poster": "media/lavisualstudio.webp",
       "video": "media/lavisualstudio.mp4"
+    },
+    {
+      "slug": "vantaloop",
+      "name": "VANTA/LOOP",
+      "kind": "Concept Brand",
+      "blurb": "An immersive creative-technology studio demo. Loud motion, looping visuals and a scroll that never sits still.",
+      "industry": [
+        "Creative Studio",
+        "Tech"
+      ],
+      "style": [
+        "Scroll-Scrub Video",
+        "GSAP ScrollTrigger",
+        "Parallax"
+      ],
+      "feature": true,
+      "date": "2026-07-13",
+      "poster": "media/vantaloop.webp",
+      "video": "media/vantaloop.mp4"
     },
     {
       "slug": "mariaquinonez",
@@ -576,6 +611,24 @@
       "date": "2026-07-03",
       "poster": "media/abyssal.webp",
       "video": "media/abyssal.mp4"
+    },
+    {
+      "slug": "thewatch",
+      "name": "AURUM & NOIR",
+      "kind": "Concept Brand",
+      "blurb": "The Eclipse tourbillon chronograph, an edition of 88 crafted in darkness in Genève. Every scroll turns the movement.",
+      "industry": [
+        "Travel & Luxury",
+        "Products"
+      ],
+      "style": [
+        "Scroll-Scrub Video",
+        "GSAP ScrollTrigger",
+        "Smooth Scroll"
+      ],
+      "date": "2026-07-03",
+      "poster": "media/thewatch.webp",
+      "video": "media/thewatch.mp4"
     },
     {
       "slug": "offbookacting2026",
