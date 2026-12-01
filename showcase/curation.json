@@ -793,5 +793,67 @@
       "Parallax",
       "Editorial Type"
     ]
+  },
+  "trishandmark": {
+    "name": "Trish & Mark",
+    "kind": "Redesign",
+    "blurb": "Partners, speakers and authors with a hope-filled message: it's never too late for love, purpose and connection. Told in warm, scroll-scrubbed film.",
+    "industry": [
+      "Education",
+      "Artist"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Parallax"
+    ]
+  },
+  "unionstreetfrenchcafe": {
+    "name": "Union Street French Café",
+    "kind": "Redesign",
+    "blurb": "Bonjour, Old Town. A French café and bakery on East Union Street, with buttery video and the easy charm of a Paris corner spot.",
+    "industry": [
+      "Restaurant",
+      "Food & Drink"
+    ],
+    "style": [
+      "Video Hero",
+      "Editorial Type"
+    ]
+  },
+  "videolistingsai": {
+    "name": "VideoListings.Ai",
+    "kind": "Concept Brand",
+    "blurb": "From static to cinematic: a service that turns real estate listing photos into AI-assisted property films.",
+    "industry": [
+      "Real Estate",
+      "Tech"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "yachtclub": {
+    "name": "Newport Royal Yacht Club",
+    "kind": "Concept Brand",
+    "blurb": "Where the finest traditions of seamanship meet the open sea. Est. 1892 in Newport, Rhode Island, and scrolled like a regatta.",
+    "industry": [
+      "Travel & Luxury",
+      "Hospitality"
+    ],
+    "style": [
+      "GSAP ScrollTrigger",
+      "Smooth Scroll",
+      "Scroll-Scrub Video"
+    ],
+    "feature": true
+  },
+  "wendypan": {
+    "name": "In Loving Memory of Wendy Pan",
+    "kind": "Memorial",
+    "blurb": "",
+    "industry": [],
+    "style": [],
+    "hide": true
   }
 }

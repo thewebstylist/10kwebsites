@@ -1300,6 +1300,42 @@
    "it": "Torta, caffè e un séparé con il tuo nome. Un diner e negozio di torte a Old Pasadena dal 1930, servito con calda nostalgia.",
    "ja": "パイとコーヒー、そしてあなたの名前のついたボックス席。1930年創業、オールド・パサデナのダイナー＆パイショップを温かなノスタルジーで。",
    "zh": "派、咖啡，还有一个专属于你的卡座。自1930年起开在老帕萨迪纳的餐馆与派店，满载温暖的怀旧感。"
+  },
+  "trishandmark": {
+   "es": "Pareja, conferencistas y autores con un mensaje lleno de esperanza: nunca es tarde para el amor, el propósito y la conexión. Contado con un cálido video que avanza con el scroll.",
+   "fr": "Un couple de conférenciers et d'auteurs porteurs d'un message plein d'espoir : il n'est jamais trop tard pour l'amour, le sens et le lien. Raconté en film chaleureux au fil du défilement.",
+   "de": "Ein Paar, Speaker und Autoren mit einer hoffnungsvollen Botschaft: Für Liebe, Sinn und Verbindung ist es nie zu spät. Erzählt in warmem, scrollgesteuertem Film.",
+   "pt": "Casal, palestrantes e autores com uma mensagem cheia de esperança: nunca é tarde para o amor, o propósito e a conexão. Contado em um filme acolhedor que avança no scroll.",
+   "it": "Coppia, speaker e autori con un messaggio pieno di speranza: non è mai troppo tardi per l'amore, lo scopo e la connessione. Raccontato con un video caldo guidato dallo scroll.",
+   "ja": "パートナーであり講演者・著者でもある二人が届ける希望のメッセージ。愛にも生きがいにもつながりにも、遅すぎることはない。温かなスクロール連動映像で。",
+   "zh": "一对伴侣、演讲者与作家，传递充满希望的信息：爱、意义与联结，永远不嫌晚。以温暖的滚动驱动影像讲述。"
+  },
+  "unionstreetfrenchcafe": {
+   "es": "Bonjour, Old Town. Un café y panadería francesa en East Union Street, con video que sabe a mantequilla y el encanto relajado de una esquina de París.",
+   "fr": "Bonjour, Old Town. Un café-boulangerie français sur East Union Street, avec des vidéos gourmandes et le charme simple d'un café parisien du coin.",
+   "de": "Bonjour, Old Town. Ein französisches Café mit Bäckerei in der East Union Street, mit buttrigem Video und dem lässigen Charme eines Pariser Eckcafés.",
+   "pt": "Bonjour, Old Town. Um café e padaria francesa na East Union Street, com vídeo amanteigado e o charme leve de uma esquina de Paris.",
+   "it": "Bonjour, Old Town. Un caffè e panetteria francese su East Union Street, con video dal sapore di burro e il fascino rilassato di un angolo di Parigi.",
+   "ja": "ボンジュール、オールドタウン。イースト・ユニオン通りのフレンチカフェ＆ベーカリーを、バターの香りがしそうな映像とパリの街角のような気取らない魅力で。",
+   "zh": "Bonjour，老城。东联合街上的一家法式咖啡馆与烘焙坊，影像里满是黄油香，带着巴黎街角小店的随性魅力。"
+  },
+  "videolistingsai": {
+   "es": "De estático a cinematográfico: un servicio que convierte las fotos de propiedades en venta en películas inmobiliarias asistidas por IA.",
+   "fr": "Du statique au cinématographique : un service qui transforme les photos d'annonces immobilières en films de propriété assistés par l'IA.",
+   "de": "Vom Standbild zum Kinofilm: ein Service, der Immobilienfotos in KI-gestützte Objektfilme verwandelt.",
+   "pt": "Do estático ao cinematográfico: um serviço que transforma fotos de anúncios imobiliários em filmes de imóveis com ajuda de IA.",
+   "it": "Dallo statico al cinematografico: un servizio che trasforma le foto degli annunci immobiliari in film delle proprietà assistiti dall'IA.",
+   "ja": "静止画からシネマティックへ。不動産物件の写真を、AIを活用した物件映像に変えるサービス。",
+   "zh": "从静态到电影感：把房产挂牌照片变成 AI 辅助的房产影片的服务。"
+  },
+  "yachtclub": {
+   "es": "Donde las mejores tradiciones náuticas se encuentran con el mar abierto. Fundado en 1892 en Newport, Rhode Island, y con un scroll que navega como una regata.",
+   "fr": "Là où les plus belles traditions de la navigation rencontrent le large. Fondé en 1892 à Newport, Rhode Island, et qui défile comme une régate.",
+   "de": "Wo die feinsten Traditionen der Seefahrt auf die offene See treffen. Gegründet 1892 in Newport, Rhode Island, und gescrollt wie eine Regatta.",
+   "pt": "Onde as melhores tradições náuticas encontram o mar aberto. Fundado em 1892 em Newport, Rhode Island, com um scroll que navega como uma regata.",
+   "it": "Dove le migliori tradizioni della marineria incontrano il mare aperto. Fondato nel 1892 a Newport, Rhode Island, con uno scroll che naviga come una regata.",
+   "ja": "最高の航海の伝統が大海原と出会う場所。1892年、ロードアイランド州ニューポートで創設。レガッタのように進むスクロールで。",
+   "zh": "最精湛的航海传统与开阔大海在此相遇。1892年创立于罗得岛州纽波特，滚动起来如同一场帆船赛。"
   }
  }
 }
