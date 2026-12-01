@@ -1,0 +1,50 @@
+{
+  "updated": "2026-12-01",
+  "base": "https://sterlingcdn.b-cdn.net",
+  "sites": [
+    {
+      "slug": "mipiace2027",
+      "name": "Mi Piace",
+      "kind": "Redesign",
+      "date": "2026-11-30",
+      "blurb": "A candlelit redesign for an Old Pasadena institution. Brass, espresso and late-night lounge light, served course by course as you scroll.",
+      "industry": ["Restaurant", "Hospitality"],
+      "style": ["Scroll-Scrub Video", "GSAP ScrollTrigger", "Editorial Type"],
+      "poster": "media/mipiace2027.webp",
+      "video": "media/mipiace2027.mp4"
+    },
+    {
+      "slug": "jmhweiss",
+      "name": "JMH Weiss",
+      "kind": "Redesign",
+      "date": "2026-11-23",
+      "blurb": "A cinematic welcome for a real estate development engineering firm: the architect's model dissolves into the finished, green-roofed building.",
+      "industry": ["Real Estate", "Engineering"],
+      "style": ["Video Hero", "Cinematic Intro"],
+      "poster": "media/jmhweiss.webp",
+      "video": "media/jmhweiss.mp4"
+    },
+    {
+      "slug": "neonfuelstudio",
+      "name": "Neon Fuel Studio",
+      "kind": "Concept Brand",
+      "date": "2026-11-03",
+      "blurb": "An AI-powered film studio concept. Bullet-time action, neon type and a work reel that cuts like a trailer.",
+      "industry": ["Film", "Creative Studio"],
+      "style": ["Video Hero", "Scroll-Scrub Video", "Parallax"],
+      "poster": "media/neonfuelstudio.webp",
+      "video": "media/neonfuelstudio.mp4"
+    },
+    {
+      "slug": "patientview3d",
+      "name": "Patient View 3D",
+      "kind": "Product Prototype",
+      "date": "2026-10-18",
+      "blurb": "A veterinary records prototype: every patient as a rotatable 3D model, with color-coded markers for biopsies, procedures and vaccines.",
+      "industry": ["Tech", "Healthcare"],
+      "style": ["WebGL / 3D", "Interactive App"],
+      "poster": "media/patientview3d.webp",
+      "video": null
+    }
+  ]
+}
