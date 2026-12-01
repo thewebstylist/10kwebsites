@@ -3,25 +3,6 @@
   "base": "https://sterlingcdn.b-cdn.net",
   "sites": [
     {
-      "slug": "mipiace2027",
-      "name": "Mi Piace",
-      "kind": "Redesign",
-      "blurb": "A candlelit redesign for an Old Pasadena institution. Brass, espresso and late-night lounge light, served course by course as you scroll.",
-      "industry": [
-        "Restaurant",
-        "Hospitality"
-      ],
-      "style": [
-        "Scroll-Scrub Video",
-        "GSAP ScrollTrigger",
-        "Editorial Type"
-      ],
-      "feature": true,
-      "date": "2026-11-30",
-      "poster": "media/mipiace2027.webp",
-      "video": "media/mipiace2027.mp4"
-    },
-    {
       "slug": "1985forever",
       "name": "1985 Forever",
       "kind": "Concept Experience",
@@ -91,6 +72,23 @@
       "date": "2026-11-22",
       "poster": "media/manhattanactorstudio.webp",
       "video": "media/manhattanactorstudio.mp4"
+    },
+    {
+      "slug": "riveroforangeproductions",
+      "name": "River of Orange Productions",
+      "kind": "Redesign",
+      "blurb": "A publishing house launching its latest graphic novel, Sweet Raven, with comic-book drama and art that leaps off the page.",
+      "industry": [
+        "Artist",
+        "Entertainment"
+      ],
+      "style": [
+        "Parallax",
+        "Bold Type"
+      ],
+      "date": "2026-11-22",
+      "poster": "media/riveroforangeproductions.webp",
+      "video": "media/riveroforangeproductions.mp4"
     },
     {
       "slug": "joannacassidy2027",
@@ -300,6 +298,21 @@
       "video": "media/pinkladycreamery.mp4"
     },
     {
+      "slug": "room",
+      "name": "Room",
+      "kind": "Product Prototype",
+      "blurb": "Make a little more room. A calm personal organization and decluttering companion, designed to feel like exhaling.",
+      "industry": [
+        "Tech"
+      ],
+      "style": [
+        "Interactive App"
+      ],
+      "date": "2026-10-06",
+      "poster": "media/room.webp",
+      "video": "media/room.mp4"
+    },
+    {
       "slug": "BAM",
       "name": "BAM: Brian Alexander Morgan",
       "kind": "Redesign",
@@ -331,6 +344,25 @@
       ],
       "date": "2026-09-30",
       "poster": "media/kilnandleaf.webp",
+      "video": null
+    },
+    {
+      "slug": "subhue",
+      "name": "SUBHUE One",
+      "kind": "Concept Brand",
+      "blurb": "A fictional sculptural wireless speaker. Scroll and a single bass hit launches eight colors of paint from its woofer.",
+      "industry": [
+        "Products",
+        "Tech"
+      ],
+      "style": [
+        "Scroll-Scrub Video",
+        "WebGL / 3D",
+        "Smooth Scroll"
+      ],
+      "feature": true,
+      "date": "2026-09-28",
+      "poster": "media/subhue.webp",
       "video": null
     },
     {
@@ -399,6 +431,23 @@
       "date": "2026-08-24",
       "poster": "media/heliabeauty.webp",
       "video": "media/heliabeauty.mp4"
+    },
+    {
+      "slug": "shackwhipper",
+      "name": "SHACK WHIPPER",
+      "kind": "Concept",
+      "blurb": "An original AI-native sitcom concept. Big charm, questionable timing and a complete Santa Monica sitcom world built for its close-up.",
+      "industry": [
+        "Film & TV",
+        "Entertainment"
+      ],
+      "style": [
+        "WebGL / 3D",
+        "Bold Type"
+      ],
+      "date": "2026-08-24",
+      "poster": "media/shackwhipper.webp",
+      "video": "media/shackwhipper.mp4"
     },
     {
       "slug": "ply-spacial-workspace",
