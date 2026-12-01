@@ -27,7 +27,8 @@ for (const [slug, c] of Object.entries(cur)) {
   const poster = `media/${slug}.webp`, video = `media/${slug}.mp4`;
   if (!has(poster)) { skipped.push(`${slug} (no capture)`); continue; }
   if (!dates.get(slug)) { skipped.push(`${slug} (no date)`); continue; }
-  sites.push({ slug, ...c, date: dates.get(slug), poster, video: has(video) ? video : null });
+  const url = c.page ? `https://sterlingcdn.b-cdn.net/${encodeURIComponent(slug)}/${c.page}` : undefined;
+  sites.push({ slug, ...c, ...(url && { url }), date: dates.get(slug), poster, video: has(video) ? video : null });
 }
 sites.sort((a, b) => b.date.localeCompare(a.date));
 

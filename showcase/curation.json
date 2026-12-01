@@ -314,15 +314,16 @@
   },
   "howtheystarted": {
     "name": "How They Started",
-    "kind": "Concept",
-    "blurb": "",
+    "kind": "Redesign",
+    "blurb": "You know their name, not their story. Brandon Kamei's interview show, from New York to Old Town Pasadena, lit like a neon marquee.",
     "industry": [
+      "Film & TV",
       "Entertainment"
     ],
     "style": [
-      "Video Hero"
-    ],
-    "hide": true
+      "Video Hero",
+      "Bold Type"
+    ]
   },
   "nowthatsawrap-2": {
     "name": "Now That's a Wrap!",
@@ -545,5 +546,184 @@
       "GSAP ScrollTrigger",
       "Smooth Scroll"
     ]
+  },
+  "vincesauto": {
+    "name": "Vince's Auto Service",
+    "kind": "Redesign",
+    "blurb": "Family-owned Pasadena auto repair since 1994, rebuilt with scroll-scrubbed shop footage and a free-estimate call to action that never gets lost.",
+    "industry": [
+      "Automotive",
+      "Local Services"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger",
+      "Canvas Animation"
+    ]
+  },
+  "pinkladycreamery": {
+    "name": "Pink Lady Creamery",
+    "kind": "Redesign",
+    "blurb": "Boutique ice cream catering blending Mediterranean flavors, pistachio, saffron and Dubai chocolate, scooped at weddings and events across Southern California.",
+    "industry": [
+      "Food & Drink",
+      "Restaurant"
+    ],
+    "style": [
+      "Split-Text Reveals",
+      "Parallax"
+    ],
+    "page": "pinkladycreamery-standalone.html",
+    "feature": true
+  },
+  "harley": {
+    "name": "Harley-Davidson: A Century of Thunder",
+    "kind": "Concept",
+    "blurb": "120 years of American legend as an interactive visual timeline, from 1903 to the electric era.",
+    "industry": [
+      "Automotive",
+      "Entertainment"
+    ],
+    "style": [
+      "Video Hero",
+      "Interactive"
+    ]
+  },
+  "imaginegroupai": {
+    "name": "IMAGINE",
+    "kind": "Concept Brand",
+    "blurb": "AI-powered narrative infrastructure, presented with generative canvas motion and the confidence of a deep-tech launch.",
+    "industry": [
+      "Tech"
+    ],
+    "style": [
+      "Canvas Animation"
+    ]
+  },
+  "neonfranks": {
+    "name": "NEON FRANK",
+    "kind": "Pitch",
+    "blurb": "A live, investor-style pitch deck website for the organic hot dog glow-up. Every scroll is the next slide.",
+    "industry": [
+      "Food & Drink"
+    ],
+    "style": [
+      "Parallax",
+      "Bold Type"
+    ]
+  },
+  "centurycityconcierge": {
+    "name": "Century City Concierge Nursing",
+    "kind": "Redesign",
+    "blurb": "Private nursing care and companion support in Century City, presented with warmth, calm and white-glove trust.",
+    "industry": [
+      "Healthcare",
+      "Local Services"
+    ],
+    "style": [
+      "Editorial Type"
+    ]
+  },
+  "astervalehouse": {
+    "name": "Aster Vale Studio",
+    "kind": "Concept Brand",
+    "blurb": "A fictional ultra-luxury Palm Springs architecture studio. Desert light, long shadows and mid-century calm.",
+    "industry": [
+      "Architecture",
+      "Real Estate"
+    ],
+    "style": [
+      "Editorial Type",
+      "Parallax"
+    ]
+  },
+  "ilanrubin": {
+    "name": "Ilan Rubin",
+    "kind": "Redesign",
+    "blurb": "Grammy-winning multi-instrumentalist, Nine Inch Nails drummer, composer and producer, with a stage-lit site that hits like a drum fill.",
+    "industry": [
+      "Music",
+      "Artist"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "lush": {
+    "name": "LUSH Living",
+    "kind": "Product Prototype",
+    "blurb": "A premium plant-care tracker: watering schedules, plant health and a botanical collection that grows beautifully.",
+    "industry": [
+      "Tech",
+      "Products"
+    ],
+    "style": [
+      "Interactive App"
+    ]
+  },
+  "christinaschweighofer": {
+    "name": "Christina Schweighofer",
+    "kind": "Redesign",
+    "blurb": "An award-winning journalist and Los Angeles memoir ghostwriter, with a site that invites you to finally tell your story.",
+    "industry": [
+      "Artist",
+      "Local Services"
+    ],
+    "style": [
+      "Video Hero",
+      "Editorial Type"
+    ]
+  },
+  "livechosen": {
+    "name": "LIVE CHOSEN",
+    "kind": "Redesign",
+    "blurb": "Bold faith, unashamed identity. Premium faith-based streetwear and a sanctuary space, shot like a campaign film.",
+    "industry": [
+      "Fashion"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax",
+      "Bold Type"
+    ]
+  },
+  "ilanrubinmusic": {
+    "name": "Ilan Rubin (duplicate)",
+    "kind": "Redesign",
+    "blurb": "",
+    "industry": [
+      "Music"
+    ],
+    "style": [],
+    "hide": true
+  },
+  "specstacular": {
+    "name": "Specstacular Fine Eyewear",
+    "kind": "Redesign",
+    "blurb": "Family-owned fine eyewear in Old Pasadena: lenses crafted onsite, independent designer frames and master repair, styled like a boutique window.",
+    "industry": [
+      "Fashion",
+      "Local Services"
+    ],
+    "style": [
+      "Editorial Type",
+      "Parallax"
+    ],
+    "feature": true
+  },
+  "wildcargopets": {
+    "name": "Wild Cargo Pets & Supplies",
+    "kind": "Redesign",
+    "blurb": "Palm Beach's premier home for pets and supplies, with coastal navy-and-cream elegance and video that brings the shop floor to life.",
+    "industry": [
+      "Products",
+      "Local Services"
+    ],
+    "style": [
+      "Video Hero",
+      "Editorial Type"
+    ],
+    "page": "WildCargoPetsindex.html"
   }
 }

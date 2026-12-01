@@ -767,6 +767,15 @@
    "it": "Intro cinematografica",
    "ja": "シネマティックイントロ",
    "zh": "电影感开场"
+  },
+  "Split-Text Reveals": {
+   "es": "Texto revelado por letras",
+   "fr": "Texte révélé lettre à lettre",
+   "de": "Split-Text-Reveals",
+   "pt": "Texto revelado em partes",
+   "it": "Testo rivelato a frammenti",
+   "ja": "分割テキストの演出",
+   "zh": "拆分文字动效"
   }
  },
  "blurbs": {
@@ -1120,6 +1129,132 @@
    "it": "Il cronografo tourbillon Eclipse, un'edizione di 88 pezzi creata nell'oscurità a Ginevra. Ogni scroll fa girare il movimento.",
    "ja": "闇の中でジュネーブにて仕立てられた、88本限定のトゥールビヨン・クロノグラフ「Eclipse」。スクロールするたびにムーブメントが回る。",
    "zh": "Eclipse 陀飞轮计时腕表，限量88枚，于日内瓦的黑暗中打造。每一次滚动都让机芯转动。"
+  },
+  "howtheystarted": {
+   "es": "Conoces su nombre, no su historia. El programa de entrevistas de Brandon Kamei, de Nueva York a Old Town Pasadena, iluminado como una marquesina de neón.",
+   "fr": "Vous connaissez leur nom, pas leur histoire. L'émission d'interviews de Brandon Kamei, de New York à Old Town Pasadena, éclairée comme une enseigne au néon.",
+   "de": "Du kennst ihren Namen, nicht ihre Geschichte. Brandon Kameis Interview-Show, von New York bis Old Town Pasadena, beleuchtet wie eine Neon-Leuchtreklame.",
+   "pt": "Você conhece o nome, não a história. O programa de entrevistas de Brandon Kamei, de Nova York a Old Town Pasadena, iluminado como um letreiro de neon.",
+   "it": "Conosci il loro nome, non la loro storia. Lo show di interviste di Brandon Kamei, da New York a Old Town Pasadena, illuminato come un'insegna al neon.",
+   "ja": "名前は知っていても、物語は知らない。ニューヨークからオールドタウン・パサデナまで、ブランドン・カメイのインタビュー番組をネオンサインのように照らして。",
+   "zh": "你知道他们的名字，却不知道他们的故事。布兰登·卡梅的访谈节目，从纽约到老城帕萨迪纳，像霓虹招牌一样闪亮。"
+  },
+  "vincesauto": {
+   "es": "Taller mecánico familiar en Pasadena desde 1994, renovado con video del taller que avanza con el scroll y una llamada a presupuesto gratis que nunca se pierde.",
+   "fr": "Garage familial à Pasadena depuis 1994, repensé avec des vidéos d'atelier pilotées par le défilement et un appel au devis gratuit toujours visible.",
+   "de": "Familiengeführte Autowerkstatt in Pasadena seit 1994, neu gestaltet mit scrollgesteuerten Werkstattvideos und einem Gratis-Angebot, das immer im Blick bleibt.",
+   "pt": "Oficina mecânica familiar em Pasadena desde 1994, refeita com vídeos da oficina que avançam no scroll e um convite ao orçamento grátis sempre à vista.",
+   "it": "Officina di famiglia a Pasadena dal 1994, ripensata con video dell'officina guidati dallo scroll e una richiesta di preventivo gratuito sempre in vista.",
+   "ja": "1994年創業、パサデナの家族経営の自動車整備工場。スクロール連動の工場映像と、常に目に入る無料見積もりの導線でリデザイン。",
+   "zh": "1994年起家族经营的帕萨迪纳汽修店，以随滚动播放的车间影像重塑，免费估价入口始终醒目。"
+  },
+  "pinkladycreamery": {
+   "es": "Catering boutique de helados con sabores mediterráneos, pistacho, azafrán y chocolate de Dubái, servido en bodas y eventos por todo el sur de California.",
+   "fr": "Un traiteur glacier boutique aux saveurs méditerranéennes, pistache, safran et chocolat de Dubaï, servi lors de mariages et d'événements dans toute la Californie du Sud.",
+   "de": "Boutique-Eiscatering mit mediterranen Aromen, Pistazie, Safran und Dubai-Schokolade, serviert bei Hochzeiten und Events in ganz Südkalifornien.",
+   "pt": "Buffet boutique de sorvetes com sabores mediterrâneos, pistache, açafrão e chocolate de Dubai, servido em casamentos e eventos no sul da Califórnia.",
+   "it": "Catering di gelato boutique dai sapori mediterranei, pistacchio, zafferano e cioccolato di Dubai, servito a matrimoni ed eventi in tutta la California del Sud.",
+   "ja": "ピスタチオ、サフラン、ドバイチョコレートなど地中海の風味を取り入れたブティック・アイスクリームケータリング。南カリフォルニアの結婚式やイベントで。",
+   "zh": "融合地中海风味的精品冰淇淋餐饮：开心果、藏红花与迪拜巧克力，服务于南加州各地的婚礼与活动。"
+  },
+  "harley": {
+   "es": "120 años de leyenda estadounidense en una línea de tiempo visual e interactiva, de 1903 a la era eléctrica.",
+   "fr": "120 ans de légende américaine dans une frise chronologique visuelle et interactive, de 1903 à l'ère électrique.",
+   "de": "120 Jahre amerikanische Legende als interaktive visuelle Zeitleiste, von 1903 bis ins Elektrozeitalter.",
+   "pt": "120 anos de lenda americana em uma linha do tempo visual e interativa, de 1903 à era elétrica.",
+   "it": "120 anni di leggenda americana in una timeline visiva e interattiva, dal 1903 all'era elettrica.",
+   "ja": "1903年から電動の時代まで、120年にわたるアメリカの伝説をインタラクティブなビジュアル年表で。",
+   "zh": "120年美国传奇，化作一条从1903年到电动时代的交互式视觉时间线。"
+  },
+  "imaginegroupai": {
+   "es": "Infraestructura narrativa impulsada por IA, presentada con motion generativo en canvas y la seguridad de un lanzamiento deep-tech.",
+   "fr": "Une infrastructure narrative propulsée par l'IA, présentée avec un motion génératif en canvas et l'assurance d'un lancement deep tech.",
+   "de": "KI-gestützte Erzählinfrastruktur, präsentiert mit generativer Canvas-Motion und dem Selbstbewusstsein eines Deep-Tech-Launches.",
+   "pt": "Infraestrutura narrativa movida por IA, apresentada com motion generativo em canvas e a confiança de um lançamento deep tech.",
+   "it": "Infrastruttura narrativa basata sull'IA, presentata con motion generativo su canvas e la sicurezza di un lancio deep tech.",
+   "ja": "AIを活用したナラティブ・インフラ。ジェネレーティブなキャンバスモーションと、ディープテックのローンチらしい自信で表現。",
+   "zh": "AI 驱动的叙事基础设施，以生成式 Canvas 动效和深科技发布的自信呈现。"
+  },
+  "neonfranks": {
+   "es": "Un sitio web tipo pitch deck para inversionistas, para el cambio de imagen del hot dog orgánico. Cada scroll es la siguiente diapositiva.",
+   "fr": "Un site façon pitch deck pour investisseurs, pour la métamorphose du hot-dog bio. Chaque défilement est la diapo suivante.",
+   "de": "Eine Pitch-Deck-Website im Investorenstil für den Glow-up des Bio-Hotdogs. Jeder Scroll ist die nächste Folie.",
+   "pt": "Um site em formato pitch deck para investidores, para a repaginada do cachorro-quente orgânico. Cada scroll é o próximo slide.",
+   "it": "Un sito in stile pitch deck per investitori, per il restyling dell'hot dog biologico. Ogni scroll è la slide successiva.",
+   "ja": "オーガニック・ホットドッグの大変身を伝える、投資家向けピッチデック型のウェブサイト。スクロールするたびに次のスライドへ。",
+   "zh": "为有机热狗华丽升级打造的投资人路演式网站。每一次滚动就是下一页幻灯片。"
+  },
+  "centurycityconcierge": {
+   "es": "Enfermería privada y acompañamiento en Century City, presentados con calidez, calma y una confianza de servicio de primera.",
+   "fr": "Soins infirmiers privés et accompagnement à Century City, présentés avec chaleur, sérénité et une confiance haut de gamme.",
+   "de": "Private Pflege und Begleitung in Century City, präsentiert mit Wärme, Ruhe und erstklassigem Vertrauen.",
+   "pt": "Enfermagem particular e acompanhamento em Century City, apresentados com acolhimento, calma e confiança de alto padrão.",
+   "it": "Assistenza infermieristica privata e compagnia a Century City, presentate con calore, calma e fiducia di alto livello.",
+   "ja": "センチュリーシティのプライベート看護とコンパニオンサポート。温かさと落ち着き、上質な信頼感で表現。",
+   "zh": "世纪城的私人护理与陪伴服务，以温暖、安心与高端的信任感呈现。"
+  },
+  "astervalehouse": {
+   "es": "Un estudio de arquitectura ultra lujoso y ficticio en Palm Springs. Luz del desierto, sombras largas y calma de mediados de siglo.",
+   "fr": "Un studio d'architecture fictif et ultra-luxueux à Palm Springs. Lumière du désert, longues ombres et calme mid-century.",
+   "de": "Ein fiktives Ultra-Luxus-Architekturstudio in Palm Springs. Wüstenlicht, lange Schatten und Mid-Century-Ruhe.",
+   "pt": "Um estúdio de arquitetura fictício e ultraluxuoso em Palm Springs. Luz do deserto, sombras longas e a calma do mid-century.",
+   "it": "Uno studio di architettura immaginario e ultra lusso a Palm Springs. Luce del deserto, ombre lunghe e calma mid-century.",
+   "ja": "架空の超高級建築スタジオ、パームスプリングス。砂漠の光、長い影、ミッドセンチュリーの静けさ。",
+   "zh": "一家虚构的棕榈泉超奢华建筑工作室。沙漠的光、悠长的影子与中世纪现代的宁静。"
+  },
+  "ilanrubin": {
+   "es": "Multiinstrumentista ganador del Grammy, baterista de Nine Inch Nails, compositor y productor, con un sitio iluminado como un escenario que golpea como un redoble.",
+   "fr": "Multi-instrumentiste lauréat d'un Grammy, batteur de Nine Inch Nails, compositeur et producteur, avec un site éclairé comme une scène qui frappe comme un roulement.",
+   "de": "Grammy-prämierter Multiinstrumentalist, Drummer von Nine Inch Nails, Komponist und Produzent, mit einer bühnenhell beleuchteten Website, die wie ein Drum-Fill einschlägt.",
+   "pt": "Multi-instrumentista vencedor do Grammy, baterista do Nine Inch Nails, compositor e produtor, com um site iluminado como um palco que bate como uma virada de bateria.",
+   "it": "Polistrumentista premiato ai Grammy, batterista dei Nine Inch Nails, compositore e produttore, con un sito illuminato come un palco che colpisce come un fill di batteria.",
+   "ja": "グラミー賞受賞のマルチ奏者、ナイン・インチ・ネイルズのドラマー、作曲家・プロデューサー。ドラムフィルのように響く、ステージ照明のようなサイト。",
+   "zh": "格莱美获奖多乐器演奏家、九寸钉乐队鼓手、作曲家与制作人，网站如舞台灯光般闪耀，冲击力如一段鼓点。"
+  },
+  "lush": {
+   "es": "Una app premium para cuidar plantas: calendarios de riego, salud de cada planta y una colección botánica que crece con belleza.",
+   "fr": "Une app premium de soin des plantes : calendriers d'arrosage, santé des plantes et une collection botanique qui pousse joliment.",
+   "de": "Ein Premium-Pflanzenpflege-Tracker: Gießpläne, Pflanzengesundheit und eine Pflanzensammlung, die wunderschön wächst.",
+   "pt": "Um app premium de cuidado com plantas: agenda de rega, saúde das plantas e uma coleção botânica que cresce lindamente.",
+   "it": "Un'app premium per la cura delle piante: calendari di irrigazione, salute delle piante e una collezione botanica che cresce splendidamente.",
+   "ja": "上質な植物ケア・トラッカー。水やりのスケジュール、植物の健康状態、美しく育つボタニカルコレクション。",
+   "zh": "高端植物养护追踪应用：浇水计划、植物健康状况，以及一座优雅生长的植物收藏。"
+  },
+  "christinaschweighofer": {
+   "es": "Periodista premiada y escritora fantasma de memorias en Los Ángeles, con un sitio que te invita a contar por fin tu historia.",
+   "fr": "Journaliste primée et prête-plume de mémoires à Los Angeles, avec un site qui vous invite enfin à raconter votre histoire.",
+   "de": "Preisgekrönte Journalistin und Memoir-Ghostwriterin in Los Angeles, mit einer Website, die einlädt, endlich die eigene Geschichte zu erzählen.",
+   "pt": "Jornalista premiada e ghostwriter de memórias em Los Angeles, com um site que convida você a finalmente contar sua história.",
+   "it": "Giornalista premiata e ghostwriter di memoir a Los Angeles, con un sito che ti invita finalmente a raccontare la tua storia.",
+   "ja": "受賞歴のあるジャーナリストで、ロサンゼルスの回顧録ゴーストライター。ついに自分の物語を語りたくなるサイト。",
+   "zh": "屡获殊荣的记者、洛杉矶回忆录代笔人，网站邀请你终于讲出自己的故事。"
+  },
+  "livechosen": {
+   "es": "Fe audaz, identidad sin complejos. Streetwear premium basado en la fe y un espacio santuario, filmado como una campaña.",
+   "fr": "Une foi audacieuse, une identité assumée. Du streetwear premium inspiré par la foi et un espace sanctuaire, filmés comme un film de campagne.",
+   "de": "Mutiger Glaube, selbstbewusste Identität. Premium-Streetwear mit Glaubensbezug und ein Rückzugsort, inszeniert wie ein Kampagnenfilm.",
+   "pt": "Fé ousada, identidade sem vergonha. Streetwear premium de inspiração cristã e um espaço santuário, filmados como um filme de campanha.",
+   "it": "Fede audace, identità senza vergogna. Streetwear premium ispirato alla fede e uno spazio santuario, girati come un film di campagna.",
+   "ja": "大胆な信仰、揺るぎないアイデンティティ。信仰をテーマにしたプレミアム・ストリートウェアとサンクチュアリを、キャンペーン映像のように。",
+   "zh": "大胆的信仰，坦荡的身份。以信仰为核心的高端街头服饰与心灵空间，拍得像一支广告大片。"
+  },
+  "specstacular": {
+   "es": "Óptica familiar de alta gama en Old Pasadena: lentes hechos en el local, monturas de diseñadores independientes y reparación experta, con estilo de escaparate boutique.",
+   "fr": "Lunetterie fine familiale à Old Pasadena : verres taillés sur place, montures de créateurs indépendants et réparation experte, mises en scène comme une vitrine de boutique.",
+   "de": "Familiengeführte Feinoptik in Old Pasadena: Gläser vor Ort gefertigt, unabhängige Designerfassungen und Meisterreparatur, inszeniert wie ein Boutique-Schaufenster.",
+   "pt": "Ótica familiar de alto padrão em Old Pasadena: lentes feitas no local, armações de designers independentes e reparos especializados, com estilo de vitrine boutique.",
+   "it": "Occhialeria di famiglia a Old Pasadena: lenti realizzate in sede, montature di designer indipendenti e riparazioni d'esperienza, presentate come una vetrina boutique.",
+   "ja": "オールド・パサデナの家族経営の高級眼鏡店。店内で仕上げるレンズ、インディペンデントのデザイナーフレーム、熟練の修理を、ブティックのウィンドウのように。",
+   "zh": "老帕萨迪纳的家族精品眼镜店：现场打磨镜片、独立设计师镜框与匠心维修，呈现如精品橱窗。"
+  },
+  "wildcargopets": {
+   "es": "El hogar número uno de Palm Beach para mascotas y accesorios, con elegancia costera azul marino y crema, y video que da vida a la tienda.",
+   "fr": "La référence de Palm Beach pour les animaux et leurs accessoires, avec une élégance côtière bleu marine et crème et des vidéos qui donnent vie à la boutique.",
+   "de": "Palm Beachs erste Adresse für Haustiere und Zubehör, mit maritimer Eleganz in Navy und Creme und Videos, die den Laden lebendig machen.",
+   "pt": "A principal casa de pets e acessórios de Palm Beach, com elegância costeira em azul-marinho e creme e vídeos que dão vida à loja.",
+   "it": "Il punto di riferimento di Palm Beach per animali e accessori, con un'eleganza costiera blu navy e crema e video che danno vita al negozio.",
+   "ja": "パームビーチ屈指のペットとペット用品の店。ネイビーとクリームの海辺らしいエレガンスと、店内を生き生きと映す動画で。",
+   "zh": "棕榈滩首屈一指的宠物与用品之家，以海岸风的海军蓝与奶油色营造优雅，视频让店铺鲜活起来。"
   }
  }
 }
