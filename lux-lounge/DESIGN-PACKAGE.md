@@ -13,6 +13,26 @@ event albums). Source notes live in `reference/content/luxlounge-source.md`.
 - Mobile: deviation from the default static hero, said out loud. With no video to download, phones
   get the animated hero too (shorter, 400vh). Reduced motion gets the composed static hero.
 
+## Round 2 (client feedback): their colors, their content
+Feedback: the all-dark build didn't relate to their current bright white and green site, and
+should show their real promo content. Changes:
+- Light canvas (#F4F5F0, white panels) with their header green #41B34A as the action color
+  (black text on green for contrast), deep green #24802D for small green text, lime #C7FF87
+  (from their own CSS) as the highlight.
+- Dark is now kept only for rooms that need it: the Lights Up hero photo, the "Pick the glow"
+  illuminated lounge, the Style Catalog card (matches the cover's black marble), the quote card,
+  and the footer (their footer is dark too). These use a `.dz` dark-zone token override.
+- Their real logo (`assets/img/logo.png`, frame 1 of their animated GIF) sits on a green tile,
+  the way it sits in their green header bar today.
+- New "What's new at Lux" slider with their five real banners (LA 2027, Neisse sofa, Bouclé,
+  custom branding, Style Catalog). The slider arrow dots baked into the screenshots were
+  painted out. Wipe transitions, story-style progress tabs, autoplay that pauses on hover,
+  focus, off-screen, and hidden tabs; no autoplay under reduced motion.
+- New Style Catalog section (Winter 2027 cover, pointer tilt) linking to luxloungeefr.com/catalog.
+- New "Custom branding" feature in Custom, with the Ulta Beauty World photo from their banner.
+- Display font changed from Syne to Archivo 800, a cleaner grotesk closer to their logo and
+  banner type.
+
 ## 1. Brand premise
 **Lights up.** Every great room starts empty and dark; Lux is what happens when the lights come
 up. Their real world is LED rings, illuminated cubes, and violet ballrooms, so the whole site is
