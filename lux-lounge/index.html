@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lux Lounge EFR | Luxury Event Furniture Rentals &amp; Custom Fabrication</title>
+<meta name="description" content="Luxury lounge furniture rentals, illuminated furniture, and custom fabrication for events nationwide. Trusted at the Oscars Governors Ball, Emmys, Grammys, and Super Bowl since 2004. Call (888) 247-4411.">
+<meta name="theme-color" content="#0F0B1A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lux Lounge EFR | Anything you can imagine, we can create.">
+<meta property="og:description" content="Luxury event furniture rentals, custom fabrication, and full setup nationwide. Since 2004.">
+<!-- DEPLOY STEP: replace both with absolute live URLs -->
+<meta property="og:image" content="assets/img/hero-lit.jpg">
+<meta property="og:url" content="https://luxloungeefr.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F0B1A'/%3E%3Cellipse cx='32' cy='34' rx='22' ry='11' fill='none' stroke='%23FF5CA8' stroke-width='4'/%3E%3Cellipse cx='32' cy='28' rx='13' ry='6' fill='none' stroke='%238AA2FF' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero-night.jpg">
+<style>
+@property --glow{syntax:'<color>';inherits:true;initial-value:#FF5CA8}
+:root{
+  --canvas:#0F0B1A;--panel:#1A1428;--panel-2:#231B36;
+  --accent:#FF5CA8;--accent-hover:#FF7DBA;--accent-muted:rgba(255,92,168,.16);
+  --ring:#8AA2FF;--amber:#FFB979;
+  --text-primary:#F4EEF8;--text-secondary:#B9AECB;--line:rgba(185,174,203,.16);--line-strong:rgba(185,174,203,.42);
+  --display:'Syne',ui-sans-serif,system-ui,sans-serif;
+  --body:'DM Sans',ui-sans-serif,system-ui,sans-serif;
+  --mono:'DM Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.22,.8,.24,1);--ease-io:cubic-bezier(.65,0,.35,1);
+  --tshadow:0 1px 2px rgba(7,4,14,.95),0 3px 12px rgba(7,4,14,.78),0 10px 44px rgba(7,4,14,.8);
+  --pad:clamp(20px,5vw,72px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{overflow-x:hidden;overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:hidden;overflow-x:clip;background:var(--canvas);color:var(--text-primary);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;animation:pagein .9s var(--ease) both}
+@keyframes pagein{from{opacity:0}to{opacity:1}}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-60px;z-index:200;background:var(--accent);color:#1a0712;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:600;transition:top .3s var(--ease)}
+.skip:focus{top:16px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+main:focus{outline:none}
+
+/* fixed environment layer */
+.env{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.env::before,.env::after{content:"";position:absolute;width:70vmax;height:70vmax;border-radius:50%;filter:blur(90px);opacity:.22;will-change:transform}
+.env::before{background:radial-gradient(circle,#5a2a8a 0%,transparent 65%);left:-20vmax;top:-10vmax;animation:drift1 90s linear infinite;animation-delay:-20s}
+.env::after{background:radial-gradient(circle,#26357a 0%,transparent 65%);right:-25vmax;bottom:-20vmax;animation:drift2 110s linear infinite;animation-delay:-45s}
+@keyframes drift1{0%{transform:translate(0,0)}50%{transform:translate(30vw,40vh)}100%{transform:translate(0,0)}}
+@keyframes drift2{0%{transform:translate(0,0)}50%{transform:translate(-30vw,-35vh)}100%{transform:translate(0,0)}}
+.grain{position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:80;display:flex;align-items:center;gap:24px;padding:16px var(--pad);transition:background .5s var(--ease),backdrop-filter .5s var(--ease),padding .5s var(--ease)}
+.nav.solid{background:rgba(15,11,26,.72);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);padding-top:12px;padding-bottom:12px;box-shadow:0 1px 0 var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand svg{width:38px;height:24px;overflow:visible}
+.brand b{font:800 18px/1 var(--display);letter-spacing:.08em}
+.brand small{font:400 11px/1 var(--mono);letter-spacing:.18em;color:var(--text-secondary);margin-left:2px}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:14px;letter-spacing:.02em;color:var(--text-secondary);transition:color .3s var(--ease)}
+.nav ul a:hover{color:var(--text-primary)}
+.nav .tel{font:400 13px/1 var(--mono);letter-spacing:.04em;text-decoration:none;color:var(--text-secondary);white-space:nowrap;transition:color .3s var(--ease)}
+.nav .tel:hover{color:var(--text-primary)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:14px 24px;font:600 15px/1 var(--body);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease),transform .35s var(--ease),box-shadow .35s var(--ease);text-shadow:none;white-space:nowrap}
+.btn-accent{background:var(--accent);color:#22071a;box-shadow:0 0 0 0 rgba(255,92,168,0)}
+.btn-accent:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 10px 40px -8px rgba(255,92,168,.55)}
+.btn-ghost{border-color:var(--line-strong);color:var(--text-primary);background:rgba(15,11,26,.35);backdrop-filter:blur(6px)}
+.btn-ghost:hover{border-color:var(--text-primary);transform:translateY(-2px)}
+.btn-sm{padding:11px 18px;font-size:14px}
+.menu-btn{display:none;background:none;border:1px solid var(--line-strong);border-radius:999px;padding:10px 16px;font-size:14px;cursor:pointer}
+@media (max-width:1060px){.nav ul{display:none}}
+@media (max-width:640px){.nav .tel{display:none}.nav .btn-sm{display:none}.menu-btn{display:inline-flex}}
+.drawer{position:fixed;inset:0;z-index:79;background:rgba(15,11,26,.96);backdrop-filter:blur(10px);display:flex;flex-direction:column;justify-content:center;gap:6px;padding:90px var(--pad) 40px;opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility .45s}
+.drawer.open{opacity:1;visibility:visible}
+.drawer a{font:700 clamp(30px,8vw,44px)/1.25 var(--display);text-decoration:none}
+.drawer .btn{margin-top:22px;align-self:flex-start;font-size:16px}
+
+/* hero */
+.hero{position:relative;height:520vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#06040c}
+.cam{position:absolute;inset:-6%;transform-origin:38% 30%;will-change:transform;transform:translate3d(0,var(--ty,10vh),0) scale(var(--s,1.6))}
+.cam img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+.cam .lit{opacity:var(--lit,0);will-change:opacity}
+.dark{position:absolute;inset:0;background:#05030a;opacity:var(--dk,.5);pointer-events:none}
+#bokeh{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen;opacity:.85}
+.scrim{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 120% 90% at 50% 45%,rgba(10,6,20,0) 38%,rgba(10,6,20,.62) 100%),linear-gradient(to bottom,rgba(10,6,20,.45),rgba(10,6,20,0) 22%)}
+.band{position:absolute;z-index:3;text-shadow:var(--tshadow);opacity:1}
+.js .band{opacity:0}
+.band::before{content:"";position:absolute;inset:-30% -18%;z-index:-1;pointer-events:none;opacity:calc(.25 + .75*var(--k,1));background:radial-gradient(ellipse 70% 62% at 50% 50%,rgba(8,5,16,var(--sa,.66)) 0%,rgba(8,5,16,calc(var(--sa,.66)*.66)) 46%,rgba(8,5,16,0) 76%)}
+.band .btn{text-shadow:none}
+.h-xl{font:800 clamp(42px,6.4vw,112px)/.98 var(--display);letter-spacing:-.025em;margin:0}
+.h-l{font:800 clamp(38px,5.4vw,92px)/1 var(--display);letter-spacing:-.025em;margin:0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:400 12px/1.2 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--text-secondary)}
+.eyebrow::before{content:"";width:26px;height:1px;background:currentColor;opacity:.7}
+.b1{left:var(--pad);bottom:15vh;--sa:.62}
+.b1 .h-xl{max-width:11ch}
+.b1 .eyebrow{margin-bottom:22px}
+.b2{right:var(--pad);top:34vh;text-align:right;--sa:.6}
+.b2 .h-xl{max-width:10ch;margin-left:auto}
+.b3{left:var(--pad);top:30vh;--sa:.68}
+.b3 .h-l{max-width:12ch}
+.b3 .sub3{max-width:34ch;color:#e6dcef;margin:22px 0 0;font-size:clamp(16px,1.3vw,19px)}
+.b4{right:var(--pad);top:22vh;max-width:min(620px,48vw);--sa:.72}
+.b4 .h-l{font-size:clamp(38px,4.6vw,80px)}
+.b4 .sub{margin:22px 0 30px;color:#eee4f4;font-size:clamp(16px,1.3vw,19px);max-width:38ch;opacity:var(--ks,1);transform:translateY(calc((1 - var(--ks,1))*14px))}
+.b4 .row{display:flex;flex-wrap:wrap;gap:12px;opacity:var(--kb,1);transform:translateY(calc((1 - var(--kb,1))*14px))}
+/* split text */
+.w{display:inline-block;white-space:nowrap}
+.c{display:inline-block}
+/* entrance a: blur-to-sharp (two stacked copies, opacity only) */
+.bts{position:relative;display:block}
+.bts .soft{position:absolute;inset:0;filter:blur(12px);opacity:calc(1 - var(--k,1));pointer-events:none}
+.bts .sharp{opacity:var(--k,1);display:block}
+/* entrance b: LED chase */
+.chase .c{--kc:clamp(0,(var(--k,0) - var(--th,0))*5,1);opacity:calc(.1 + .9*var(--kc));color:rgb(calc(140 + 104*var(--kc)) calc(150 + 88*var(--kc)) calc(255 - 7*var(--kc)))}
+/* entrance c: word punch */
+.punch .w{--kc:clamp(0,(var(--k,0) - var(--th,0))*3,1);--ks:clamp(0,(var(--k,0) - var(--th,0) - var(--sd,.1))*var(--ss,3.2),1);opacity:var(--kc);transform:scale(calc(.6 + (.4 + var(--ov,.12))*var(--kc) - var(--ov,.12)*var(--ks)))}
+.punch .w.em{--ov:.22;--sd:.16;--ss:2.6;color:var(--accent)}
+.b3 .sub3{opacity:clamp(0,(var(--k,0) - .55)*3,1)}
+/* entrance d: word rise */
+.rise .w{--kc:clamp(0,(var(--k,0) - var(--th,0))*3.2,1);opacity:var(--kc);transform:translateY(calc((1 - var(--kc))*.5em))}
+.hud{position:absolute;right:var(--pad);bottom:28px;z-index:4;display:flex;align-items:center;gap:12px;padding:10px 14px;font:400 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#d9cfe6}
+.chip{background:rgba(12,8,22,.55);border:1px solid rgba(138,162,255,.22);border-radius:12px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);text-shadow:0 1px 3px rgba(5,3,10,.85)}
+.hud .meter{width:84px;height:3px;border-radius:3px;background:rgba(185,174,203,.2);overflow:hidden}
+.hud .meter i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--ring),var(--accent));transform-origin:left;transform:scaleX(var(--lv,0))}
+.credit{position:absolute;left:var(--pad);bottom:28px;z-index:4;padding:10px 14px;font:400 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#d9cfe6}
+.cue{position:absolute;left:50%;bottom:30px;z-index:4;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;font:400 10px/1 var(--mono);letter-spacing:.24em;text-transform:uppercase;color:#cfc4dc;opacity:calc(1 - var(--p,0)*8)}
+.cue span{width:1px;height:36px;background:linear-gradient(var(--ring),transparent);animation:cue 2.4s var(--ease) infinite;animation-delay:-.6s;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@media (max-height:560px){.hud,.credit,.cue{display:none}}
+/* static hero (reduced motion) */
+.static .hero{height:auto}
+.static .stage{position:relative;height:100vh;height:100svh;min-height:600px}
+.static .cam{transform:none;inset:0}
+.static .cam .lit{opacity:1}
+.static .dark{opacity:.08}
+.static .b1,.static .b2,.static .b3{display:none}
+.static .b4{opacity:1!important;visibility:visible!important;--k:1!important;--ks:1!important;--kb:1!important}
+.static .cue,.static .hud{display:none}
+.static .b4 .static-eyebrow{display:inline-flex}
+.static-eyebrow{display:none;margin-bottom:18px}
+@media (max-width:720px){
+  .hero{height:400vh}
+  .b1,.b2,.b3,.b4{left:var(--pad);right:var(--pad);top:auto;bottom:16vh;text-align:left;max-width:none}
+  .b2 .h-xl{margin-left:0}
+  .b4{bottom:11vh}
+  .band::before{inset:-40% -30%}
+  .hud{display:none}
+  .credit{bottom:auto;top:84px;font-size:10px}
+  .cam{inset:-4%}
+  .cam img{object-position:38% 40%}
+}
+
+/* sections shared */
+section{position:relative}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+.sec{padding:clamp(90px,13vw,180px) 0}
+.kicker{font:400 12px/1.2 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--ring);display:flex;align-items:center;gap:12px;margin:0 0 22px}
+.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ring);box-shadow:0 0 12px var(--ring)}
+.h2{font:800 clamp(36px,5vw,76px)/1.02 var(--display);letter-spacing:-.025em;margin:0}
+.lede{color:var(--text-secondary);font-size:clamp(17px,1.4vw,20px);max-width:52ch;margin:24px 0 0}
+.h2.m{font-size:clamp(34px,3.9vw,62px)}
+.lede strong{color:var(--text-primary);font-weight:500}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.in .rv,.rv.in{opacity:1;transform:none}
+.in .rv:nth-child(2){transition-delay:.09s}.in .rv:nth-child(3){transition-delay:.18s}.in .rv:nth-child(4){transition-delay:.27s}.in .rv:nth-child(5){transition-delay:.36s}.in .rv:nth-child(6){transition-delay:.45s}
+.settled .rv,.settled .rv:nth-child(n){transition-delay:0s!important}
+/* ring divider (signature) */
+.ringline{display:block;width:min(1100px,90vw);height:120px;margin:0 auto;overflow:visible}
+.ringline ellipse{fill:none;stroke-width:1.4;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.4s var(--ease-io)}
+.ringline ellipse:nth-child(1){stroke:var(--ring);filter:drop-shadow(0 0 6px rgba(138,162,255,.8))}
+.ringline ellipse:nth-child(2){stroke:rgba(255,92,168,.7);transition-delay:.25s}
+.ringline ellipse:nth-child(3){stroke:rgba(138,162,255,.35);transition-delay:.5s}
+.ringline.in ellipse{stroke-dashoffset:0}
+
+/* marquee */
+.proof{padding:44px 0;border-block:1px solid var(--line);overflow:hidden;background:linear-gradient(90deg,rgba(26,20,40,.6),rgba(15,11,26,.2),rgba(26,20,40,.6))}
+.proof .lbl{text-align:center;font:400 11px/1 var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--text-secondary);margin:0 0 22px}
+.track{display:flex;width:max-content;animation:marq 70s linear infinite;animation-delay:-12s}
+.track span{font:700 clamp(20px,2.2vw,30px)/1 var(--display);letter-spacing:-.01em;padding:0 30px;color:#d8cde6;white-space:nowrap;display:flex;align-items:center;gap:60px}
+.track span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);opacity:.7;margin-left:30px;margin-right:-30px}
+@keyframes marq{to{transform:translateX(-50%)}}
+.off .track,.off .env::before,.off .env::after{animation-play-state:paused}
+
+/* promise */
+.promise .grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,110px);align-items:start}
+.promise .stick{position:sticky;top:120px}
+.plist{list-style:none;margin:0;padding:0;counter-reset:p}
+.plist li{position:relative;padding:38px 0 38px 84px;border-top:1px solid var(--line)}
+.plist li:last-child{border-bottom:1px solid var(--line)}
+.plist .n{position:absolute;left:0;top:40px;font:400 13px/1 var(--mono);color:var(--ring);letter-spacing:.1em;width:52px;height:52px;border-radius:50%;border:1px solid rgba(138,162,255,.35);display:grid;place-items:center}
+.plist .n::after{content:"";position:absolute;inset:-1px;border-radius:50%;box-shadow:0 0 22px rgba(138,162,255,.5);opacity:0;animation:pulse 5s ease-in-out infinite}
+.plist li:nth-child(1) .n::after{animation-delay:-1s}.plist li:nth-child(2) .n::after{animation-delay:-2.6s}.plist li:nth-child(3) .n::after{animation-delay:-4.1s}
+@keyframes pulse{0%,100%{opacity:0}50%{opacity:1}}
+.plist h3{font:700 clamp(24px,2.3vw,32px)/1.1 var(--display);margin:0 0 12px;letter-spacing:-.01em}
+.plist p{margin:0;color:var(--text-secondary);max-width:46ch}
+.plist blockquote{margin:18px 0 0;padding:0 0 0 16px;border-left:2px solid var(--accent);font-size:15px;color:#e3d8ee;max-width:48ch}
+.plist cite{display:block;margin-top:6px;font:400 11px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--text-secondary);font-style:normal}
+
+/* collections rail */
+.col-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.rail-ctrl{display:flex;gap:10px}
+.rail-ctrl button{width:52px;height:52px;border-radius:50%;border:1px solid var(--line-strong);background:transparent;cursor:pointer;display:grid;place-items:center;transition:border-color .3s var(--ease),background .3s var(--ease)}
+.rail-ctrl button:hover{border-color:var(--text-primary);background:rgba(255,255,255,.04)}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:54px var(--pad) 20px;margin-top:10px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail.drag{cursor:grabbing;scroll-snap-type:none}
+.card{flex:0 0 clamp(280px,30vw,430px);scroll-snap-align:start;position:relative;border-radius:22px;overflow:hidden;background:var(--panel);aspect-ratio:4/5;isolation:isolate;user-select:none}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.4s var(--ease);pointer-events:none}
+.card:hover img{transform:scale(1.1)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,6,20,.95) 0%,rgba(10,6,20,.55) 34%,rgba(10,6,20,0) 62%);z-index:1}
+.card .meta{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px}
+.card .tag{font:400 11px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--ring)}
+.card h3{font:700 clamp(26px,2.4vw,34px)/1.05 var(--display);margin:10px 0 8px;letter-spacing:-.01em}
+.card p{margin:0;color:#ddd2ea;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.chips a{font-size:14px;text-decoration:none;padding:9px 16px;border:1px solid var(--line-strong);border-radius:999px;color:var(--text-secondary);transition:color .3s var(--ease),border-color .3s var(--ease),background .3s var(--ease)}
+.chips a:hover{color:var(--text-primary);border-color:var(--accent);background:var(--accent-muted)}
+.chips-lbl{font:400 12px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--text-secondary);margin:56px 0 0}
+
+/* glow interactive */
+.glow{background:radial-gradient(ellipse 60% 60% at 50% 60%,color-mix(in srgb,var(--glow) 12%,transparent),transparent 70%)}
+.glow .grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(30px,5vw,90px);align-items:center}
+.scene{position:relative;border-radius:28px;background:linear-gradient(180deg,#120d20,#0b0815);border:1px solid var(--line);padding:clamp(14px,2vw,26px);overflow:hidden}
+.scene svg{width:100%;height:auto;display:block;overflow:visible}
+.scene .lf{fill:var(--glow);opacity:calc(.06 + .94*var(--on,0));transition:opacity .9s var(--ease)}
+.scene .halo{fill:var(--glow);opacity:calc(var(--on,0)*.55);filter:url(#blur);transition:opacity 1.2s var(--ease)}
+.scene .edge{fill:none;stroke:rgba(230,220,245,.55);stroke-width:1.4}
+.scene .floorglow{fill:var(--glow);opacity:calc(var(--on,0)*.28);filter:url(#blur2);transition:opacity 1.4s var(--ease)}
+.scene [data-d="1"]{transition-delay:.05s}.scene [data-d="2"]{transition-delay:.25s}.scene [data-d="3"]{transition-delay:.45s}.scene [data-d="4"]{transition-delay:.65s}.scene [data-d="5"]{transition-delay:.85s}
+.remote{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:34px}
+.power{position:relative;width:88px;height:88px;border-radius:50%;border:none;background:radial-gradient(circle at 50% 40%,#2a2140,#150f24);cursor:pointer;display:grid;place-items:center;touch-action:none;-webkit-user-select:none;user-select:none;box-shadow:inset 0 0 0 1px var(--line-strong)}
+.power svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.power circle{fill:none;stroke-width:3}
+.power .bg{stroke:rgba(185,174,203,.18)}
+.power .pr{stroke:var(--glow);stroke-dasharray:264;stroke-dashoffset:calc(264*(1 - var(--hold,0)));filter:drop-shadow(0 0 6px var(--glow))}
+.power .ico{width:26px;height:26px;position:relative;transform:none}
+.power.done{box-shadow:inset 0 0 0 1px var(--glow),0 0 40px -6px var(--glow)}
+.hint{font:400 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--text-secondary);max-width:22ch}
+.swatches{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap;opacity:.35;pointer-events:none;transition:opacity .6s var(--ease)}
+.lit-on .swatches{opacity:1;pointer-events:auto}
+.sw{width:44px;height:44px;border-radius:50%;border:2px solid transparent;cursor:pointer;background:var(--c);box-shadow:0 0 18px -2px var(--c);transition:transform .3s var(--ease),border-color .3s var(--ease)}
+.sw:hover{transform:scale(1.1)}
+.sw[aria-pressed="true"]{border-color:#fff}
+.glow-note{margin-top:26px;color:var(--text-secondary);font-size:15px;opacity:0;transform:translateY(10px);transition:opacity .8s var(--ease) .6s,transform .8s var(--ease) .6s}
+.lit-on .glow-note{opacity:1;transform:none}
+.glow-note a{color:var(--text-primary)}
+
+/* events bento */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(150px,15vw,230px);gap:16px;margin-top:64px}
+.tile{position:relative;overflow:hidden;border-radius:18px;background:var(--panel);margin:0}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),filter 1s var(--ease);filter:saturate(.92)}
+.tile:hover img{transform:scale(1.06);filter:saturate(1.1)}
+.tile figcaption{position:absolute;left:12px;bottom:12px;right:12px;padding:9px 12px;font:400 11px/1.35 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#eee5f6;width:fit-content;max-width:calc(100% - 24px)}
+.t1{grid-column:span 7;grid-row:span 2}.t2{grid-column:span 5;grid-row:span 1}.t3{grid-column:span 5;grid-row:span 1}
+.t4{grid-column:span 4;grid-row:span 2}.t5{grid-column:span 4;grid-row:span 1}.t6{grid-column:span 4;grid-row:span 1}
+.t7{grid-column:span 4;grid-row:span 1}.t8{grid-column:span 4;grid-row:span 1}
+.more{margin-top:34px;display:flex;justify-content:flex-end}
+.link{font:500 15px/1 var(--body);text-decoration:none;display:inline-flex;gap:10px;align-items:center;color:var(--text-primary);border-bottom:1px solid var(--line-strong);padding-bottom:6px;transition:border-color .3s var(--ease),gap .3s var(--ease)}
+.link:hover{border-color:var(--accent);gap:14px}
+
+/* custom */
+.custom{background:linear-gradient(180deg,transparent,rgba(26,20,40,.55) 18%,rgba(26,20,40,.55) 82%,transparent)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:70px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.step .ph{position:relative;aspect-ratio:4/3;overflow:hidden}
+.step .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.step:hover .ph img{transform:scale(1.05)}
+.step .ph svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.step .ph svg path,.step .ph svg rect,.step .ph svg line{fill:none;stroke:var(--ring);stroke-width:1.3;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.6s var(--ease-io) .3s;filter:drop-shadow(0 0 4px rgba(138,162,255,.9))}
+.steps.in .step .ph svg *{stroke-dashoffset:0}
+.step .bd{padding:26px 26px 30px}
+.step .n{font:400 12px/1 var(--mono);letter-spacing:.2em;color:var(--accent)}
+.step h3{font:700 26px/1.1 var(--display);margin:12px 0 10px;letter-spacing:-.01em}
+.step p{margin:0;color:var(--text-secondary);font-size:16px}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.services a{padding:22px 18px 22px 0;border-bottom:1px solid var(--line);text-decoration:none;display:flex;justify-content:space-between;gap:10px;align-items:center;color:var(--text-secondary);font-size:15px;transition:color .3s var(--ease),padding .4s var(--ease)}
+.services a:hover{color:var(--text-primary);padding-left:8px}
+.services a span{color:var(--accent);opacity:0;transition:opacity .3s var(--ease)}
+.services a:hover span{opacity:1}
+.trade{margin-top:56px;display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;padding:28px 32px;border-radius:22px;border:1px solid rgba(138,162,255,.28);background:linear-gradient(90deg,rgba(138,162,255,.08),rgba(255,92,168,.06))}
+.trade b{font:700 22px/1.15 var(--display)}
+.trade p{margin:0;color:var(--text-secondary);font-size:15px}
+
+/* packages */
+.tabs{display:inline-flex;gap:6px;padding:6px;border-radius:999px;border:1px solid var(--line-strong);margin-top:44px;flex-wrap:wrap}
+.tabs button{border:none;background:transparent;border-radius:999px;padding:12px 20px;cursor:pointer;font-size:15px;color:var(--text-secondary);transition:background .35s var(--ease),color .35s var(--ease)}
+.tabs button[aria-selected="true"]{background:var(--text-primary);color:var(--canvas)}
+.panel{margin-top:30px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.panel[hidden]{display:none}
+.pk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:18px 20px;border-radius:14px;background:var(--panel);border:1px solid var(--line);animation:pkin .6s var(--ease) both}
+.pk b{font-weight:500}
+.pk span{font:400 12px/1 var(--mono);color:var(--ring);letter-spacing:.08em;white-space:nowrap}
+.panel .pk:nth-child(2){animation-delay:.04s}.panel .pk:nth-child(3){animation-delay:.08s}.panel .pk:nth-child(4){animation-delay:.12s}.panel .pk:nth-child(5){animation-delay:.16s}.panel .pk:nth-child(6){animation-delay:.2s}.panel .pk:nth-child(7){animation-delay:.24s}.panel .pk:nth-child(8){animation-delay:.28s}.panel .pk:nth-child(9){animation-delay:.32s}.panel .pk:nth-child(10){animation-delay:.36s}
+@keyframes pkin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.sets{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:70px}
+.set{padding:28px;border-radius:20px;background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);position:relative;overflow:hidden}
+.set::before{content:"";position:absolute;width:220px;height:90px;border-radius:50%;border:1px solid rgba(138,162,255,.3);right:-60px;top:-30px;box-shadow:0 0 30px rgba(138,162,255,.15)}
+.set h3{font:700 24px/1.1 var(--display);margin:0 0 6px}
+.set .seats{font:400 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.set ul{margin:18px 0 0;padding:0;list-style:none;color:var(--text-secondary);font-size:15px}
+.set li{padding:7px 0;border-top:1px solid var(--line)}
+.fine{margin-top:26px;color:var(--text-secondary);font-size:14px}
+
+/* rewards */
+.rewards .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center}
+.tiers{display:grid;gap:14px}
+.tier{display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:24px 26px;border-radius:20px;border:1px solid var(--line);background:var(--panel);position:relative;overflow:hidden}
+.tier .bar{grid-column:1/-1;height:4px;border-radius:4px;background:rgba(185,174,203,.14);overflow:hidden;margin-top:12px}
+.tier .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--c1),var(--c2));transform-origin:left;transform:scaleX(0);transition:transform 1.8s var(--ease-io)}
+.tiers.in .tier .bar i{transform:scaleX(var(--w))}
+.tiers.in .tier:nth-child(2) .bar i{transition-delay:.2s}.tiers.in .tier:nth-child(3) .bar i{transition-delay:.4s}
+.tier h3{margin:0;font:700 22px/1.2 var(--display)}
+.tier .pts{font:400 13px/1 var(--mono);color:var(--text-secondary);letter-spacing:.06em;align-self:center}
+.tier .off{grid-row:1/3;grid-column:2;font:800 clamp(34px,3.4vw,48px)/1 var(--display);align-self:center;text-align:right}
+.tier .off small{display:block;font:400 11px/1.3 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--text-secondary)}
+.tier .perk{grid-column:1/-1;color:var(--text-secondary);font-size:14px;margin:4px 0 0}
+.bonus{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.bonus span{font:400 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;border-radius:999px;background:var(--accent-muted);color:#ffd2e7}
+
+/* sustainability */
+.sus .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center}
+.loop{position:relative;aspect-ratio:1;max-width:560px;width:100%;margin:0 auto}
+.loop svg{width:100%;height:100%;overflow:visible}
+.loop .track-c{fill:none;stroke:rgba(185,174,203,.14);stroke-width:1}
+.loop .draw{fill:none;stroke:url(#lg);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 3s var(--ease-io)}
+.loop.in .draw{stroke-dashoffset:0}
+.loop .dot{fill:var(--accent);filter:drop-shadow(0 0 6px var(--accent))}
+.loop .spin{transform-origin:280px 280px;animation:spin 40s linear infinite;animation-delay:-8s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.loop .mid{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24%}
+.loop .mid b{font:800 clamp(24px,2.6vw,36px)/1.05 var(--display);display:block}
+.loop .mid span{font:400 11px/1.4 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--text-secondary);display:block;margin-top:10px}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px;margin-top:44px}
+.pillars h3{margin:0 0 6px;font:400 12px/1.3 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ring)}
+.pillars p{margin:0;color:var(--text-secondary);font-size:15px}
+
+/* reviews */
+.quotes{columns:3 300px;column-gap:18px;margin-top:64px}
+.q{break-inside:avoid;margin:0 0 18px;padding:30px;border-radius:20px;background:var(--panel);border:1px solid var(--line)}
+.q p{margin:0;font-size:17px;line-height:1.55;color:#eae0f2}
+.q .stars{color:var(--amber);letter-spacing:3px;font-size:14px;margin-bottom:14px}
+.q footer{margin-top:18px;font:400 11px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--text-secondary)}
+.q.big p{font:700 clamp(22px,2vw,28px)/1.25 var(--display);letter-spacing:-.01em}
+
+/* reach */
+.reach .cities{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:40px}
+.reach .cities span{font:800 clamp(28px,4.2vw,64px)/1.08 var(--display);letter-spacing:-.025em;color:rgba(244,238,248,.2);transition:color .5s var(--ease),text-shadow .5s var(--ease)}
+.reach .cities span:hover,.reach .cities span.hq{color:var(--text-primary);text-shadow:0 0 30px rgba(255,92,168,.35)}
+.wh{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:60px}
+.wh div{padding:24px 26px;border-radius:18px;border:1px solid var(--line);background:rgba(26,20,40,.6)}
+.wh b{font:700 20px/1.2 var(--display);display:block;margin-bottom:8px}
+.wh p{margin:0;color:var(--text-secondary);font-size:15px}
+.badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;align-items:baseline}
+.badges span{font:400 12px/1 var(--mono);letter-spacing:.16em;padding:10px 14px;border:1px solid var(--line-strong);border-radius:8px;color:var(--text-secondary)}
+
+/* faq */
+.faq .grid{display:grid;grid-template-columns:4fr 8fr;gap:clamp(30px,6vw,100px)}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:26px 50px 26px 0;position:relative;font:600 clamp(18px,1.5vw,21px)/1.35 var(--body)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:14px;margin-top:-7px;background:linear-gradient(var(--text-primary),var(--text-primary)) center/14px 1.5px no-repeat,linear-gradient(var(--text-primary),var(--text-primary)) center/1.5px 14px no-repeat;transition:transform .4s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details .ans{padding:0 50px 28px 0;color:var(--text-secondary);max-width:66ch}
+details .ans p{margin:0}
+
+/* quote */
+.quote{padding-bottom:clamp(80px,10vw,140px)}
+.quote .box{position:relative;border-radius:32px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.quote .box>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32}
+.quote .box::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(15,11,26,.96) 30%,rgba(15,11,26,.75) 60%,rgba(15,11,26,.55));z-index:1}
+.quote .inner{position:relative;z-index:2;display:grid;grid-template-columns:5fr 7fr;gap:clamp(30px,5vw,80px);padding:clamp(28px,5vw,72px)}
+.quote .call{margin-top:36px;display:grid;gap:8px}
+.quote .call a.big{white-space:nowrap;font:800 clamp(24px,3vw,42px)/1 var(--display);text-decoration:none;letter-spacing:-.01em}
+.quote .call small{font:400 12px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--text-secondary)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{display:grid;gap:8px}
+.f.full{grid-column:1/-1}
+.f label{font:400 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--text-secondary)}
+.f input,.f select,.f textarea{width:100%;border-radius:12px;border:1px solid rgba(185,174,203,.38);background:rgba(10,7,18,.7);padding:14px 16px;font-size:16px;transition:border-color .3s var(--ease),box-shadow .3s var(--ease)}
+.f textarea{min-height:120px;resize:vertical}
+.f select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#B9AECB 50%),linear-gradient(135deg,#B9AECB 50%,transparent 50%);background-position:calc(100% - 20px) 52%,calc(100% - 15px) 52%;background-size:5px 5px;background-repeat:no-repeat}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-muted)}
+.f input::placeholder,.f textarea::placeholder{color:#8c80a0}
+.submit{grid-column:1/-1;display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:6px}
+.submit .note{font-size:13px;color:var(--text-secondary);max-width:40ch}
+.done-msg{display:none;grid-column:1/-1;padding:22px 24px;border-radius:16px;border:1px solid var(--accent);background:var(--accent-muted)}
+.done-msg b{font:700 22px/1.2 var(--display);display:block;margin-bottom:6px}
+.done-msg p{margin:0;color:#f0e4f5}
+form.sent .done-msg{display:block}
+
+/* footer */
+.foot{border-top:1px solid var(--line);padding:70px 0 40px;font-size:15px;color:var(--text-secondary)}
+.foot .grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
+.foot h4{font:400 11px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--text-primary);margin:0 0 18px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.foot a{text-decoration:none;transition:color .3s var(--ease)}
+.foot a:hover{color:var(--text-primary)}
+.foot .motto{font:800 clamp(26px,2.6vw,36px)/1.08 var(--display);color:var(--text-primary);margin:18px 0 14px;letter-spacing:-.01em;max-width:16ch}
+.foot .legal{margin-top:60px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px}
+
+@media (max-width:980px){
+  .promise .grid,.glow .grid,.rewards .grid,.sus .wrap,.faq .grid,.quote .inner{grid-template-columns:1fr}
+  .promise .stick{position:static}
+  .steps,.sets,.wh{grid-template-columns:1fr 1fr}
+  .services{grid-template-columns:1fr 1fr}
+  .foot .grid{grid-template-columns:1fr 1fr}
+  .trade{grid-template-columns:1fr}
+  .bento{grid-template-columns:repeat(6,1fr)}
+  .t1{grid-column:span 6}.t2,.t3,.t5,.t6,.t7,.t8{grid-column:span 3}.t4{grid-column:span 3;grid-row:span 1}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .steps,.sets,.wh,.services,.pillars{grid-template-columns:1fr}
+  form{grid-template-columns:1fr}
+  .plist li{padding-left:70px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+  .t1{grid-column:span 2;grid-row:span 2}.t2,.t3,.t4,.t5,.t6,.t7,.t8{grid-column:span 1;grid-row:span 1}
+  .foot .grid{grid-template-columns:1fr}
+  .card{flex-basis:78vw}
+  .tabs button{padding:10px 14px;font-size:14px}
+}
+@media (pointer:coarse){.btn{min-height:44px}.tabs button{min-height:44px}.chips a{min-height:44px;display:inline-flex;align-items:center}}
+
+/* reduced motion: complete, final states */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;transition-delay:0s!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+  .ringline ellipse,.step .ph svg *,.loop .draw{stroke-dashoffset:0}
+  .tier .bar i{transform:scaleX(var(--w))}
+}
+.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="env" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<nav class="nav" id="nav" aria-label="Main">
+  <a class="brand" href="#top" aria-label="Lux Lounge EFR home">
+    <svg viewBox="0 0 38 24" aria-hidden="true"><ellipse cx="19" cy="14" rx="17" ry="8" fill="none" stroke="#FF5CA8" stroke-width="2"/><ellipse cx="19" cy="9.5" rx="9.5" ry="4.2" fill="none" stroke="#8AA2FF" stroke-width="1.6"/></svg>
+    <b>LUX LOUNGE</b><small>EFR</small>
+  </a>
+  <ul>
+    <li><a href="#collections">Collections</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#custom">Custom</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#rewards">Rewards</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a class="tel" href="tel:+18882474411">(888) 247-4411</a>
+  <a class="btn btn-accent btn-sm" href="#quote">Request a quote</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer">Menu</button>
+</nav>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <a href="#collections">Collections</a><a href="#events">Events</a><a href="#custom">Custom</a><a href="#packages">Packages</a><a href="#rewards">Rewards</a><a href="#faq">FAQ</a>
+  <a class="btn btn-accent" href="#quote">Request a quote</a>
+  <a class="btn btn-ghost" href="tel:+18882474411">Call (888) 247-4411</a>
+</div>
+
+<main id="main" tabindex="-1">
+<span id="top"></span>
+<!-- HERO: Lights Up -->
+<section class="hero" id="hero" aria-label="Introduction">
+  <div class="stage" id="stage">
+    <div class="cam" id="cam" aria-hidden="true">
+      <img src="assets/img/hero-night.jpg" alt="" width="1920" height="1366" fetchpriority="high">
+      <img class="lit" src="assets/img/hero-lit.jpg" alt="" width="1920" height="1366">
+    </div>
+    <div class="dark" aria-hidden="true"></div>
+    <canvas id="bokeh" aria-hidden="true"></canvas>
+    <div class="scrim" aria-hidden="true"></div>
+
+    <div class="band b1" data-a="0" data-b="0.22" data-first>
+      <div class="eyebrow">Lux Lounge EFR &nbsp;·&nbsp; Since 2004</div>
+      <h1 class="h-xl"><span class="sr">Lux Lounge EFR, luxury event furniture rentals. </span><span class="bts" aria-hidden="true"><span class="soft">Every great room starts in the dark.</span><span class="sharp">Every great room starts in the dark.</span></span><span class="sr">Every great room starts in the dark.</span></h1>
+    </div>
+    <div class="band b2" data-a="0.27" data-b="0.49" data-ramp="0.06">
+      <p class="h-xl chase" data-split="chars">Then the lights come up.</p>
+    </div>
+    <div class="band b3" data-a="0.54" data-b="0.75" data-ramp="0.05">
+      <p class="h-l punch" data-split="words" data-em="Oscars.">Oscars. Emmys. Grammys. Super Bowl.</p>
+      <p class="sub3">Governors Balls, backstage lounges, and VIP rooms, furnished by Lux since 2004.</p>
+    </div>
+    <div class="band b4" data-a="0.8" data-b="1" data-last data-ramp="0.12">
+      <div class="eyebrow static-eyebrow">Lux Lounge EFR &nbsp;·&nbsp; Since 2004</div>
+      <h2 class="h-l rise" data-split="words">Anything you can imagine, we can create.</h2>
+      <p class="sub">Luxury lounge furniture, custom fabrication, and full setup for events nationwide.</p>
+      <div class="row">
+        <a class="btn btn-accent" href="#quote">Request a quote</a>
+        <a class="btn btn-ghost" href="tel:+18882474411">Call (888) 247-4411</a>
+      </div>
+    </div>
+
+    <div class="credit chip">85th Academy Awards Governors Ball<br>Furnished by Lux Lounge</div>
+    <div class="hud chip" aria-hidden="true">House lights <span class="meter"><i></i></span> <span id="lv">0%</span></div>
+    <div class="cue" aria-hidden="true">Scroll<span></span></div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="proof" aria-label="Clients and events">
+  <p class="lbl">Trusted backstage at</p>
+  <div class="track" aria-hidden="true" id="track"></div>
+  <p class="sr">Clients include the Oscars Governors Ball, the Emmy Awards, the Grammys, the SAG Awards, the Super Bowl, Coachella, EDC, Warner Bros., Paramount Pictures, Disney, Microsoft, Red Bull, MTV, Bacardi, The Voice, Staples Center, Twitter, and KCON.</p>
+</section>
+
+<!-- PROMISE -->
+<section class="sec promise" aria-labelledby="promise-h">
+  <div class="wrap grid">
+    <div class="stick io">
+      <p class="kicker rv">Why planners come back</p>
+      <h2 class="h2 m rv" id="promise-h">The part nobody sees is the part we do best.</h2>
+      <p class="lede rv">Great rooms come down to delivery windows, clean cushions, and someone who answers the phone. <strong>That's the work we take most seriously.</strong></p>
+    </div>
+    <ol class="plist io">
+      <li class="rv"><span class="n">01</span><h3>On time. On the dot.</h3><p>Delivery, setup, and pickup on the schedule we promise. Our crews have handled union venues, stadium load-ins, and ballroom flips for twenty years.</p><blockquote>"They delivered and picked up the furniture right on time (literally on the dot for pickup!)"<cite>Amy G. · Creative workshop, Hollywood</cite></blockquote></li>
+      <li class="rv"><span class="n">02</span><h3>Clean, cared for, ready.</h3><p>Every piece is inspected and refreshed between events, and reupholstered when it needs it, before it ever reaches your room.</p><blockquote>"The furniture is CLEAN and well taken care of. I couldn't have asked for anything more."<cite>Katrece T. · Prom, Las Vegas</cite></blockquote></li>
+      <li class="rv"><span class="n">03</span><h3>One specialist, start to finish.</h3><p>A Lux design specialist works your venue, your guest count, and your budget, then stays with you through pickup.</p><blockquote>"Their understanding of how to approach a venue and an event was exact. They are reliable and have excellent follow through."<cite>Adam W.</cite></blockquote></li>
+    </ol>
+  </div>
+</section>
+
+<svg class="ringline io" viewBox="0 0 1100 120" aria-hidden="true"><ellipse cx="550" cy="60" rx="540" ry="44" pathLength="1"/><ellipse cx="550" cy="54" rx="380" ry="28" pathLength="1"/><ellipse cx="550" cy="48" rx="220" ry="14" pathLength="1"/></svg>
+
+<!-- COLLECTIONS -->
+<section class="sec collections" id="collections" aria-labelledby="col-h">
+  <div class="wrap col-head io">
+    <div>
+      <p class="kicker rv">The collections</p>
+      <h2 class="h2 rv" id="col-h">3,000+ styles, in the quantities big rooms need.</h2>
+      <p class="lede rv">Modern, mid-century, illuminated, tufted, and classic Victorian. Most pieces come in several colors and sizes, ready by the dozen.</p>
+    </div>
+    <div class="rail-ctrl rv">
+      <button type="button" data-dir="-1" aria-label="Previous collections"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3 5 9l6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      <button type="button" data-dir="1" aria-label="Next collections"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m7 3 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    </div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Collections, scroll sideways">
+    <article class="card"><img src="assets/img/ev-illuminated.jpg" alt="White tufted curved sofas beside glowing green and blue illuminated cubes" loading="lazy" width="1600" height="1200"><div class="meta"><span class="tag">Illuminated</span><h3>Lit from within.</h3><p>Cubes, bars, and tables that glow any color you choose.</p></div></article>
+    <article class="card"><img src="assets/img/ev-oscars-lounge.jpg" alt="Lounge with white banquette, plum chairs, and glowing black cocktail tables" loading="lazy" width="936" height="624"><div class="meta"><span class="tag">Glamour</span><h3>Awards season.</h3><p>Tufted, mirrored, and dressed for the Governors Ball.</p></div></article>
+    <article class="card"><img src="assets/img/ev-edc.jpg" alt="Red velvet curved sofa under red drapes at EDC Las Vegas" loading="lazy" width="1600" height="1066"><div class="meta"><span class="tag">Royal &amp; Speakeasy</span><h3>Velvet and drama.</h3><p>Deep color and curved banquettes for VIP rooms.</p></div></article>
+    <article class="card"><img src="assets/img/ev-pool.jpg" alt="Grey outdoor sectional with red pillows beside a hotel pool" loading="lazy" width="1600" height="900"><div class="meta"><span class="tag">Outdoor &amp; Teak</span><h3>Poolside, all day.</h3><p>Weather-ready sectionals at The Beverly Hilton.</p></div></article>
+    <article class="card"><img src="assets/img/ev-stylela.jpg" alt="White lounge set with a glowing round pod chair at LA Style Fashion Week" loading="lazy" width="1600" height="900"><div class="meta"><span class="tag">Chic Modern</span><h3>Clean white lines.</h3><p>A quiet backdrop that lets your brand take the room.</p></div></article>
+  </div>
+  <div class="wrap io">
+    <p class="chips-lbl rv">Shop every collection</p>
+    <div class="chips rv" id="chips"></div>
+    <div class="more rv"><a class="link" href="https://luxloungeefr.com/catalog">Download the catalog <span aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<!-- GLOW (interactive moment) -->
+<section class="sec glow" id="glow" aria-labelledby="glow-h">
+  <div class="wrap grid">
+    <div class="io">
+      <p class="kicker rv">Illuminated furniture</p>
+      <h2 class="h2 m rv" id="glow-h">Pick the glow.</h2>
+      <p class="lede rv">Our illuminated bars, cubes, and tables change color from a wireless remote. <strong>Hold the switch to bring this lounge up,</strong> then choose a color.</p>
+      <div class="remote rv">
+        <button class="power" id="power" type="button" aria-label="Hold to light the lounge">
+          <svg viewBox="0 0 88 88" aria-hidden="true"><circle class="bg" cx="44" cy="44" r="42"/><circle class="pr" cx="44" cy="44" r="42"/></svg>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8M6.3 7.3a8 8 0 1 0 11.4 0" fill="none" stroke="#F4EEF8" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <span class="hint" id="hint">Press and hold</span>
+      </div>
+      <div class="swatches" id="swatches" role="group" aria-label="Glow color">
+        <button class="sw" style="--c:#FF5CA8" data-c="#FF5CA8" aria-label="Magenta" aria-pressed="true"></button>
+        <button class="sw" style="--c:#7FD8FF" data-c="#7FD8FF" aria-label="Ice blue" aria-pressed="false"></button>
+        <button class="sw" style="--c:#9C7BFF" data-c="#9C7BFF" aria-label="Violet" aria-pressed="false"></button>
+        <button class="sw" style="--c:#FFB979" data-c="#FFB979" aria-label="Amber" aria-pressed="false"></button>
+        <button class="sw" style="--c:#5CF2B0" data-c="#5CF2B0" aria-label="Emerald" aria-pressed="false"></button>
+        <button class="sw" style="--c:#F7F3FF" data-c="#F7F3FF" aria-label="White" aria-pressed="false"></button>
+      </div>
+      <p class="glow-note">Multi-color LED with a wireless remote, in straight bars, corner bars, cube seats, and cocktail tables. Find them in the <a href="https://luxloungeefr.com/product-category/collections/illuminated-furniture-collections">Illuminated collection</a> and our <a href="#packages">Illuminated Bar and Indigo Lounge packages</a>.</p>
+    </div>
+    <div class="scene io" id="scene">
+      <svg viewBox="0 0 800 460" role="img" aria-label="Line drawing of an illuminated lounge: a long bar, three cube seats, a round ottoman, and a high cocktail table">
+        <defs>
+          <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+          <filter id="blur2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+        </defs>
+        <ellipse class="floorglow" cx="400" cy="380" rx="360" ry="60"/>
+        <!-- floor rings -->
+        <ellipse cx="400" cy="385" rx="370" ry="62" fill="none" stroke="rgba(138,162,255,.18)"/>
+        <ellipse cx="400" cy="385" rx="250" ry="40" fill="none" stroke="rgba(138,162,255,.12)"/>
+        <!-- bar (back) -->
+        <g data-d="1"><rect class="halo" data-d="1" x="120" y="150" width="400" height="110" rx="8"/>
+          <path class="lf" data-d="1" d="M120 170h400v100H120z"/>
+          <path class="edge" d="M120 170h400v100H120zM120 170l28-22h400l-28 22M520 170l28-22v100l-28 22"/>
+          <path d="M148 148h400" stroke="rgba(230,220,245,.25)"/></g>
+        <!-- high table -->
+        <g><ellipse class="halo" data-d="2" cx="640" cy="230" rx="50" ry="22"/>
+          <path class="lf" data-d="2" d="M612 236h56v120h-56z"/>
+          <ellipse class="edge" cx="640" cy="232" rx="54" ry="14"/>
+          <path class="edge" d="M612 236v120M668 236v120"/><ellipse class="edge" cx="640" cy="358" rx="34" ry="8"/></g>
+        <!-- cubes -->
+        <g><rect class="halo" data-d="3" x="170" y="300" width="80" height="80"/>
+          <path class="lf" data-d="3" d="M170 312h70v70h-70z"/><path class="edge" d="M170 312h70v70h-70zM170 312l14-12h70l-14 12M240 312l14-12v70l-14 12"/></g>
+        <g><rect class="halo" data-d="4" x="280" y="318" width="80" height="80"/>
+          <path class="lf" data-d="4" d="M280 330h70v70h-70z"/><path class="edge" d="M280 330h70v70h-70zM280 330l14-12h70l-14 12M350 330l14-12v70l-14 12"/></g>
+        <!-- round ottoman -->
+        <g><ellipse class="halo" data-d="5" cx="480" cy="350" rx="80" ry="34"/>
+          <path class="lf" data-d="5" d="M410 330a70 18 0 0 0 140 0v40a70 18 0 0 1-140 0z"/>
+          <ellipse class="edge" cx="480" cy="330" rx="70" ry="18"/><path class="edge" d="M410 330v40a70 18 0 0 0 140 0v-40"/></g>
+        <!-- cube far -->
+        <g><rect class="halo" data-d="5" x="590" y="370" width="64" height="64"/>
+          <path class="lf" data-d="5" d="M590 380h56v56h-56z"/><path class="edge" d="M590 380h56v56h-56zM590 380l11-10h56l-11 10M646 380l11-10v56l-11 10"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="sec events" id="events" aria-labelledby="ev-h">
+  <div class="wrap io">
+    <p class="kicker rv">Rooms we've set</p>
+    <h2 class="h2 rv" id="ev-h">From awards nights to festival VIP.</h2>
+    <p class="lede rv">Marketing agencies, producers, studios, and brands bring us the venue. We bring the room.</p>
+    <div class="bento">
+      <figure class="tile t1 rv"><img src="assets/img/ev-oscars-ring.jpg" alt="Ballroom with tiered LED ceiling rings over lounge seating and cocktail tables" loading="lazy" width="1600" height="1160"><figcaption class="chip">Academy Awards Governors Ball</figcaption></figure>
+      <figure class="tile t2 rv"><img src="assets/img/ev-emmys-lasers.jpg" alt="Lasers over an outdoor lounge with red sofas and glowing cubes" loading="lazy" width="1600" height="1067"><figcaption class="chip">Emmy Awards Governors Ball · 2014</figcaption></figure>
+      <figure class="tile t3 rv"><img src="assets/img/ev-grammys-arch.jpg" alt="Illuminated orange cubes and a white pod chair under blue light" loading="lazy" width="1600" height="1200"><figcaption class="chip">Latin Grammys at Universal · 2014</figcaption></figure>
+      <figure class="tile t4 rv"><img src="assets/img/ev-stylela-pink.jpg" alt="Pink-lit white pod chairs and cube seating at a fashion event" loading="lazy" width="1600" height="1200"><figcaption class="chip">LA Style Fashion Week · 2014</figcaption></figure>
+      <figure class="tile t5 rv"><img src="assets/img/ev-disney.jpg" alt="Overhead view of a packed party with pink lighting and white lounge sets" loading="lazy" width="1600" height="1067"><figcaption class="chip">Disney Upfront</figcaption></figure>
+      <figure class="tile t6 rv"><img src="assets/img/ev-emmys-lounge.jpg" alt="Red high-back sofas and a glowing cube in front of a rainbow-lit bar" loading="lazy" width="1600" height="1067"><figcaption class="chip">Emmys after party · 2014</figcaption></figure>
+      <figure class="tile t7 rv"><img src="assets/img/ev-disney-glow.jpg" alt="Outdoor night lounge with illuminated white cubes and pink gobo lights" loading="lazy" width="1600" height="1067"><figcaption class="chip">Disney Upfront · lounge areas</figcaption></figure>
+      <figure class="tile t8 rv"><img src="assets/img/ev-bellagio.jpg" alt="White twisted cocktail tables in a marble-floored Bellagio atrium" loading="lazy" width="1024" height="576"><figcaption class="chip">Bellagio, Las Vegas · 2015</figcaption></figure>
+    </div>
+    <div class="more rv"><a class="link" href="https://luxloungeefr.com/event-gallery">See the full event gallery <span aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<!-- CUSTOM -->
+<section class="sec custom" id="custom" aria-labelledby="cu-h">
+  <div class="wrap">
+    <div class="io">
+      <p class="kicker rv">Custom fabrication</p>
+      <h2 class="h2 rv" id="cu-h">Can't find it? We'll build it.</h2>
+      <p class="lede rv">Our in-house designers, architects, and fabricators make one-off pieces and rework our inventory to match your colors and details. Metal, wood, plastic, glass, and upholstery, all under one roof. <strong>We treat every custom piece like a work of fine art.</strong></p>
+    </div>
+    <div class="steps io">
+      <article class="step rv"><div class="ph"><img src="assets/img/ev-custom-room.jpg" alt="Custom-built screening room with red seating rows and stage screens" loading="lazy" width="1600" height="1067"><svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><rect x="40" y="40" width="320" height="220" pathLength="1"/><path d="M40 40l80 60h160l80-60M120 100v160M280 100v160M120 180h160" pathLength="1"/></svg></div><div class="bd"><span class="n">01</span><h3>See it first.</h3><p>We plan your layout in 2D and 3D, so you see the room before a single piece ships.</p></div></article>
+      <article class="step rv"><div class="ph"><img src="assets/img/ev-build.jpg" alt="Crew building a custom log-cabin set piece on a staging deck" loading="lazy" width="1600" height="900"><svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path d="M30 250h340M60 250V120l140-70 140 70v130" pathLength="1"/></svg></div><div class="bd"><span class="n">02</span><h3>Built in our shop.</h3><p>Custom sofas, bars, backdrops, booths, and branded pieces, made to your spec.</p></div></article>
+      <article class="step rv"><div class="ph"><img src="assets/img/ev-crew.jpg" alt="Two Lux crew members loading wrapped furniture into a truck" loading="lazy" width="600" height="710" style="object-position:50% 30%"><svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path d="M20 270C120 270 120 200 200 200S300 130 380 130" pathLength="1"/></svg></div><div class="bd"><span class="n">03</span><h3>Delivered and installed.</h3><p>Our crew trucks it in, sets every piece, and comes back for it when the night is over.</p></div></article>
+    </div>
+    <div class="services io">
+      <a class="rv" href="https://luxloungeefr.com/custom-fabrication">Custom design fabrication <span>→</span></a>
+      <a class="rv" href="https://luxloungeefr.com/custom-sofa-fabrication">Sofa fabrication <span>→</span></a>
+      <a class="rv" href="https://luxloungeefr.com/wood-and-metal-fabrication">Wood and metal fabrication <span>→</span></a>
+      <a class="rv" href="https://luxloungeefr.com/plastic-fabrication">Plastic fabrication <span>→</span></a>
+      <a class="rv" href="https://luxloungeefr.com/lux/branding.html">Event branding <span>→</span></a>
+      <a class="rv" href="https://luxloungeefr.com/trade-show-booth-rentals">Trade show booth rentals <span>→</span></a>
+      <a class="rv" href="https://luxloungeefr.com/exhibit-fabrication">Exhibit fabrication <span>→</span></a>
+      <a class="rv" href="https://luxloungeefr.com/3d-renderings">3D rendering <span>→</span></a>
+    </div>
+    <div class="trade io"><b class="rv">Conference &amp; trade show</b><p class="rv">Booth furniture, lounges, charging stations, marshalling, and delivery, in massive quantities. An approved vendor for union venues.</p><a class="link rv" href="https://luxloungeefr.com/product-category/meetings-tradeshow">Trade show rentals <span aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="sec packages" id="packages" aria-labelledby="pk-h">
+  <div class="wrap">
+    <div class="io">
+      <p class="kicker rv">Event packages</p>
+      <h2 class="h2 rv" id="pk-h">Set packages, sized to your guest list.</h2>
+      <p class="lede rv">Pick your headcount to see the sets that fit. Packages are priced for a one-day rental by a design specialist, and every one can be customized.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Guest count">
+      <button role="tab" id="tab-a" aria-controls="pan-a" aria-selected="true">10 or fewer</button>
+      <button role="tab" id="tab-b" aria-controls="pan-b" aria-selected="false" tabindex="-1">11 to 20</button>
+      <button role="tab" id="tab-c" aria-controls="pan-c" aria-selected="false" tabindex="-1">21 to 30</button>
+      <button role="tab" id="tab-d" aria-controls="pan-d" aria-selected="false" tabindex="-1">31 and up</button>
+    </div>
+    <div class="panel" role="tabpanel" id="pan-a" aria-labelledby="tab-a">
+      <div class="pk"><b>Wingback</b><span>Seats 7</span></div><div class="pk"><b>Queen Elizabeth</b><span>Seats 8</span></div><div class="pk"><b>Leisure Seating</b><span>Seats 10</span></div>
+    </div>
+    <div class="panel" role="tabpanel" id="pan-b" aria-labelledby="tab-b" hidden>
+      <div class="pk"><b>Chaise Lounge</b><span>Seats 11</span></div><div class="pk"><b>16 Circular Bar</b><span>Seats 12</span></div><div class="pk"><b>Geometric</b><span>Seats 12</span></div><div class="pk"><b>VIP Bench Set</b><span>Seats 12</span></div><div class="pk"><b>Illuminated Bar</b><span>Seats 12</span></div><div class="pk"><b>Tiffany Bar</b><span>Seats 12</span></div><div class="pk"><b>Sheer Luxury</b><span>Seats 13</span></div><div class="pk"><b>Cocktail</b><span>Seats 13</span></div><div class="pk"><b>Plush</b><span>Seats 14</span></div><div class="pk"><b>Streamline</b><span>Seats 16</span></div>
+    </div>
+    <div class="panel" role="tabpanel" id="pan-c" aria-labelledby="tab-c" hidden>
+      <div class="pk"><b>Elite</b><span>Seats 21</span></div><div class="pk"><b>Island Lounge</b><span>Seats 22</span></div><div class="pk"><b>Rotunda</b><span>Seats 22</span></div><div class="pk"><b>24 Circular Bar</b><span>Seats 22</span></div><div class="pk"><b>Indigo Illuminated Lounge</b><span>Seats 24</span></div><div class="pk"><b>Central Seating</b><span>Seats 25</span></div><div class="pk"><b>Sleek</b><span>Seats 26</span></div>
+    </div>
+    <div class="panel" role="tabpanel" id="pan-d" aria-labelledby="tab-d" hidden>
+      <div class="pk"><b>Flow Series</b><span>Seats 33</span></div><div class="pk"><b>Island Lounge Party</b><span>Seats 40</span></div><div class="pk"><b>Bigger than that?</b><span>Custom</span></div>
+    </div>
+    <div class="sets io">
+      <article class="set rv"><span class="seats">Seats 6 to 7</span><h3>The Chastine</h3><ul><li>Chastine curved banquette</li><li>2 Rosenite side tables</li><li>Rosenite coffee table</li><li>Rosenite round serving table</li><li>4 rose gold pillows</li></ul></article>
+      <article class="set rv"><span class="seats">Seats 8 to 10</span><h3>The Gentleman's</h3><ul><li>Chesterfield "L" sofa</li><li>2 Flapper slipper chairs</li><li>Railway side table</li><li>Diamond table lamp</li><li>2 Edison floor lamps</li><li>2 industrial open shelves</li></ul></article>
+      <article class="set rv"><span class="seats">Seats 8 to 10</span><h3>The Outdoor</h3><ul><li>Newport sectional set</li><li>3 leaf side tables</li><li>2 topiaries</li><li>Astroturf carpet</li><li>4 brown pillows</li></ul></article>
+      <article class="set rv"><span class="seats">Seats 10</span><h3>The Queen Elizabeth</h3><ul><li>Royal sofa</li><li>2 Royal gold chairs</li><li>2 Royal 40" gold ottomans</li><li>Metro coffee table and 2 side tables</li><li>4 gold pillows</li><li>2 gold illuminated crystal lamps</li></ul></article>
+      <article class="set rv"><span class="seats">Seats 5</span><h3>The Retro</h3><ul><li>Orange Vogue sofa</li><li>Libran chair</li><li>Azul chair</li><li>Blue Metro coffee table</li><li>White shag rug</li><li>2 blue shag pillows</li></ul></article>
+      <article class="set rv"><span class="seats">Seats 8 to 10</span><h3>The Speakeasy</h3><ul><li>Chesterfield "L" sofa</li><li>Flapper slipper chair</li><li>Railway side table</li><li>Diamond table lamp</li><li>Truss side table</li></ul></article>
+    </div>
+    <p class="fine">Don't see your room? A design specialist will build a custom package around your venue and guest count. <a class="link" href="#quote" style="margin-left:8px">Ask for one <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<svg class="ringline io" viewBox="0 0 1100 120" aria-hidden="true"><ellipse cx="550" cy="60" rx="540" ry="44" pathLength="1"/><ellipse cx="550" cy="54" rx="380" ry="28" pathLength="1"/><ellipse cx="550" cy="48" rx="220" ry="14" pathLength="1"/></svg>
+
+<!-- REWARDS -->
+<section class="sec rewards" id="rewards" aria-labelledby="rw-h">
+  <div class="wrap grid">
+    <div class="io">
+      <p class="kicker rv">Membership Rewards</p>
+      <h2 class="h2 m rv" id="rw-h">Book more. Pay less.</h2>
+      <p class="lede rv">Earn one point for every dollar you spend. Points add up to standing discounts, and our most loyal clients receive <strong>free rental packages worth $1,000 to $13,000.</strong></p>
+      <div class="bonus rv"><span>+ Referral points</span><span>+ Book-ahead points</span><span>+ Anniversary points</span></div>
+      <p class="rv" style="margin-top:34px"><a class="link" href="https://luxloungeefr.com/membership-rewards">Join Membership Rewards <span aria-hidden="true">→</span></a></p>
+    </div>
+    <div class="tiers io">
+      <div class="tier rv" style="--w:.25;--c1:#9aa3b5;--c2:#dfe4ee"><h3>Silver Planner</h3><span class="pts">2,500 to 4,999 pts</span><span class="off">10%<small>off</small></span><span class="bar"><i></i></span></div>
+      <div class="tier rv" style="--w:.5;--c1:#c99a4b;--c2:#ffd58f"><h3>Gold Planner</h3><span class="pts">5,000 to 9,999 pts</span><span class="off">13%<small>off</small></span><span class="bar"><i></i></span></div>
+      <div class="tier rv" style="--w:1;--c1:#8AA2FF;--c2:#FF5CA8"><h3>Platinum Planner</h3><span class="pts">10,000+ pts</span><span class="off">15%<small>off</small></span><p class="perk">Plus priority ordering and free local delivery.</p><span class="bar"><i></i></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SUSTAINABILITY -->
+<section class="sec sus" id="sustainability" aria-labelledby="su-h">
+  <div class="wrap">
+    <div class="loop io" aria-hidden="true">
+      <svg viewBox="0 0 560 560">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8AA2FF"/><stop offset="1" stop-color="#FF5CA8"/></linearGradient></defs>
+        <circle class="track-c" cx="280" cy="280" r="250"/>
+        <circle class="track-c" cx="280" cy="280" r="200"/>
+        <circle class="draw" cx="280" cy="280" r="250" pathLength="1" transform="rotate(-90 280 280)"/>
+        <g class="spin"><circle class="dot" cx="280" cy="30" r="6"/><circle class="dot" cx="280" cy="530" r="4" style="fill:#8AA2FF;filter:drop-shadow(0 0 6px #8AA2FF)"/></g>
+      </svg>
+      <div class="mid"><div><b>Owning is static. Renting is circular.</b><span>Sustainability, designed in</span></div></div>
+    </div>
+    <div class="io">
+      <p class="kicker rv">High impact. Lower footprint.</p>
+      <h2 class="h2 m rv" id="su-h">The greenest piece is the one already built.</h2>
+      <p class="lede rv">Every rental keeps furniture in use, out of landfills, and away from one-time production. It's a quiet kind of impact that adds up fast, and it never costs the room its looks.</p>
+      <div class="pillars">
+        <div class="rv"><h3>Refurbish &gt; replace</h3><p>We repair, reupholster on the same frames, and refresh pieces to extend their life.</p></div>
+        <div class="rv"><h3>Smarter materials</h3><p>Recyclable foam, reusable packing, and biodegradable protective wraps.</p></div>
+        <div class="rv"><h3>Optimized logistics</h3><p>Efficient packing, consolidated deliveries, and route planning that cuts miles.</p></div>
+        <div class="rv"><h3>Intentional inventory</h3><p>Pieces that stay relevant across seasons, so quality stays in rotation.</p></div>
+        <div class="rv"><h3>Multi-life design</h3><p>Signature pieces built for repeat use, reimagined room after room.</p></div>
+        <div class="rv"><h3>Thoughtful sourcing</h3><p>Durable materials from partners who share our standards.</p></div>
+      </div>
+      <p class="rv" style="margin-top:34px"><a class="link" href="https://luxloungeefr.com/lux/sustainability.html">Read our sustainability approach <span aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec reviews" aria-labelledby="rv-h">
+  <div class="wrap io">
+    <p class="kicker rv">In their words</p>
+    <h2 class="h2 rv" id="rv-h">"What a weight off my shoulders."</h2>
+    <div class="quotes">
+      <blockquote class="q big rv"><div class="stars" aria-label="5 stars">★★★★★</div><p>"Hands down the best service I have ever had with a furniture rental company."</p><footer>Eddie G. · Corporate event, executed within days</footer></blockquote>
+      <blockquote class="q rv"><div class="stars" aria-label="5 stars">★★★★★</div><p>"I went in with a vision for my son's prom... she helped me bring my vision to life. She was professional, patient and most of all HELPFUL. My guests were so amazed with the set up."</p><footer>Katrece T. · Prom</footer></blockquote>
+      <blockquote class="q rv"><div class="stars" aria-label="5 stars">★★★★★</div><p>"I was nervous trying a new business... Lux Lounge made me feel comfortable and gave me the confidence that what was the most important event for my business turned out to be five stars."</p><footer>HMWC President · Business event, 337 guests</footer></blockquote>
+      <blockquote class="q rv"><div class="stars" aria-label="5 stars">★★★★★</div><p>"He was able to work around my budget by selecting the proper couches to fit in the venue yet still allow the venue to look full and elegant."</p><footer>Tritia N. · 30th birthday</footer></blockquote>
+      <blockquote class="q rv"><div class="stars" aria-label="5 stars">★★★★★</div><p>"I wanted to style the room like a lounge as opposed to traditional round tables... Everything went smoothly the night of the event and with pick up the following day."</p><footer>Sally F. · Wedding reception</footer></blockquote>
+      <blockquote class="q rv"><div class="stars" aria-label="5 stars">★★★★★</div><p>"The event was such a success! Thank you for the beautiful furniture and amazing service. We look forward to working with you again for all our events!"</p><footer>Jasmine · Corporate Relations &amp; Special Events, Stanford</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- REACH -->
+<section class="sec reach" aria-labelledby="re-h">
+  <div class="wrap io">
+    <p class="kicker rv">Nationwide</p>
+    <h2 class="h2 rv" id="re-h">Delivered and installed, coast to coast.</h2>
+    <div class="cities rv" aria-label="Markets served"><span class="hq">Los Angeles</span><span>New York</span><span>Las Vegas</span><span>Florida</span><span>Houston</span><span>San Diego</span><span>San Francisco</span><span>Atlanta</span><span>New Orleans</span><span>Hawaii</span><span>Arizona</span></div>
+    <div class="wh">
+      <div class="rv"><b>Los Angeles</b><p>6003 Bandini Blvd<br>Los Angeles, CA 90040</p></div>
+      <div class="rv"><b>Florida</b><p>14001 NW 112th Ave<br>Hialeah Gardens, FL 33018</p></div>
+      <div class="rv"><b>Las Vegas</b><p>6120 N Hollywood Blvd #109<br>Las Vegas, NV 89115</p></div>
+    </div>
+    <div class="badges rv"><span>ILEA</span><span>SDSA</span><span>ARA</span><span>MPI</span></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq" id="faq" aria-labelledby="fq-h">
+  <div class="wrap grid">
+    <div class="io"><p class="kicker rv">Good questions</p><h2 class="h2 m rv" id="fq-h">Before you book.</h2><p class="lede rv">Still wondering? Call <a href="tel:+18882474411">(888) 247-4411</a> and a design specialist will walk you through it.</p></div>
+    <div class="io">
+      <details class="rv"><summary>Will it arrive on time, and who sets it up?</summary><div class="ans"><p>Our own crew delivers, places every piece, and picks up after the event on the schedule we agree on. We've loaded into stadiums, ballrooms, and union venues for twenty years, and your specialist confirms timing with you before the truck rolls.</p></div></details>
+      <details class="rv"><summary>How clean is the furniture?</summary><div class="ans"><p>Every piece is inspected and refreshed between events, and we reupholster on the same frames when a piece needs it. Clean, cared-for furniture is one of the things our clients mention most.</p></div></details>
+      <details class="rv"><summary>Can you match my colors or my brand?</summary><div class="ans"><p>Yes. Most collections come in several colors, and our shop can custom fabricate pieces or rework existing inventory to match your color scheme. We also do branded bars, backdrops, and booths.</p></div></details>
+      <details class="rv"><summary>Do you have enough for a big event?</summary><div class="ans"><p>We carry 3,000+ styles in our warehouses, stocked in large quantities, and we've furnished rooms for hundreds of guests at a time.</p></div></details>
+      <details class="rv"><summary>Can I see the room before the event?</summary><div class="ans"><p>Yes. We plan layouts in 2D and 3D so you can see the room first. You're also welcome to visit our Los Angeles showroom.</p></div></details>
+      <details class="rv"><summary>How does pricing work?</summary><div class="ans"><p>Packages are priced for a one-day rental, and a design specialist builds your quote around your venue, guest count, and budget. Members of our rewards program save 10 to 15 percent.</p></div></details>
+      <details class="rv"><summary>My event is soon. Is it too late?</summary><div class="ans"><p>Call us. We've pulled corporate events together within days, and the sooner we talk, the more of the catalog is open to you.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote" id="quote" aria-labelledby="qt-h">
+  <div class="wrap">
+    <div class="box io">
+      <img src="assets/img/ev-illuminated.jpg" alt="" loading="lazy" width="1600" height="1200">
+      <div class="inner">
+        <div>
+          <p class="kicker rv">Request a quote</p>
+          <h2 class="h2 m rv" id="qt-h">Tell us about the room you're picturing.</h2>
+          <p class="lede rv">A design specialist will come back with pieces, a layout, and a price built around your guest count and budget.</p>
+          <div class="call rv"><small>Prefer to talk it through?</small><a class="big" href="tel:+18882474411">(888) 247-4411</a><small>Local (213) 744-1117 · <a href="mailto:info@luxloungeefr.com">info@luxloungeefr.com</a></small></div>
+        </div>
+        <form id="qform" novalidate>
+          <div class="f"><label for="q-name">Your name</label><input id="q-name" name="name" autocomplete="name" required placeholder="First and last"></div>
+          <div class="f"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com"></div>
+          <div class="f"><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-5555"></div>
+          <div class="f"><label for="q-co">Company</label><input id="q-co" name="company" autocomplete="organization" placeholder="Optional"></div>
+          <div class="f"><label for="q-date">Event date</label><input id="q-date" name="date" type="date"></div>
+          <div class="f"><label for="q-city">City or venue</label><input id="q-city" name="city" placeholder="Los Angeles, The Beverly Hilton"></div>
+          <div class="f"><label for="q-guests">Guests</label><select id="q-guests" name="guests"><option value="">Choose a range</option><option>10 or fewer</option><option>11 to 20</option><option>21 to 30</option><option>31 to 100</option><option>100 to 500</option><option>500+</option></select></div>
+          <div class="f"><label for="q-type">Event type</label><select id="q-type" name="type"><option value="">Choose one</option><option>Corporate event</option><option>Trade show or conference</option><option>Awards or premiere</option><option>Brand activation</option><option>Festival or VIP area</option><option>Wedding</option><option>Private party</option><option>Other</option></select></div>
+          <div class="f full"><label for="q-msg">What are you imagining?</label><textarea id="q-msg" name="message" placeholder="The look, the colors, any pieces or packages you liked"></textarea></div>
+          <div class="submit"><button class="btn btn-accent" type="submit">Send my request</button><span class="note" id="qnote">This opens your email app with everything filled in, addressed to info@luxloungeefr.com.</span></div>
+          <div class="done-msg" role="status" aria-live="polite"><b>Your request is ready to send.</b><p>Your email app should be open with the details filled in. Hit send and a design specialist will reply. Nothing opened? Email info@luxloungeefr.com or call (888) 247-4411.</p></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="brand" href="#top" aria-label="Lux Lounge EFR home"><svg viewBox="0 0 38 24" aria-hidden="true" style="width:38px;height:24px"><ellipse cx="19" cy="14" rx="17" ry="8" fill="none" stroke="#FF5CA8" stroke-width="2"/><ellipse cx="19" cy="9.5" rx="9.5" ry="4.2" fill="none" stroke="#8AA2FF" stroke-width="1.6"/></svg><b>LUX LOUNGE</b><small>EFR</small></a>
+        <p class="motto">Anything you can imagine, we can create.</p>
+        <p>Luxury event furniture rentals and custom fabrication since 2004.<br><a href="tel:+18882474411">(888) 247-4411</a> · <a href="mailto:info@luxloungeefr.com">info@luxloungeefr.com</a></p>
+      </div>
+      <div><h4>Rentals</h4><ul><li><a href="https://luxloungeefr.com/shop">All event rentals</a></li><li><a href="https://luxloungeefr.com/product-category/collections">By collection</a></li><li><a href="https://luxloungeefr.com/search-by-color">Search by color</a></li><li><a href="https://luxloungeefr.com/product-category/new-2026">New for 2026</a></li><li><a href="https://luxloungeefr.com/packages">Event packages</a></li><li><a href="https://luxloungeefr.com/promo-and-packages">Promos</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="https://luxloungeefr.com/about-us">About us</a></li><li><a href="https://luxloungeefr.com/clients">Clients</a></li><li><a href="https://luxloungeefr.com/testimonial">Testimonials</a></li><li><a href="https://luxloungeefr.com/category/blog-post">Media</a></li><li><a href="https://luxloungeefr.com/event-gallery">Event gallery</a></li><li><a href="https://luxloungeefr.com/contact-us">Contact</a></li></ul></div>
+      <div><h4>Follow</h4><ul><li><a href="http://instagram.com/luxloungeefr">Instagram</a></li><li><a href="https://www.facebook.com/LuxLoungeEventFurnitureRentals">Facebook</a></li><li><a href="https://www.linkedin.com/company/lux-lounge-efr">LinkedIn</a></li><li><a href="http://pinterest.com/luxloungeefr/">Pinterest</a></li><li><a href="https://www.youtube.com/channel/UCu1BAIZ2tTCG9DfwqJZ0oyw">YouTube</a></li><li><a href="https://twitter.com/LuxLoungeEFR">X / Twitter</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© Lux Lounge EFR. Photos from Lux Lounge events.</span><span>Los Angeles · Florida · Las Vegas</span></div>
+  </div>
+</footer>
+
+<script>
+(() => {
+'use strict';
+const root = document.documentElement;
+root.classList.add('js');
+const $ = (s, c = document) => c.querySelector(s);
+const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+const smooth = (p, e0, e1) => { const t = clamp((p - e0) / (e1 - e0), 0, 1); return t * t * (3 - 2 * t); };
+const RM = matchMedia('(prefers-reduced-motion: reduce)');
+
+/* ---------- content builders ---------- */
+const names = ['The Oscars Governors Ball','Emmy Awards','The Grammys','SAG Awards','Super Bowl','Coachella','EDC','Warner Bros.','Paramount Pictures','Disney','Microsoft','Red Bull','MTV','Bacardi','The Voice','Staples Center','Twitter','KCON'];
+const track = $('#track');
+let html = '';
+for (let r = 0; r < 4; r++) names.forEach(n => html += '<span>' + n + '</span>');
+track.innerHTML = html;
+
+const cols = [['New 2026','product-category/new-2026'],['Avery','product-category/collections/avery-collections'],['Boucle','?s=boucle&post_type=product'],['Cane Luxe','product-category/collections/cane-luxe'],['Chic Modern','product-category/collections/chic-modern'],['Electro Charging','product-category/electro-charging'],['Glamour','product-category/collections/glamour'],['Illuminated','product-category/collections/illuminated-furniture-collections'],['Mid Century','product-category/collections/mid-century'],['Napa','product-category/collections/napa'],['Outdoor','product-category/collections/outdoor'],['Pink','product-category/search-by-color/pink-collections'],['Rose Gold','product-category/collections/rose-gold'],['Royal','product-category/collections/royal'],['Speakeasy','product-category/collections/speakeasy'],['Steampunk','product-category/collections/steampunk'],['Teak','product-category/collections/teak'],['Tiffany','product-category/collections/tiffany-collections'],['Twist','product-category/collections/twist-collections'],['Xecutive Mod','product-category/collections/xecutive-mod']];
+$('#chips').innerHTML = cols.map(([n, u]) => '<a href="https://luxloungeefr.com/' + u + '">' + n + '</a>').join('');
+
+/* ---------- text splitting (seeded) ---------- */
+function rng(seed){ let s = seed >>> 0; return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; }
+$$('[data-split]').forEach((el, i) => {
+  const text = el.textContent.trim();
+  const mode = el.dataset.split;
+  const em = (el.dataset.em || '').split('|');
+  const r = rng(101 + i * 17);
+  const words = text.split(' ');
+  const total = text.replace(/ /g, '').length;
+  let ci = 0;
+  const vis = words.map((w, wi) => {
+    const wth = (wi / words.length) * 0.5;
+    const cls = em.includes(w) ? 'w em' : 'w';
+    if (mode === 'chars') {
+      const chars = [...w].map(ch => { const th = (ci++ / total) * 0.78 + r() * 0.04; return '<span class="c" style="--th:' + th.toFixed(3) + '">' + ch + '</span>'; }).join('');
+      return '<span class="w">' + chars + '</span>';
+    }
+    return '<span class="' + cls + '" style="--th:' + wth.toFixed(3) + '">' + w + '</span>';
+  }).join(' ');
+  el.innerHTML = '<span class="sr">' + text + '</span><span aria-hidden="true">' + vis + '</span>';
+});
+
+/* ---------- hero ---------- */
+const hero = $('#hero'), stage = $('#stage'), cam = $('#cam'), lvEl = $('#lv');
+const bands = $$('.band').map(el => ({ el, a: +el.dataset.a, b: +el.dataset.b, ramp: el.dataset.ramp ? +el.dataset.ramp : 0, first: el.hasAttribute('data-first'), last: el.hasAttribute('data-last'), op: -1, k: -1 }));
+let target = 0, shown = 0, rafId = null, lastTick = 0, heroOn = true, scrubOn = false, loadK = 0, loadStart = 0;
+const cache = {};
+function setVar(el, key, name, v, eps){ if (cache[key] === undefined || Math.abs(cache[key] - v) > eps){ cache[key] = v; el.style.setProperty(name, v.toFixed(4)); } }
+function heroProgress(){
+  const r = hero.getBoundingClientRect();
+  const range = hero.offsetHeight - innerHeight;
+  return range > 0 ? clamp(-r.top / range, 0, 1) : 0;
+}
+const easeIO = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+let lastLabel = '', lastLabelAt = 0;
+function render(p, now){
+  // camera: tight on the LED rings, pull back and tilt down to the lounge
+  const e = easeIO(p);
+  const s = 1.62 - 0.56 * e;
+  const ty = 12 - 15 * e;
+  const tx = 3 - 3 * e;
+  const key = s.toFixed(4) + ty.toFixed(3);
+  if (cache.cam !== key){ cache.cam = key; cam.style.transform = 'translate3d(' + tx.toFixed(3) + 'vw,' + ty.toFixed(3) + 'vh,0) scale(' + s.toFixed(4) + ')'; }
+  const lit = smooth(p, 0.16, 0.64);
+  setVar(stage, 'lit', '--lit', lit, 0.003);
+  setVar(stage, 'dk', '--dk', 0.5 * (1 - smooth(p, 0.0, 0.3)), 0.003);
+  setVar(stage, 'p', '--p', p, 0.003);
+  setVar(stage, 'lv', '--lv', lit, 0.005);
+  const label = Math.round(lit * 100) + '%';
+  if (label !== lastLabel && now - lastLabelAt > 100){ lastLabel = label; lastLabelAt = now; lvEl.textContent = label; }
+  bands.forEach(bd => {
+    const { a, b } = bd;
+    const f = Math.min(0.02, (b - a) / 3);
+    let op = (bd.first ? 1 : smooth(p, a, a + f)) * (bd.last ? 1 : (1 - smooth(p, b - f, b)));
+    let k = clamp((p - a) / (bd.ramp || Math.min(0.025, (b - a) * 0.35)), 0, 1);
+    if (bd.first){ k = Math.max(k, loadK); }
+    if (bd.last && p < a) op = 0;
+    if (Math.abs(op - bd.op) > 0.004){ bd.op = op; bd.el.style.opacity = op.toFixed(3); bd.el.style.visibility = op < 0.003 ? 'hidden' : 'visible'; }
+    if (Math.abs(k - bd.k) > 0.008 || (k === 1 && bd.k !== 1) || (k === 0 && bd.k !== 0)){
+      bd.k = k; bd.el.style.setProperty('--k', k.toFixed(3));
+      if (bd.last){
+        bd.el.style.setProperty('--ks', clamp((k - .55) * 3.2, 0, 1).toFixed(3));
+        bd.el.style.setProperty('--kb', clamp((k - .72) * 4, 0, 1).toFixed(3));
+      }
+    }
+  });
+}
+function tick(now){
+  const dt = Math.min(100, now - (lastTick || now));
+  lastTick = now;
+  if (loadK < 1){ loadK = clamp((now - loadStart) / 1600, 0, 1); loadK = 1 - Math.pow(1 - loadK, 3); }
+  const k = 0.14;
+  shown += (target - shown) * (1 - Math.pow(1 - k, dt / 16.667));
+  const settled = Math.abs(target - shown) < 0.0004 && loadK >= 1;
+  if (Math.abs(target - shown) < 0.0004) shown = target;
+  render(shown, now);
+  if (settled){ rafId = null; lastTick = 0; } else rafId = requestAnimationFrame(tick);
+}
+function onScroll(){
+  target = heroProgress();
+  if (rafId === null && heroOn) rafId = requestAnimationFrame(tick);
+}
+function enableScrub(){
+  if (scrubOn) return; scrubOn = true;
+  root.classList.remove('static');
+  bands.forEach(b => { b.op = -1; b.k = -1; b.el.style.opacity = ''; });
+  for (const k in cache) delete cache[k];
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll, { passive: true });
+  loadStart = performance.now(); loadK = 0;
+  target = shown = heroProgress();
+  rafId = requestAnimationFrame(tick);
+  startBokeh();
+}
+function disableScrub(){
+  if (!scrubOn && root.classList.contains('static')) return;
+  scrubOn = false;
+  removeEventListener('scroll', onScroll);
+  removeEventListener('resize', onScroll);
+  if (rafId !== null){ cancelAnimationFrame(rafId); rafId = null; }
+  root.classList.add('static');
+  cam.style.transform = '';
+  bands.forEach(b => { b.el.style.opacity = ''; b.el.style.visibility = ''; b.el.style.removeProperty('--k'); b.el.style.removeProperty('--ks'); b.el.style.removeProperty('--kb'); });
+  ['--lit','--dk','--p','--lv'].forEach(n => stage.style.removeProperty(n));
+  for (const k in cache) delete cache[k];
+  stopBokeh();
+}
+function applyHeroMode(){ RM.matches ? disableScrub() : enableScrub(); }
+new IntersectionObserver(es => { heroOn = es[0].isIntersecting; if (heroOn) { onScroll(); startBokeh(); } else stopBokeh(); }, { rootMargin: '100px' }).observe(stage);
+
+/* bokeh: whisper-level drifting light */
+const cv = $('#bokeh'), cx = cv.getContext('2d');
+let bk = [], bkRaf = null, bkLast = 0, bkW = 0, bkH = 0;
+function sizeBokeh(){
+  const d = Math.min(devicePixelRatio || 1, 1.5);
+  bkW = cv.clientWidth; bkH = cv.clientHeight;
+  cv.width = Math.round(bkW * d); cv.height = Math.round(bkH * d);
+  cx.setTransform(d, 0, 0, d, 0, 0);
+  const r = rng(7); const n = bkW < 700 ? 18 : 34;
+  bk = Array.from({ length: n }, () => ({ x: r() * bkW, y: r() * bkH, r: 2 + r() * (bkW < 700 ? 18 : 30), vx: (r() - .5) * .08, vy: -.03 - r() * .1, h: r() < .55 ? '138,162,255' : (r() < .7 ? '255,92,168' : '255,185,121'), a: .05 + r() * .14, ph: r() * 6.28 }));
+}
+function drawBokeh(now){
+  bkRaf = requestAnimationFrame(drawBokeh);
+  if (now - bkLast < 33) return;
+  const dt = Math.min(100, now - (bkLast || now)); bkLast = now;
+  cx.clearRect(0, 0, bkW, bkH);
+  const lift = 0.5 + 0.5 * (cache.lit || 0);
+  for (const b of bk){
+    b.x += b.vx * dt * .06; b.y += b.vy * dt * .06; b.ph += dt * .0006;
+    if (b.y < -40) { b.y = bkH + 40; } if (b.x < -40) b.x = bkW + 40; if (b.x > bkW + 40) b.x = -40;
+    const a = b.a * lift * (0.7 + 0.3 * Math.sin(b.ph));
+    const g = cx.createRadialGradient(b.x, b.y, 0, b.x, b.y, b.r);
+    g.addColorStop(0, 'rgba(' + b.h + ',' + a + ')'); g.addColorStop(1, 'rgba(' + b.h + ',0)');
+    cx.fillStyle = g; cx.beginPath(); cx.arc(b.x, b.y, b.r, 0, 6.2832); cx.fill();
+  }
+}
+function startBokeh(){ if (bkRaf || RM.matches || document.hidden || !heroOn) return; if (!bk.length) sizeBokeh(); bkRaf = requestAnimationFrame(drawBokeh); }
+function stopBokeh(){ if (bkRaf) cancelAnimationFrame(bkRaf); bkRaf = null; bkLast = 0; }
+addEventListener('resize', () => { if (bk.length) sizeBokeh(); }, { passive: true });
+
+/* ---------- nav ---------- */
+const nav = $('#nav');
+let navSolid = null;
+const navCheck = () => { const s = scrollY > innerHeight * 0.6; if (s !== navSolid){ navSolid = s; nav.classList.toggle('solid', s); } };
+addEventListener('scroll', navCheck, { passive: true }); navCheck();
+const menuBtn = $('#menuBtn'), drawer = $('#drawer');
+function setMenu(open){ drawer.classList.toggle('open', open); drawer.setAttribute('aria-hidden', !open); menuBtn.setAttribute('aria-expanded', open); menuBtn.textContent = open ? 'Close' : 'Menu'; document.body.style.overflow = open ? 'hidden' : ''; }
+menuBtn.addEventListener('click', () => setMenu(!drawer.classList.contains('open')));
+$$('a', drawer).forEach(a => a.addEventListener('click', () => setMenu(false)));
+addEventListener('keydown', e => { if (e.key === 'Escape' && drawer.classList.contains('open')) setMenu(false); });
+
+/* ---------- reveals ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); setTimeout(() => e.target.classList.add('settled'), 1600); }
+}), { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+$$('.io').forEach(el => io.observe(el));
+// pause marquee + env when off-screen / hidden
+const proof = $('.proof');
+new IntersectionObserver(es => proof.classList.toggle('off', !es[0].isIntersecting)).observe(proof);
+document.addEventListener('visibilitychange', () => { document.body.classList.toggle('paused', document.hidden); if (document.hidden) stopBokeh(); else startBokeh(); });
+
+/* ---------- collections rail ---------- */
+const rail = $('#rail');
+$$('.rail-ctrl button').forEach(b => b.addEventListener('click', () => {
+  const card = rail.querySelector('.card'); const step = card ? card.getBoundingClientRect().width + 22 : 400;
+  rail.scrollBy({ left: step * +b.dataset.dir, behavior: RM.matches ? 'auto' : 'smooth' });
+}));
+let dragX = null, dragS = 0, moved = false;
+rail.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; dragX = e.clientX; dragS = rail.scrollLeft; moved = false; rail.setPointerCapture(e.pointerId); });
+rail.addEventListener('pointermove', e => { if (dragX === null) return; const d = e.clientX - dragX; if (Math.abs(d) > 4){ moved = true; rail.classList.add('drag'); } rail.scrollLeft = dragS - d; });
+const endDrag = () => { if (dragX === null) return; dragX = null; rail.classList.remove('drag'); };
+rail.addEventListener('pointerup', endDrag); rail.addEventListener('pointercancel', endDrag);
+rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') rail.scrollBy({ left: 300 }); if (e.key === 'ArrowLeft') rail.scrollBy({ left: -300 }); });
+
+/* ---------- glow interactive (press and hold) ---------- */
+const scene = $('#scene'), power = $('#power'), hint = $('#hint'), glowSec = $('#glow');
+let hold = 0, holding = false, holdRaf = null, holdLast = 0, isOn = false;
+function setHold(v){ power.style.setProperty('--hold', v.toFixed(3)); scene.style.setProperty('--on', (v * 0.35).toFixed(3)); }
+function lightUp(){
+  isOn = true; hold = 1; setHold(1);
+  scene.style.setProperty('--on', '1');
+  power.classList.add('done'); glowSec.classList.add('lit-on');
+  power.setAttribute('aria-label', 'Lounge is lit. Choose a glow color below');
+  hint.textContent = 'Lit. Now pick a color';
+}
+function holdLoop(now){
+  const dt = Math.min(120, now - (holdLast || now)); holdLast = now;
+  if (holding) hold = Math.min(1, hold + dt / 1100);
+  else hold = Math.max(0, hold - dt / 700);
+  setHold(hold);
+  if (hold >= 1 && holding){ holding = false; holdRaf = null; holdLast = 0; lightUp(); return; }
+  if (!holding && hold <= 0){ holdRaf = null; holdLast = 0; return; }
+  holdRaf = requestAnimationFrame(holdLoop);
+}
+function startHold(e){ if (isOn) return; if (e) e.preventDefault(); if (RM.matches){ lightUp(); return; } holding = true; hint.textContent = 'Keep holding'; if (!holdRaf) holdRaf = requestAnimationFrame(holdLoop); }
+function endHold(){ if (isOn || !holding) return; holding = false; hint.textContent = 'Press and hold'; if (!holdRaf) holdRaf = requestAnimationFrame(holdLoop); }
+power.addEventListener('pointerdown', startHold);
+power.addEventListener('pointerup', endHold); power.addEventListener('pointerleave', endHold); power.addEventListener('pointercancel', endHold);
+power.addEventListener('contextmenu', e => e.preventDefault());
+power.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) startHold(e); });
+power.addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') endHold(); });
+$$('.sw').forEach(sw => sw.addEventListener('click', () => {
+  $$('.sw').forEach(s => s.setAttribute('aria-pressed', 'false'));
+  sw.setAttribute('aria-pressed', 'true');
+  glowSec.style.setProperty('--glow', sw.dataset.c);
+}));
+
+/* ---------- package tabs ---------- */
+const tabs = $$('[role="tab"]');
+function selectTab(t){
+  tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; $('#' + x.getAttribute('aria-controls')).hidden = !on; });
+}
+tabs.forEach((t, i) => {
+  t.addEventListener('click', () => selectTab(t));
+  t.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d){ const n = tabs[(i + d + tabs.length) % tabs.length]; selectTab(n); n.focus(); } });
+});
+
+/* ---------- quote form (mailto, honest) ---------- */
+const form = $('#qform');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const F = form.elements;
+  const name = F['name'].value.trim(), email = F['email'].value.trim();
+  if (!name || !email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){
+    $('#qnote').textContent = 'Please add your name and a valid email so we can reply.';
+    (!name ? F['name'] : F['email']).focus();
+    return;
+  }
+  const f = k => F[k].value.trim() || 'Not given';
+  const body = ['Name: ' + name, 'Email: ' + email, 'Phone: ' + f('phone'), 'Company: ' + f('company'), 'Event date: ' + f('date'), 'City or venue: ' + f('city'), 'Guests: ' + f('guests'), 'Event type: ' + f('type'), '', 'What I am imagining:', f('message')].join('\n');
+  const subject = 'Quote request: ' + (F['type'].value || 'Event') + (F['date'].value ? ' on ' + F['date'].value : '');
+  location.href = 'mailto:info@luxloungeefr.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  form.classList.add('sent');
+});
+
+/* ---------- reduced motion, live in both directions ---------- */
+function pinToFinalStates(){ $$('.io').forEach(el => el.classList.add('in', 'settled')); if (!isOn) lightUp(); }
+RM.addEventListener('change', e => { if (e.matches) pinToFinalStates(); applyHeroMode(); });
+if (RM.matches) pinToFinalStates();
+applyHeroMode();
+})();
+</script>
+</body>
+</html>
