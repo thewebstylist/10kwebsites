@@ -840,5 +840,405 @@
     "industry": [],
     "style": [],
     "hide": true
+  },
+  "e-lonsmusk": {
+    "name": "E-Lons Musk",
+    "kind": "Concept Brand",
+    "blurb": "A luxury-tech fragrance for people who launch things. The scent of disruption, bottled beside a rocket on the pad.",
+    "industry": [
+      "Beauty",
+      "Products"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ],
+    "page": "e-lonsmusk.html"
+  },
+  "sterlingportfoliositedemo": {
+    "name": "Sterling Williams",
+    "kind": "Concept",
+    "blurb": "A personal portfolio for a web designer, visual artist and Ai content creator, told as a scroll film in neon green.",
+    "industry": [
+      "Creative Studio",
+      "Artist"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger",
+      "Smooth Scroll"
+    ]
+  },
+  "studiopalette": {
+    "name": "Studio Palette",
+    "kind": "Concept Brand",
+    "blurb": "An editorial branding studio with a point of view. A ring of fashion frames orbits the name, then the work takes over.",
+    "industry": [
+      "Creative Studio",
+      "Fashion"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Editorial Type"
+    ]
+  },
+  "taksati": {
+    "name": "Taksati",
+    "kind": "Redesign",
+    "blurb": "White-glove security for media and entertainment. Protecting the studios, pipelines and people behind every frame.",
+    "industry": [
+      "Tech",
+      "Film & TV"
+    ],
+    "style": [
+      "Canvas Animation"
+    ]
+  },
+  "emberandoak": {
+    "name": "Ember & Oak",
+    "kind": "Concept Brand",
+    "blurb": "A wood-fire steakhouse in Asheville. Six dishes, one fire, and a seared close-up that sizzles as you scroll.",
+    "industry": [
+      "Restaurant"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Video Hero"
+    ]
+  },
+  "sterlingvrvision": {
+    "name": "Sterling Vision",
+    "kind": "Product Prototype",
+    "blurb": "A spatial computing headset launch. A new point of view, shown in clean white light and slow product turns.",
+    "industry": [
+      "Tech",
+      "Products"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "space-walkers": {
+    "name": "Space Walkers",
+    "kind": "Concept Brand",
+    "blurb": "A sneaker drop from AETHER Footwear: a pressure-cast exo-shell on a gel chassis. 3,000 pairs, then the mould is destroyed.",
+    "industry": [
+      "Fashion",
+      "Products"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Video Hero"
+    ]
+  },
+  "poseyfoundation": {
+    "name": "Posey Family Foundation",
+    "kind": "Pitch",
+    "blurb": "Scholarship funding that follows students from senior year to their first paycheck, told with warmth and a campus walk.",
+    "industry": [
+      "Nonprofit",
+      "Education"
+    ],
+    "style": [
+      "Video Hero",
+      "Canvas Animation"
+    ],
+    "page": "Posey Family Foundation.dc.html"
+  },
+  "croissantsite": {
+    "name": "LAMINA Croissant Pro",
+    "kind": "Concept Brand",
+    "blurb": "A fictional bakery launches a croissant like a flagship phone: 81 layers, 27 sheets of butter and a keynote-style reveal.",
+    "industry": [
+      "Food & Drink",
+      "Products"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger"
+    ]
+  },
+  "sculptures": {
+    "name": "Sculpting Futures",
+    "kind": "Concept Brand",
+    "blurb": "Hands-on sculpting workshops that teach focus. Walk a sculpture garden over still water and get your hands back in the clay.",
+    "industry": [
+      "Education",
+      "Artist"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Scroll Story"
+    ]
+  },
+  "studio": {
+    "name": "Sterling Creations Studio",
+    "kind": "Product Prototype",
+    "blurb": "An Ai image and video studio: pick a model, write the shot, see the cost before you render. Make it unforgettable.",
+    "industry": [
+      "Tech",
+      "Creative Studio"
+    ],
+    "style": [
+      "Interactive App"
+    ]
+  },
+  "winattheline": {
+    "name": "Win at the Line",
+    "kind": "Pitch",
+    "blurb": "Executive coaching and team building run the way a world-championship club runs its season. Bold type, game-day energy.",
+    "industry": [
+      "Education"
+    ],
+    "style": [
+      "Bold Type",
+      "Parallax"
+    ],
+    "page": "Win At The Line.dc.html"
+  },
+  "timingdragonsnewhomepage": {
+    "name": "Timing Dragons",
+    "kind": "Redesign",
+    "blurb": "A new homepage for an award-winning production company, from the Super Bowl to a Prime Video documentary series.",
+    "industry": [
+      "Film & TV"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "sterlingx": {
+    "name": "Sterling X",
+    "kind": "Concept Experience",
+    "blurb": "Leave the ground. A scroll-flown mission from the launch pad to Mars, with the countdown running in the corner.",
+    "industry": [
+      "Tech"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Canvas Animation"
+    ]
+  },
+  "ctrlcollective": {
+    "name": "CTRL Collective",
+    "kind": "Redesign",
+    "blurb": "Pasadena coworking with 39 offices, a podcast studio and event space. Warm color, playful type and a 3D tour.",
+    "industry": [
+      "Real Estate",
+      "Local Services"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger"
+    ]
+  },
+  "stratofilms2027": {
+    "name": "Strato Films",
+    "kind": "Redesign",
+    "blurb": "Commercials, music videos and films from director Paula Walker and DP Rolf Kestermann, cut like a moody trailer.",
+    "industry": [
+      "Film & TV"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger",
+      "Smooth Scroll"
+    ],
+    "feature": true
+  },
+  "diannawilliamsdesign": {
+    "name": "Dianna Williams Design",
+    "kind": "Redesign",
+    "blurb": "Thirty years of interior design for discerning clients, presented with the calm of a finished room.",
+    "industry": [
+      "Architecture"
+    ],
+    "style": [
+      "Video Hero",
+      "Editorial Type"
+    ]
+  },
+  "driftwave": {
+    "name": "Driftwave",
+    "kind": "Product Prototype",
+    "blurb": "Generative rain, forest and deep-space soundscapes for deep focus. The page drifts as slowly as the sound.",
+    "industry": [
+      "Tech",
+      "Music"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Scroll-Scrub Video"
+    ]
+  },
+  "silvra": {
+    "name": "Silvra",
+    "kind": "Concept Brand",
+    "blurb": "A digital treasury for independent studios: old-world craft, new-world ledger. A robot hand pays the first advance.",
+    "industry": [
+      "Finance",
+      "Tech"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Smooth Scroll"
+    ]
+  },
+  "grandmasterrecorders": {
+    "name": "Grandmaster Recorders",
+    "kind": "Redesign",
+    "blurb": "Private events and filming inside a legendary 1971 Hollywood studio: the Main Room, the Studio 71 disco bar and the Rooftop.",
+    "industry": [
+      "Music",
+      "Hospitality"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger"
+    ]
+  },
+  "themaskedtrucker": {
+    "name": "The Masked Trucker",
+    "kind": "Redesign",
+    "blurb": "A podcast of honest, masked stories from the people who move America, with a big rig rolling through the hero.",
+    "industry": [
+      "Entertainment"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Video Hero"
+    ]
+  },
+  "bernsteinfinancial": {
+    "name": "Bernstein Financial Services",
+    "kind": "Redesign",
+    "blurb": "A Van Nuys tax and accounting firm, rebuilt to feel as clear and steady as a well-kept set of books.",
+    "industry": [
+      "Finance"
+    ],
+    "style": [
+      "Parallax"
+    ]
+  },
+  "genxtrapower": {
+    "name": "GenXtra Power",
+    "kind": "Redesign",
+    "blurb": "UPS systems, power distribution and edge data centers. From the closet to the cloud, powering the Ai revolution.",
+    "industry": [
+      "Tech"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Parallax"
+    ],
+    "page": "genxtra-power-v2.html"
+  },
+  "charmaine-pr": {
+    "name": "Charmaine Blake PR",
+    "kind": "Redesign",
+    "blurb": "A design concept for a Beverly Hills publicity firm. Publicity is the specialty, and the page lands like a press moment.",
+    "industry": [
+      "Entertainment"
+    ],
+    "style": [
+      "Bold Type",
+      "Editorial Type"
+    ]
+  },
+  "aggs": {
+    "name": "A Girl's Gotta Spa",
+    "kind": "Redesign",
+    "blurb": "Spa gifts that bring joy: perfume, body care and aromatherapy, wrapped in soft light and gentle motion.",
+    "industry": [
+      "Beauty",
+      "E-commerce"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Editorial Type"
+    ],
+    "page": "Main.dc.html"
+  },
+  "FRBD": {
+    "name": "FRBD",
+    "kind": "Concept Brand",
+    "blurb": "Luxe streetwear for one breed only: the French bulldog. Chest-first sizing, built low, dressed loud under neon.",
+    "industry": [
+      "Fashion",
+      "Products"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger"
+    ],
+    "feature": true
+  },
+  "headphones": {
+    "name": "Sona One",
+    "kind": "Product Prototype",
+    "blurb": "Wireless headphones you can rotate, compare in three finishes and test in an interactive listening room.",
+    "industry": [
+      "Products",
+      "Music"
+    ],
+    "style": [
+      "Interactive",
+      "Video Hero"
+    ]
+  },
+  "titanxsystems": {
+    "name": "TITAN X Systems",
+    "kind": "Redesign",
+    "blurb": "Premium HVAC for Orange County, designed and installed by engineers, not salespeople. Built for the long run.",
+    "industry": [
+      "Local Services"
+    ],
+    "style": [
+      "Video Hero",
+      "Scroll-Scrub Video"
+    ],
+    "page": "site/index.html"
+  },
+  "9thStPartners": {
+    "name": "9th St. Partners",
+    "kind": "Redesign",
+    "blurb": "A California developer focused on infill industrial projects, presented with the confidence of a finished building.",
+    "industry": [
+      "Real Estate"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ],
+    "page": "9thst-redesign/index.html"
+  },
+  "stulkportfolio": {
+    "name": "Paul Hamilton",
+    "kind": "Experiment",
+    "blurb": "An endless gallery wall of character art.",
+    "industry": [
+      "Artist"
+    ],
+    "style": [
+      "Interactive"
+    ],
+    "hide": true
+  },
+  "the3dcreator": {
+    "name": "Jack, 3D Creator",
+    "kind": "Concept",
+    "blurb": "A 3D creator's portfolio.",
+    "industry": [
+      "Artist"
+    ],
+    "style": [
+      "Bold Type"
+    ],
+    "hide": true
   }
 }
