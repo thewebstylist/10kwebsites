@@ -28,15 +28,18 @@ for (const s of data.sites) {
 }
 fs.writeFileSync(path.join(page, 'sites.json'), JSON.stringify(data, null, 2) + '\n');
 fs.copyFileSync(path.join(root, 'i18n.json'), path.join(page, 'i18n.json'));
-fs.copyFileSync(path.join(root, 'assets/sc-logo.webp'), path.join(page, 'assets/sc-logo.webp'));
+for (const f of ['sc-logo.webp', 'og.jpg']) fs.copyFileSync(path.join(root, 'assets', f), path.join(page, 'assets', f));
 
 // index.html with canonical + social preview tags for the live address
-const feat = data.sites.find((s) => s.feature) || data.sites[0];
 const head = [
   `<link rel="canonical" href="${PAGE_URL}">`,
   `<meta property="og:type" content="website">`,
   `<meta property="og:url" content="${PAGE_URL}">`,
-  `<meta property="og:image" content="${feat.poster}">`,
+  `<meta property="og:image" content="${PAGE_URL}assets/og.jpg">`,
+  `<meta property="og:image:width" content="1200">`,
+  `<meta property="og:image:height" content="630">`,
+  `<meta property="og:image:alt" content="Websites you can't scroll past: ${data.sites.length} cinematic builds by Sterling Creations Ai">`,
+  `<meta name="twitter:image" content="${PAGE_URL}assets/og.jpg">`,
   `<meta name="twitter:card" content="summary_large_image">`,
   `<link rel="preconnect" href="https://sterlingcdn.b-cdn.net" crossorigin>`,
 ].join('\n');
