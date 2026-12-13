@@ -18,8 +18,10 @@ const TECH = [
 const strip = (s = '') => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const pick = (html, re) => (html.match(re) || [])[1];
 
-export async function analyze(slug) {
-  const url = `${BASE}/${encodeURIComponent(slug)}/index.html`;
+export async function analyze(arg) {
+  // arg is a folder name, or folder@page-path when the homepage isn't index.html
+  const [slug, pagePath = 'index.html'] = arg.split('@');
+  const url = `${BASE}/${encodeURIComponent(slug)}/${pagePath.split('/').map(encodeURIComponent).join('/')}`;
   const res = await fetch(url);
   if (!res.ok) return { slug, url, ok: false, status: res.status };
   const html = await res.text();

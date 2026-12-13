@@ -1,19 +1,4 @@
 {
-  "mipiace2027": {
-    "name": "Mi Piace",
-    "kind": "Redesign",
-    "blurb": "A candlelit redesign for an Old Pasadena institution. Brass, espresso and late-night lounge light, served course by course as you scroll.",
-    "industry": [
-      "Restaurant",
-      "Hospitality"
-    ],
-    "style": [
-      "Scroll-Scrub Video",
-      "GSAP ScrollTrigger",
-      "Editorial Type"
-    ],
-    "hide": true
-  },
   "1985forever": {
     "name": "1985 Forever",
     "kind": "Concept Experience",

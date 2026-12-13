@@ -403,8 +403,18 @@ img,video{display:block;max-width:100%}
   const esc = (s = '') => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
 
+  // Live, the data is one script on the Bunny CDN (<meta name="sc:data">) that sets window.SC_DATA,
+  // so adding sites never touches the web host. Without that meta (local preview), read the JSON files beside the page.
+  const fromScript = (src) => new Promise((res) => {
+    const el = document.createElement('script');
+    el.src = src; el.onload = () => res(window.SC_DATA || null); el.onerror = () => res(null);
+    document.head.appendChild(el);
+  });
   const load = async (f, fb) => { try { return await (await fetch(f, { cache: 'no-cache' })).json(); } catch { return fb; } };
-  const [data, i18n] = await Promise.all([load('sites.json', { sites: [], base: '' }), load('i18n.json', { langs: { en: 'English' }, ui: { en: {} }, kinds: {}, tags: {}, blurbs: {} })]);
+  const dataSrc = document.querySelector('meta[name="sc:data"]')?.content;
+  // the CDN ignores the query string; it only makes browsers refetch at most every 10 minutes
+  const remote = dataSrc ? await fromScript(`${dataSrc}?v=${Math.floor(Date.now() / 600000)}`) : null;
+  const [data, i18n] = remote ? [remote.data, remote.i18n] : await Promise.all([load('sites.json', { sites: [], base: '' }), load('i18n.json', { langs: { en: 'English' }, ui: { en: {} }, kinds: {}, tags: {}, blurbs: {} })]);
   const sites = data.sites.slice().sort((a, b) => b.date.localeCompare(a.date));
   const liveUrl = (s) => s.url || `${data.base}/${encodeURIComponent(s.slug)}/index.html`;
 
