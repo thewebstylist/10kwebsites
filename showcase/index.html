@@ -216,6 +216,20 @@ img,video{display:block;max-width:100%}
 .card.in{opacity:1;transform:none}
 .card.hide{display:none}
 .card--feature{grid-column:span 2}
+.card{position:relative}
+.card__star{display:none;position:absolute;z-index:3;top:12px;right:12px;width:38px;height:38px;border-radius:50%;place-items:center;font-size:15px;font-weight:600;color:#fff;background:rgba(7,9,26,.62);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;transition:transform .3s var(--ease),background .3s}
+.card__star:hover{transform:scale(1.08)}
+.card__star[aria-pressed="true"]{background:var(--glow-btn);border-color:transparent;box-shadow:0 8px 26px -6px rgba(255,46,196,.7)}
+body.curating .card__star{display:grid}
+body.curating .card__rec{display:none}
+.curate{position:fixed;z-index:60;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));width:min(340px,calc(100vw - 32px));padding:18px;border-radius:20px;background:var(--surface);color:var(--fg);border:1px solid var(--line-strong);box-shadow:0 30px 80px -30px rgba(0,0,0,.6)}
+.curate__head{display:flex;justify-content:space-between;gap:12px;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.curate__note{color:var(--pink)}
+.curate__list{list-style:none;margin:12px 0;padding:0;display:grid;gap:6px;font-size:14px}
+.curate__list b{color:var(--pink);margin-right:6px;font-weight:500}
+.curate__list .muted{opacity:.7;font-size:13px}
+.curate textarea{width:100%;font:12px/1.5 var(--mono);background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:8px;margin-bottom:10px}
+.curate__btns{display:flex;flex-wrap:wrap;gap:8px}
 .card__media{position:relative;display:block;width:100%;aspect-ratio:16/10;overflow:hidden;border-radius:18px;background:var(--surface);border:1px solid var(--line);cursor:pointer;isolation:isolate;transition:border-color .4s,box-shadow .5s var(--ease)}
 .card__media:hover,.card.playing .card__media{border-color:rgba(255,46,196,.55);box-shadow:0 24px 70px -24px rgba(255,46,196,.55),0 0 0 1px rgba(3,153,242,.25)}
 .card__media img,.card__media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform 1.4s var(--ease),opacity .5s var(--ease)}
@@ -393,6 +407,16 @@ img,video{display:block;max-width:100%}
   </aside>
 </div>
 
+<aside class="curate" id="curate" hidden aria-label="Curate the hero reel">
+  <div class="curate__head"><span class="mono">✴︎ Hero reel picks</span><span class="mono curate__note" id="curateNote"></span></div>
+  <ol class="curate__list" id="curateList"></ol>
+  <textarea id="curateText" hidden rows="7" aria-label="picks.txt text"></textarea>
+  <div class="curate__btns">
+    <button class="btn btn--glow btn--sm" id="curateCopy">Copy picks.txt</button>
+    <button class="btn btn--sm" id="curateClear">Clear</button>
+    <button class="btn btn--sm" id="curateExit">Done</button>
+  </div>
+</aside>
 <script>
 (async () => {
   const $ = (s, el = document) => el.querySelector(s);
@@ -411,6 +435,8 @@ img,video{display:block;max-width:100%}
     document.head.appendChild(el);
   });
   const load = async (f, fb) => { try { return await (await fetch(f, { cache: 'no-cache' })).json(); } catch { return fb; } };
+  // Hero reel picks: picks.txt beside the page, editable in the SiteGround File Manager (no CDN, no rebuild)
+  const picksTxt = fetch('picks.txt', { cache: 'no-cache' }).then((r) => (r.ok ? r.text() : '')).catch(() => '');
   const dataSrc = document.querySelector('meta[name="sc:data"]')?.content;
   // the CDN ignores the query string; it only makes browsers refetch at most every 10 minutes
   const remote = dataSrc ? await fromScript(`${dataSrc}?v=${Math.floor(Date.now() / 600000)}`) : null;
@@ -499,25 +525,42 @@ img,video{display:block;max-width:100%}
   }
 
   /* ---------- Hero reel ---------- */
-  const reelSites = sites.filter((s) => s.video).slice(0, 6);
+  // Order of precedence: your stars in curate mode (this browser only) > picks.txt > the six newest.
+  const REEL_MAX = 6;
+  const findSite = (key) => { const k = key.toLowerCase(); return sites.find((s) => s.slug.toLowerCase() === k || s.name.toLowerCase() === k); };
+  const parsePicks = (txt) => txt.split(/\r?\n/).map((l) => l.replace(/#.*/, '').trim()).filter(Boolean).map(findSite).filter((s) => s && s.video);
+  const filePicks = parsePicks(await picksTxt);
+  const curating = () => location.hash === '#curate';
+  const starred = () => { try { return JSON.parse(store.get('sc-reel') || '[]'); } catch { return []; } };
+  const reelList = () => {
+    const mine = curating() ? starred().map(findSite).filter((s) => s && s.video) : [];
+    const list = mine.length ? mine : filePicks.length ? filePicks : sites.filter((s) => s.video);
+    return [...new Set(list)].slice(0, REEL_MAX);
+  };
   const reel = $('#reel'), segs = $('#segs');
   const DUR = 7000;
-  const layers = reelSites.map((s) => {
-    let el;
-    if (!reduce) {
-      el = document.createElement('video');
-      Object.assign(el, { muted: true, playsInline: true, loop: true, preload: 'none', poster: s.poster });
-      el.src = s.video;
-    } else { el = new Image(); el.src = s.poster; el.alt = ''; }
-    reel.insertBefore(el, reel.firstChild);
-    const b = document.createElement('button');
-    b.setAttribute('aria-label', s.name);
-    b.innerHTML = '<i></i>';
-    segs.appendChild(b);
-    return { s, el, b };
-  });
-  segs.style.setProperty('--dur', DUR + 'ms');
+  let layers = [];
   let cur = -1, timer;
+  const buildReel = () => {
+    layers.forEach((l) => { l.el.remove(); l.b.remove(); });
+    layers = reelList().map((s) => {
+      let el;
+      if (!reduce) {
+        el = document.createElement('video');
+        Object.assign(el, { muted: true, playsInline: true, loop: true, preload: 'none', poster: s.poster });
+        el.src = s.video;
+      } else { el = new Image(); el.src = s.poster; el.alt = ''; }
+      reel.insertBefore(el, reel.firstChild);
+      const b = document.createElement('button');
+      b.setAttribute('aria-label', s.name);
+      b.innerHTML = '<i></i>';
+      segs.appendChild(b);
+      return { s, el, b };
+    });
+    layers.forEach((l, k) => l.b.addEventListener('click', () => show(k)));
+    cur = -1;
+  };
+  segs.style.setProperty('--dur', DUR + 'ms');
   const reelCaption = () => {
     if (cur < 0) return;
     const s = layers[cur].s;
@@ -540,7 +583,7 @@ img,video{display:block;max-width:100%}
     clearTimeout(timer);
     if (!reduce) timer = setTimeout(() => show(cur + 1), DUR);
   };
-  layers.forEach((l, k) => l.b.addEventListener('click', () => show(k)));
+  buildReel();
   reel.addEventListener('click', () => layers[cur] && openViewer(sites.indexOf(layers[cur].s)));
 
   /* ---------- Filters + grid ---------- */
@@ -674,6 +717,54 @@ img,video{display:block;max-width:100%}
     if (e.key === 'ArrowRight') step(1);
     if (e.key === 'ArrowLeft') step(-1);
   });
+
+  /* ---------- Curate mode (sterlingcreations.ai/showcase/#curate) ---------- */
+  // Star up to six sites; the reel above previews them right away in this browser.
+  // "Copy picks.txt" gives the text to paste into picks.txt on SiteGround so every visitor sees them.
+  const panel = $('#curate');
+  const picksText = (list) => '# Hero reel: up to 6 sites, top plays first. Edit freely; lines after # are notes.\n' + list.map((s) => `${s.slug.padEnd(24)} # ${s.name}`).join('\n') + '\n';
+  const syncCurate = () => {
+    const on = curating();
+    document.body.classList.toggle('curating', on);
+    panel.hidden = !on;
+    if (!on) return;
+    const mine = starred();
+    cards.forEach(({ el, s }) => {
+      const n = mine.indexOf(s.slug);
+      const st = el.querySelector('.card__star');
+      if (!st) return;
+      st.setAttribute('aria-pressed', n > -1);
+      st.textContent = n > -1 ? String(n + 1) : '☆';
+    });
+    const list = reelList();
+    $('#curateList').innerHTML = mine.length ? list.map((s, k) => `<li><b class="mono">${pad(k + 1)}</b> ${esc(s.name)}</li>`).join('') : `<li class="muted">Star up to ${REEL_MAX} cards with video. Until then the reel shows ${filePicks.length ? 'picks.txt' : 'the newest six'}.</li>`;
+    $('#curateNote').textContent = `${mine.length} / ${REEL_MAX}`;
+  };
+  cards.forEach(({ el, s }) => {
+    if (!s.video) return;
+    const st = document.createElement('button');
+    st.className = 'card__star mono';
+    st.setAttribute('aria-label', `Star ${s.name} for the hero reel`);
+    st.addEventListener('click', () => {
+      let mine = starred();
+      if (mine.includes(s.slug)) mine = mine.filter((x) => x !== s.slug);
+      else if (mine.length < REEL_MAX) mine.push(s.slug);
+      else { $('#curateNote').textContent = `Max ${REEL_MAX}: unstar one first`; return; }
+      store.set('sc-reel', JSON.stringify(mine));
+      buildReel(); show(0); syncCurate();
+    });
+    el.appendChild(st);
+  });
+  $('#curateCopy').addEventListener('click', () => {
+    const txt = picksText(reelList());
+    const done = () => { $('#curateNote').textContent = 'Copied ✓ Paste into picks.txt'; };
+    const fallback = () => { const ta = $('#curateText'); ta.hidden = false; ta.value = txt; ta.select(); $('#curateNote').textContent = 'Select all + copy'; };
+    try { navigator.clipboard.writeText(txt).then(done, fallback); } catch { fallback(); }
+  });
+  $('#curateClear').addEventListener('click', () => { store.set('sc-reel', '[]'); buildReel(); show(0); syncCurate(); });
+  $('#curateExit').addEventListener('click', () => { history.replaceState(null, '', location.pathname); buildReel(); show(0); syncCurate(); });
+  addEventListener('hashchange', () => { buildReel(); show(0); syncCurate(); });
+  syncCurate();
 
   renderText();
   renderDynamic();

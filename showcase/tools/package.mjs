@@ -1,6 +1,6 @@
 // Build what goes live:
 //   dist/bunny/showcase/          -> data.js (sites + translations), og.jpg, media/   (Bunny storage: sterling-media/showcase/)
-//   dist/siteground/showcase/     -> index.html + assets/sc-logo.webp                 (sterlingcreations.ai/showcase/, uploaded once)
+//   dist/siteground/showcase/     -> index.html + picks.txt + assets/sc-logo.webp      (sterlingcreations.ai/showcase/, uploaded once)
 // The page reads its data from Bunny, so adding sites only means re-running this and tools/deploy-bunny.mjs.
 // Usage: node showcase/tools/package.mjs
 import fs from 'node:fs';
@@ -56,6 +56,7 @@ const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8')
   .replace('<meta name="theme-color"', `${head}\n<meta name="theme-color"`);
 fs.writeFileSync(path.join(page, 'index.html'), html);
 fs.copyFileSync(path.join(root, 'assets/sc-logo.webp'), path.join(page, 'assets/sc-logo.webp'));
+fs.copyFileSync(path.join(root, 'picks.txt'), path.join(page, 'picks.txt'));
 
 const kb = (f) => (fs.statSync(f).size / 1024).toFixed(0) + ' KB';
 console.log(`${data.sites.length} sites | media files: ${fs.readdirSync(path.join(bunny, 'media')).length} | data.js ${kb(path.join(bunny, 'data.js'))}`);
