@@ -1034,7 +1034,8 @@
       "WebGL / 3D",
       "Scroll-Scrub Video",
       "GSAP ScrollTrigger"
-    ]
+    ],
+    "hide": true
   },
   "stratofilms2027": {
     "name": "Strato Films",
@@ -1240,5 +1241,18 @@
       "Bold Type"
     ],
     "hide": true
+  },
+  "morganfairchilddemosite2027": {
+    "name": "Morgan Fairchild",
+    "kind": "Redesign",
+    "blurb": "The official site of actress, author and advocate Morgan Fairchild. Burgundy and gold, a portrait slideshow hero, and a career from Dallas to Friends told like a classic film.",
+    "industry": [
+      "Film & TV",
+      "Artist"
+    ],
+    "style": [
+      "Editorial Type",
+      "Smooth Scroll"
+    ]
   }
 }

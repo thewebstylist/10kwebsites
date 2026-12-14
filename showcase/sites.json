@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "base": "https://sterlingcdn.b-cdn.net",
   "sites": [
+    {
+      "slug": "morganfairchilddemosite2027",
+      "name": "Morgan Fairchild",
+      "kind": "Redesign",
+      "blurb": "The official site of actress, author and advocate Morgan Fairchild. Burgundy and gold, a portrait slideshow hero, and a career from Dallas to Friends told like a classic film.",
+      "industry": [
+        "Film & TV",
+        "Artist"
+      ],
+      "style": [
+        "Editorial Type",
+        "Smooth Scroll"
+      ],
+      "date": "2026-12-13",
+      "poster": "media/morganfairchilddemosite2027.webp",
+      "video": "media/morganfairchilddemosite2027.mp4"
+    },
     {
       "slug": "FRBD",
       "name": "FRBD",
@@ -347,24 +364,6 @@
       "date": "2026-11-16",
       "poster": "media/specstacular.webp",
       "video": "media/specstacular.mp4"
-    },
-    {
-      "slug": "ctrlcollective",
-      "name": "CTRL Collective",
-      "kind": "Redesign",
-      "blurb": "Pasadena coworking with 39 offices, a podcast studio and event space. Warm color, playful type and a 3D tour.",
-      "industry": [
-        "Real Estate",
-        "Local Services"
-      ],
-      "style": [
-        "WebGL / 3D",
-        "Scroll-Scrub Video",
-        "GSAP ScrollTrigger"
-      ],
-      "date": "2026-11-13",
-      "poster": "media/ctrlcollective.webp",
-      "video": "media/ctrlcollective.mp4"
     },
     {
       "slug": "sterlingx",
