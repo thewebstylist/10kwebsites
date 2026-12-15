@@ -1,0 +1,16 @@
+{
+  "name": "sterling-renovations",
+  "private": true,
+  "description": "Sterling Renovations: 3D remodeling experience demo by Sterling Creations Ai",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --splitting --format=esm --minify --target=es2020 --outdir=assets/js --chunk-names=[name]-[hash]",
+    "dev": "npm run build -- --watch",
+    "serve": "npx http-server -c-1 -p 8080 ."
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
