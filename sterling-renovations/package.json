@@ -5,7 +5,8 @@
   "scripts": {
     "build": "esbuild src/main.js --bundle --splitting --format=esm --minify --target=es2020 --outdir=assets/js --chunk-names=[name]-[hash]",
     "dev": "npm run build -- --watch",
-    "serve": "npx http-server -c-1 -p 8080 ."
+    "serve": "npx http-server -c-1 -p 8080 .",
+    "prebuild": "node scripts/clean.mjs"
   },
   "dependencies": {
     "three": "0.187.0"
