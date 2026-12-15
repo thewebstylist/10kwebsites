@@ -134,8 +134,8 @@ export function materials() {
     shade: new MeshStandardMaterial({ color: '#f1e7d6', emissive: '#ffbf73', emissiveIntensity: 0.0, roughness: 0.9 }),
     flame: new MeshBasicMaterial({ color: '#ff9a45', transparent: true, opacity: 0.9 }),
     ember: new MeshStandardMaterial({ color: '#2a1408', emissive: '#ff5a1a', emissiveIntensity: 1.2 }),
-    neon: new MeshBasicMaterial({ color: '#00D4FF', toneMapped: false }),
-    neonPink: new MeshBasicMaterial({ color: '#FF2D95', toneMapped: false }),
+    // polished chrome trim (the plinth reveal + bath edge)
+    neon: new MeshStandardMaterial({ color: '#eef0f2', metalness: 1, roughness: 0.16 }),
   };
   M.grainTex = grain;
   return M;

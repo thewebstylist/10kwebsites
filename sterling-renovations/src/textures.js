@@ -216,11 +216,11 @@ export function rug() {
   });
 }
 
-// The art print above the mantel: mountains under a neon-pink sun (a quiet brand nod).
+// The art print above the mantel: mountains under a low terracotta sun.
 export function artPrint() {
   return make('art', 640, 480, (g, w, h) => {
     g.fillStyle = '#efe7da'; g.fillRect(0, 0, w, h);
-    g.fillStyle = '#ff5aa8';
+    g.fillStyle = '#c4835a';
     g.beginPath(); g.arc(w * 0.62, h * 0.36, 62, 0, Math.PI * 2); g.fill();
     const layers = [['#8fa39a', 0.62], ['#5d766c', 0.72], ['#3e5249', 0.84]];
     const r = rng(4);

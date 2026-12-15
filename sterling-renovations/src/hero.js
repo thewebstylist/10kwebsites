@@ -128,7 +128,8 @@ export function initHero(root) {
     lightT = range.value / 100;
     const l = labelFor(lightT);
     lightLabel.textContent = l; range.setAttribute('aria-valuetext', l);
-    root.dataset.night = lightT > 0.72 ? '1' : '0';
+    root.dataset.night = lightT > 0.62 ? '1' : '0';
+    root.style.setProperty('--dusk', String(Math.max(0, Math.min(1, (lightT - 0.25) / 0.6))));
   };
   range.addEventListener('input', onRange);
   onRange();

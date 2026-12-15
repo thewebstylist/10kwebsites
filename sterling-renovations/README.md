@@ -1,6 +1,6 @@
 # Sterling Renovations · 3D remodel demo
 
-A concept site for a design-build remodeling company. It is a showcase piece for prospects in the renovation industry. It is styled in the Sterling Creations Ai brand: black canvas, neon pink and blue, Montserrat and JetBrains Mono.
+A concept site for a design-build remodeling company. It is a showcase piece for prospects in the renovation industry. It is styled as a modern luxury home: limestone and plaster grounds, espresso type, white oak and walnut, polished chrome details, set in Bodoni Moda and Manrope. Sterling Creations Ai is credited in the footer.
 
 Sterling Renovations is a concept brand. All figures, reviews and pricing on the page are illustrative.
 

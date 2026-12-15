@@ -45,7 +45,7 @@ export function initBath(section) {
   const wallTex = [TX.subway([3, 3]), TX.porcelain([3, 1.2], [214, 204, 190]), TX.marble([1, 1], 23)];
   const floorTex = [TX.porcelain([4, 1.6], [186, 186, 184]), TX.hexTile([3, 3]), TX.marble([2, 2], 29)];
 
-  // slab with neon edge (matches the house)
+  // slab with chrome edge (matches the house)
   box(room, M.slab, RW + 0.4, 0.26, RD + 0.4, 0, -0.27, 0, { r: 0.02 });
   for (const [w, d, x, z] of [[RW + 0.42, 0.012, 0, RD / 2 + 0.205], [RW + 0.42, 0.012, 0, -RD / 2 - 0.205], [0.012, RD + 0.42, -RW / 2 - 0.205, 0], [0.012, RD + 0.42, RW / 2 + 0.205, 0]]) {
     box(room, M.neon, w, 0.012, d, x, -0.275, z, { base: false, cast: false, r: 0 });

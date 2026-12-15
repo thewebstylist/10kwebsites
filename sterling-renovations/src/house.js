@@ -95,12 +95,12 @@ export function buildHouse({ staged: isStaged = false } = {}) {
   };
   const anchors = {};
 
-  // ---------- slab, floor, neon edge, soft shadow
+  // ---------- slab, floor, chrome reveal, soft shadow
   const base = sub(0);
   box(base, M.slab, W + 0.5, 0.3, D + 0.5, 0, -0.32, 0, { r: 0.02 });
   const sh = new Mesh(new PlaneGeometry(W * 1.7, D * 1.9), new MeshBasicMaterial({ map: TX.softShadow(), transparent: true, depthWrite: false, opacity: 0.9 }));
   sh.rotation.x = -Math.PI / 2; sh.position.y = -0.36; base.add(sh);
-  const nl = 0.014, ny = -0.325;
+  const nl = 0.024, ny = -0.325;
   box(base, M.neon, W + 0.53, nl, nl, 0, ny, Z1 + 0.265, { base: false, cast: false, r: 0 });
   box(base, M.neon, W + 0.53, nl, nl, 0, ny, Z0 - 0.265, { base: false, cast: false, r: 0 });
   box(base, M.neon, nl, nl, D + 0.53, X0 - 0.265, ny, 0, { base: false, cast: false, r: 0 });
@@ -429,7 +429,7 @@ function makeBlueprint() {
   for (let z = Z0 + 1; z < Z1; z += 1) line(X0 + T, z, X1 - T, z, 0.008);
   const g = new BufferGeometry();
   g.setAttribute('position', new Float32BufferAttribute(v, 3));
-  const ls = new LineSegments(g, new LineBasicMaterial({ color: '#00D4FF', transparent: true, opacity: 1, toneMapped: false }));
+  const ls = new LineSegments(g, new LineBasicMaterial({ color: '#efe2cb', transparent: true, opacity: 1, toneMapped: false }));
   ls.userData.count = v.length / 3;
   return ls;
 }
