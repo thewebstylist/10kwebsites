@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Yes Chef Sterling! — Restaurant, Private Chef & Catering in Pasadena, CA</title>
+  <meta name="description" content="Walk through Yes Chef Sterling! in 3D: a modern chef’s table restaurant in Pasadena, California offering private chef dinners, catering, cooking classes and weekly meal prep.">
+  <meta name="theme-color" content="#0d0b0a">
+  <meta property="og:title" content="Yes Chef Sterling! — Pasadena">
+  <meta property="og:description" content="Restaurant · Private Chef · Catering · Classes · Meal Prep. Step inside in 3D.">
+  <meta property="og:image" content="assets/img/hero-preview.jpg">
+  <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/hero-preview.webp" as="image">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-view="landing">
+  <!-- Reusable logo artwork. Edit the emblem here; it updates everywhere on the page. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <path id="arc-top" d="M 22,100 A 78,78 0 0 1 178,100" />
+      <path id="arc-bottom" d="M 12,100 A 88,88 0 0 0 188,100" />
+      <g id="tools">
+        <path d="M100 40 C 114 56 121 70 113 86 C 108 96 96 99 91 92 C 85 84 90 75 95 68 C 94 79 98 83 102 81 C 109 77 108 63 100 40 Z" fill="currentColor"/>
+        <g transform="rotate(-40 100 120)">
+          <rect x="44" y="116" width="34" height="8" rx="3" fill="currentColor"/>
+          <rect x="78" y="114.5" width="4" height="11" rx="1" fill="currentColor"/>
+          <path d="M82 115 L150 115 Q157 117 153 121 Q122 127 82 125 Z" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        </g>
+        <g transform="rotate(220 100 120)">
+          <rect x="44" y="117" width="38" height="6" rx="3" fill="currentColor"/>
+          <g fill="none" stroke="currentColor" stroke-width="1.8">
+            <ellipse cx="114" cy="120" rx="32" ry="13"/>
+            <ellipse cx="114" cy="120" rx="32" ry="7"/>
+            <line x1="82" y1="120" x2="146" y2="120"/>
+          </g>
+        </g>
+      </g>
+    </defs>
+    <symbol id="emblem" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="97" fill="none" stroke="currentColor" stroke-width="2.4"/>
+      <circle cx="100" cy="100" r="68" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <text font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="17" letter-spacing="2.2" fill="currentColor"><textPath href="#arc-top" startOffset="50%" text-anchor="middle">YES CHEF STERLING!</textPath></text>
+      <text font-family="Inter, Arial, sans-serif" font-weight="500" font-size="9" letter-spacing="4" fill="currentColor"><textPath href="#arc-bottom" startOffset="50%" text-anchor="middle">· PASADENA ·</textPath></text>
+      <use href="#tools" transform="translate(28 26) scale(0.72)"/>
+    </symbol>
+    <symbol id="mark" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="94" fill="none" stroke="currentColor" stroke-width="7"/>
+      <use href="#tools" transform="translate(6 2) scale(0.94)"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#classic" data-action="classic">Skip to the Classic View</a>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#" data-action="home" aria-label="Yes Chef Sterling! — home">
+      <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="brand-word">Yes Chef <em>Sterling!</em></span>
+    </a>
+    <nav class="topnav" aria-label="Main">
+      <ul class="navlinks">
+        <li><button type="button" data-action="reserve">Reserve a Table</button></li>
+        <li><button type="button" data-action="classes">Classes</button></li>
+        <li><button type="button" data-action="catering">Catering &amp; Meal Prep</button></li>
+        <li><button type="button" data-action="contact">Contact</button></li>
+        <li><a href="#classic" data-action="classic">Classic View</a></li>
+      </ul>
+      <button type="button" class="btn btn-cta" data-action="book">Book Chef Sterling</button>
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="drawer">
+        <span class="menu-icon" aria-hidden="true"></span><span class="menu-text">Menu</span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer-card" role="dialog" aria-modal="true" aria-label="Site menu">
+      <button type="button" class="drawer-close" data-close-drawer aria-label="Close menu">×</button>
+      <button type="button" class="btn btn-primary drawer-cta" data-action="book">Book Chef Sterling</button>
+      <ul class="drawer-links">
+        <li><button type="button" data-action="reserve">Reserve a Table</button></li>
+        <li><button type="button" data-action="classes">Join a Cooking Class</button></li>
+        <li><button type="button" data-action="catering">Catering &amp; Meal Prep</button></li>
+        <li><button type="button" data-action="menu">Tonight’s Menu</button></li>
+        <li><button type="button" data-action="contact">Contact &amp; Hours</button></li>
+        <li><a href="#classic" data-action="classic">Classic View (regular page)</a></li>
+        <li class="drawer-tour-only"><button type="button" data-action="entrance">Back to Entrance</button></li>
+      </ul>
+      <div class="drawer-goto" id="drawer-goto">
+        <p class="drawer-label">Walk me to…</p>
+        <ul id="goto-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ LANDING ============ -->
+  <section class="landing" id="landing" aria-labelledby="landing-title">
+    <img class="landing-bg" src="assets/img/hero-preview.webp" alt="" width="1920" height="1080" fetchpriority="high">
+    <div class="landing-shade" aria-hidden="true"></div>
+    <div class="landing-inner">
+      <svg class="landing-emblem" aria-hidden="true"><use href="#emblem"/></svg>
+      <p class="eyebrow">Pasadena, California</p>
+      <h1 id="landing-title" class="display">Yes Chef <em>Sterling!</em></h1>
+      <p class="lede">Pasadena’s chef’s table — brought to yours.</p>
+      <p class="service-line">Restaurant <span>·</span> Private Chef <span>·</span> Catering <span>·</span> Classes <span>·</span> Meal Prep</p>
+      <div class="cta-row">
+        <button type="button" class="btn btn-primary btn-xl" id="enter-btn">Enter Now</button>
+        <button type="button" class="btn btn-ghost btn-xl" data-action="book">Book Chef Sterling</button>
+      </div>
+      <p class="landing-alt">Walk through the dining room, open kitchen, class studio and pantry in 3D — or <a href="#classic" data-action="classic">browse the Classic View</a>.</p>
+      <p class="landing-note" id="webgl-note" hidden></p>
+    </div>
+    <p class="landing-preview-tag" aria-hidden="true">Preview of the 3D space</p>
+  </section>
+
+  <!-- ============ 3D TOUR ============ -->
+  <section class="tour" id="tour" aria-label="3D tour of Yes Chef Sterling!" hidden>
+    <div class="stage" id="stage"></div>
+    <div class="labels" id="labels" aria-hidden="true"></div>
+    <div class="crosshair" id="crosshair" aria-hidden="true"></div>
+    <div class="fade" id="fade" aria-hidden="true"></div>
+
+    <div class="hud-actions">
+      <button type="button" class="hud-btn" id="btn-entrance" title="Back to Entrance (H)"><span aria-hidden="true">⌂</span> Entrance</button>
+      <button type="button" class="hud-btn desktop-only" id="btn-lock" title="Mouse look (L)"><span aria-hidden="true">◎</span> Mouse look</button>
+      <button type="button" class="hud-btn" id="btn-pause" title="Pause (Esc)"><span aria-hidden="true">❚❚</span> Pause</button>
+    </div>
+
+    <div class="where" id="where" aria-live="polite"></div>
+
+    <div class="prompt" id="prompt" hidden>
+      <span class="prompt-text" id="prompt-text"></span>
+      <button type="button" class="btn btn-primary prompt-btn" id="prompt-btn"></button>
+    </div>
+
+    <div class="joystick" id="joystick" aria-hidden="true"><div class="joystick-knob" id="joystick-knob"></div></div>
+
+    <div class="loader" id="loader" role="status" aria-live="polite">
+      <svg class="loader-mark" aria-hidden="true"><use href="#mark"/></svg>
+      <p id="loader-text">Firing up the kitchen…</p>
+      <div class="loader-bar"><span id="loader-bar"></span></div>
+    </div>
+
+    <div class="overlay" id="help" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
+      <div class="overlay-card">
+        <h2 id="help-title" class="display-sm">Welcome in.</h2>
+        <div class="help-grid help-desktop">
+          <p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or <kbd>↑</kbd><kbd>↓</kbd> walk · <kbd>←</kbd><kbd>→</kbd> turn</p>
+          <p>Drag the mouse to look around · <kbd>L</kbd> for mouse look</p>
+          <p><kbd>Space</kbd> opens doors · <kbd>E</kbd> / click selects things</p>
+          <p><kbd>H</kbd> back to entrance · <kbd>Esc</kbd> pause</p>
+        </div>
+        <div class="help-grid help-touch">
+          <p>Left thumb: joystick to walk</p>
+          <p>Drag anywhere else to look around</p>
+          <p>Tap glowing labels or the big button to open things</p>
+        </div>
+        <p class="help-tip">Glowing labels mark things you can open. The <strong>Chef’s Counter</strong> is straight ahead.</p>
+        <button type="button" class="btn btn-primary" id="help-ok">Got it — let’s go</button>
+      </div>
+    </div>
+
+    <div class="overlay" id="pause" role="dialog" aria-modal="true" aria-labelledby="pause-title" hidden>
+      <div class="overlay-card">
+        <h2 id="pause-title" class="display-sm">Paused</h2>
+        <div class="pause-actions">
+          <button type="button" class="btn btn-primary" id="pause-resume">Resume</button>
+          <button type="button" class="btn btn-ghost" data-action="book">Book Chef Sterling</button>
+          <button type="button" class="btn btn-ghost" data-action="entrance">Back to Entrance</button>
+          <a class="btn btn-ghost" href="#classic" data-action="classic">Classic View</a>
+          <button type="button" class="btn btn-ghost" data-action="home">Leave the tour</button>
+        </div>
+        <p class="drawer-label">Walk me to…</p>
+        <ul class="goto-inline" id="goto-pause"></ul>
+        <details class="pause-help"><summary>Controls</summary>
+          <p>Walk: <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / arrows · Look: drag (or <kbd>L</kbd> mouse look) · Doors: <kbd>Space</kbd> · Select: <kbd>E</kbd> or click · Entrance: <kbd>H</kbd></p>
+          <p>Touch: left joystick walks, drag elsewhere to look, tap labels to open.</p>
+        </details>
+      </div>
+    </div>
+
+    <div class="overlay" id="tour-error" role="alertdialog" aria-labelledby="tour-error-title" hidden>
+      <div class="overlay-card">
+        <h2 id="tour-error-title" class="display-sm">The 3D tour couldn’t load</h2>
+        <p id="tour-error-text">Your browser or connection had trouble starting the 3D view. Everything is also on the Classic View.</p>
+        <div class="pause-actions">
+          <a class="btn btn-primary" href="#classic" data-action="classic">Open the Classic View</a>
+          <button type="button" class="btn btn-ghost" id="tour-retry">Try again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLASSIC VIEW (rendered from js/content.js) ============ -->
+  <main class="classic" id="classic" tabindex="-1" hidden></main>
+
+  <!-- ============ CONTENT PANEL (menus, forms, details) ============ -->
+  <div class="panel" id="panel" hidden>
+    <div class="panel-card" role="dialog" aria-modal="true" aria-labelledby="panel-title">
+      <button type="button" class="panel-close" id="panel-close" aria-label="Close panel">×</button>
+      <div class="panel-body" id="panel-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">
+      <h1>Yes Chef Sterling!</h1>
+      <p>Restaurant · Private Chef · Catering · Classes · Meal Prep — Pasadena, California.</p>
+      <p>This website needs JavaScript turned on to show menus, classes and booking requests.</p>
+    </div>
+  </noscript>
+</body>
+</html>

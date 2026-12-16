@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" style="color:#e6a46e"><rect width="200" height="200" rx="44" fill="#0d0b0a"/><defs>
+      <path id="arc-top" d="M 22,100 A 78,78 0 0 1 178,100" />
+      <path id="arc-bottom" d="M 12,100 A 88,88 0 0 0 188,100" />
+      <g id="tools">
+        <path d="M100 40 C 114 56 121 70 113 86 C 108 96 96 99 91 92 C 85 84 90 75 95 68 C 94 79 98 83 102 81 C 109 77 108 63 100 40 Z" fill="currentColor"/>
+        <g transform="rotate(-40 100 120)">
+          <rect x="44" y="116" width="34" height="8" rx="3" fill="currentColor"/>
+          <rect x="78" y="114.5" width="4" height="11" rx="1" fill="currentColor"/>
+          <path d="M82 115 L150 115 Q157 117 153 121 Q122 127 82 125 Z" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        </g>
+        <g transform="rotate(220 100 120)">
+          <rect x="44" y="117" width="38" height="6" rx="3" fill="currentColor"/>
+          <g fill="none" stroke="currentColor" stroke-width="1.8">
+            <ellipse cx="114" cy="120" rx="32" ry="13"/>
+            <ellipse cx="114" cy="120" rx="32" ry="7"/>
+            <line x1="82" y1="120" x2="146" y2="120"/>
+          </g>
+        </g>
+      </g>
+    </defs><g transform="translate(14 14) scale(0.86)">
+      <circle cx="100" cy="100" r="94" fill="none" stroke="currentColor" stroke-width="7"/>
+      <use href="#tools" transform="translate(6 2) scale(0.94)"/>
+    </g></svg>
