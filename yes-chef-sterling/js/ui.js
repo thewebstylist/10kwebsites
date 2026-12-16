@@ -291,7 +291,7 @@ function showPreview(values) {
     let shown = values[f.name];
     if (f.options) shown = (f.options.find(([v]) => String(v) === shown) || [0, shown])[1];
     if (f.type === 'date') shown = prettyDate(shown);
-    if (f.tz) shown += ` (${BRAND.timeZoneLabel})`;
+    if (f.tz) shown += ` · ${BRAND.timeZoneLabel}`;
     return `<dt>${esc(f.label)}</dt><dd>${esc(shown)}</dd>`;
   }).join('');
   const record = { type: def.kind, subject: def.subject(values), values, savedAt: new Date().toISOString(), demo: true };
