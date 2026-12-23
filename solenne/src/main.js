@@ -2,27 +2,18 @@ import './style.css';
 import gsap from 'gsap';
 import { PARTS, MARKS, SPANS, LENGTH, buildStory, initialState } from './story.js';
 import { FINISHES } from './headphone.js';
+import { CFG, TONES, esc, still } from './config.js';
+import { createBag, lineHTML } from './bag.js';
 import { createScore } from './audio.js';
 import { fitText } from './fit.js';
 
 const $ = (s) => [...document.querySelectorAll(s)];
 const one = (s) => document.querySelector(s);
 const root = document.documentElement;
-const PRICE = 690;
-
-/* Background tone and text colour for each finish */
-// tone, small text, giant word behind the product, giant word in the last scene.
-// The giant word always contrasts with the headphones in front of it, not only the background.
-const TONES = {
-  umbra: ['#869397', '#14110f', '#f3ede2', '#f3ede2'],
-  moonrock: ['#26343a', '#f3ede2', '#f4a012', '#f4a012'],
-  ember: ['#dba487', '#14110f', '#3d0f08', '#f3ede2'],
-  dusk: ['#6a8ea2', '#14110f', '#f3ede2', '#f3ede2'],
-};
 let finish = 'umbra', stage = null;
 
 /* ---------- parts list ---------- */
-one('.parts').innerHTML = PARTS.map(([id, name, text], i) => `<li class="${i % 2 ? 'dn' : 'up'}" data-part="${id}"><b>${name}</b><span>${text}</span></li>`).join('');
+one('.parts').innerHTML = PARTS.map(([id, name, text], i) => `<li class="${i % 2 ? 'dn' : 'up'}" data-part="${id}"><b>${esc(name)}</b><span>${esc(text)}</span></li>`).join('');
 
 /* ---------- finish picker ---------- */
 function setFinish(id) {
@@ -31,8 +22,10 @@ function setFinish(id) {
   root.style.setProperty('--word', TONES[id][2]); root.style.setProperty('--final', TONES[id][3]);
   one('.finish-note').textContent = f.note;
   one('[data-finish-name]').textContent = f.name;
+  const price = one('.price b'); if (f.price) price.textContent = f.price;
+  const buy = one('button[data-add]'); if (buy && CFG.soldOut) { buy.disabled = f.stock === false; buy.firstElementChild.textContent = f.stock === false ? CFG.soldOut : CFG.addLabel; }
   stage?.setFinish(f);
-  if (!stage) one('#finish .still').src = `./stills/finish-${id}.jpg`;
+  if (!stage) one('#finish .still').src = still(id);
   const word = one('.finish-name');
   if (word.textContent === f.name) return;
   if (!root.classList.contains('live')) { word.textContent = f.name; return; }
@@ -42,26 +35,34 @@ setFinish(finish);
 $('[name=finish]').forEach((r) => r.addEventListener('change', () => setFinish(r.value)));
 
 /* ---------- bag ---------- */
-const bag = {}, sheet = one('.sheet'), said = one('.said');
-function drawBag() {
-  const ids = Object.keys(bag).filter((k) => bag[k]);
-  const count = ids.reduce((n, k) => n + bag[k], 0);
-  one('[data-count]').textContent = count;
-  one('.bag').setAttribute('aria-label', `Bag, ${count} ${count === 1 ? 'item' : 'items'}`);
-  one('[data-total]').textContent = `$${(count * PRICE).toLocaleString('en-US')}`;
-  one('.empty').hidden = count > 0; one('[data-checkout]').hidden = !count; one('.sum').hidden = !count;
-  one('.lines').innerHTML = ids.map((k) => { const f = FINISHES[k]; return `<li><i style="--m:${f.metal};--k:${f.skin}"></i><div><b>Totality</b><br>${f.name}</div><div class="qty"><button type="button" data-less="${k}" aria-label="Remove one ${f.name}">−</button><span>${bag[k]}</span><button type="button" data-more="${k}" aria-label="Add one ${f.name}">+</button></div></li>`; }).join('');
+const sheet = one('.bag-sheet'), said = one('.said'), add = one('button[data-add]');
+if (sheet) {
+  const say = (text) => { said.textContent = text; };
+  const open = () => { if (!sheet.open) sheet.showModal(); fitText(sheet); };
+  const bag = createBag({ onChange({ count, total, lines }) {
+    one('[data-count]').textContent = count;
+    one('.bag').setAttribute('aria-label', `${CFG.bagLabel || 'Bag'}, ${count}`);
+    one('[data-total]').textContent = total || '';
+    one('.empty').hidden = count > 0; one('[data-checkout]').hidden = !count; one('.sum').hidden = !count;
+    one('.lines').innerHTML = lines.map(lineHTML).join('');
+  } });
+  bag.start();
+  add?.addEventListener('click', async () => {
+    say(''); add.setAttribute('aria-busy', 'true');
+    try { await bag.add(finish); } catch (e) { say(e.message); }
+    add.removeAttribute('aria-busy'); open();
+  });
+  one('.bag').addEventListener('click', () => { say(''); open(); });
+  one('.lines').addEventListener('click', async (e) => {
+    const { less, more } = e.target.dataset, k = less || more; if (!k || sheet.ariaBusy) return;
+    sheet.ariaBusy = 'true';
+    try { say(''); await bag.change(k, less ? -1 : 1); } catch (err) { say(err.message); }
+    sheet.ariaBusy = null;
+    (one(`[data-${less ? 'less' : 'more'}="${CSS.escape(k)}"]`) || one('.bag-sheet .close')).focus();
+  });
+  one('[data-checkout]').addEventListener('click', async () => say(await bag.checkout()));
 }
-one('[data-add]').addEventListener('click', () => { bag[finish] = (bag[finish] || 0) + 1; said.textContent = ''; drawBag(); sheet.showModal(); fitText(sheet); });
-one('.bag').addEventListener('click', () => { said.textContent = ''; sheet.showModal(); fitText(sheet); });
-one('.lines').addEventListener('click', (e) => {
-  const { less, more } = e.target.dataset; const k = less || more; if (!k) return;
-  bag[k] += less ? -1 : 1; drawBag();
-  (one(`[data-${less ? 'less' : 'more'}="${k}"]`) || one('.close')).focus();
-});
-one('[data-checkout]').addEventListener('click', () => { said.textContent = 'This is a design concept, so nothing is for sale and no order was placed.'; });
-sheet.addEventListener('click', (e) => { if (e.target === sheet) sheet.close(); });
-drawBag();
+$('.sheet').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('[data-close]')) d.close(); }));
 
 /* ---------- the film ---------- */
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -78,12 +79,13 @@ async function film() {
   const jump = location.hash.slice(1);
 
   root.classList.add('live');
-  one('.parts').innerHTML = PARTS.map(([id, name], i) => `<li class="${i % 2 ? 'dn' : 'up'}" data-part="${id}"><button type="button"><i></i><span>${name}</span></button></li>`).join('');
+  one('.parts').innerHTML = PARTS.map(([id, name], i) => `<li class="${i % 2 ? 'dn' : 'up'}" data-part="${id}"><button type="button"><i></i><span>${esc(name)}</span></button></li>`).join('');
 
   const isPhone = () => matchMedia('(max-aspect-ratio: 1/1)').matches;
   let phone = isPhone(), S = initialState(phone), tl;
   stage = createStage(one('#stage'), S);
   stage.setFinish(FINISHES[finish], true);
+  if (CFG.glow) stage.setGlow(CFG.glow);
 
   const lenis = new Lenis({ lerp: 0.085, wheelMultiplier: 0.9 });
   gsap.ticker.lagSmoothing(0);
@@ -121,13 +123,12 @@ async function film() {
   const place = (t) => (t / LENGTH) * (document.documentElement.scrollHeight - innerHeight);
   function go(id, instant) { if (id in MARKS) lenis.scrollTo(place(MARKS[id]), { immediate: instant, force: true, duration: 2.4, easing: (x) => 1 - (1 - x) ** 4 }); }
   document.addEventListener('click', (e) => {
-    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    const a = e.target.closest('a[href*="#"]'); if (!a || a.host !== location.host || a.pathname !== location.pathname) return;
     const id = a.hash.slice(1); if (!(id in MARKS)) return;
-    e.preventDefault(); go(id, a.classList.contains('skip'));
-    if (id === 'own') setTimeout(() => one('[data-add]').focus({ preventScroll: true }), a.classList.contains('skip') ? 1300 : 2900);
+    e.preventDefault(); a.closest('dialog')?.close(); go(id, a.classList.contains('skip'));
+    if (id === 'own') setTimeout(() => one('[data-add]')?.focus({ preventScroll: true }), a.classList.contains('skip') ? 1300 : 2900);
   });
-  sheet.addEventListener('close', () => lenis.start());
-  new MutationObserver(() => sheet.open && lenis.stop()).observe(sheet, { attributes: true, attributeFilter: ['open'] });
+  $('.sheet').forEach((d) => new MutationObserver(() => d.open ? lenis.stop() : lenis.start()).observe(d, { attributes: true, attributeFilter: ['open'] }));
 
   /* sound */
   const sound = one('.sound'); sound.hidden = false;
@@ -182,7 +183,7 @@ async function film() {
     let c = 'approach'; for (const [id, s] of SPANS) if (t >= s) c = id;
     if (c !== chapter) { chapter = c; links.forEach((a) => a.dataset.to === c ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }
     // The moon crosses the dial and is dead centre at totality
-    moon.setAttribute('cx', (20 + (t < 8.3 ? (t / 8.3 - 1) * 30 : ((t - 8.3) / 3.7) * 30)).toFixed(2));
+    moon?.setAttribute('cx', (20 + (t < 8.3 ? (t / 8.3 - 1) * 30 : ((t - 8.3) / 3.7) * 30)).toFixed(2));
   }
 
   /* one clock */
@@ -213,6 +214,13 @@ async function film() {
   await stage.compile();
   gsap.ticker.add(tick);
   if (jump in MARKS && jump !== 'approach') { go(jump, true); }
+  // WordPress Customizer: stay on the chapter being edited when the preview reloads
+  if (CFG.preview) {
+    const key = 'solenne-at', at = Number(sessionStorage.getItem(key) || 0);
+    if (at) lenis.scrollTo(place(at), { immediate: true, force: true });
+    lenis.on('scroll', () => sessionStorage.setItem(key, (scrollY / place(1)).toFixed(3)));
+    addEventListener('solenne:go', (e) => go(e.detail, true));
+  }
   // First light
   gsap.to(S, { intro: 1, duration: 2.2, ease: 'power2.out' });
   gsap.fromTo('.hero span', { opacity: 0, filter: 'blur(14px)' }, { opacity: 1, filter: 'blur(0px)', duration: 1.5, ease: 'power2.out', stagger: 0.14, clearProps: 'filter' });

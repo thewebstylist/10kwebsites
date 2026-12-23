@@ -52,15 +52,15 @@ export function buildStory(S, m, $, geo) {
 
   /* 0  Approach */
   const [h1, h2, h3] = $('.hero span');
-  tl.to(h1, { x: '-34vw', duration: 1.15, ease: 'power2.in' }, 0.1);
-  tl.to(h2, { y: '-70vh', duration: 1.15, ease: 'power2.in' }, 0.1);
-  tl.to(h3, { x: '40vw', duration: 1.15, ease: 'power2.in' }, 0.1);
+  if (h1) tl.to(h1, { x: '-34vw', duration: 1.15, ease: 'power2.in' }, 0.1);
+  if (h2) tl.to(h2, { y: '-70vh', duration: 1.15, ease: 'power2.in' }, 0.1);
+  if (h3) tl.to(h3, { x: '40vw', duration: 1.15, ease: 'power2.in' }, 0.1);
   tl.to('#approach .front > *', { x: '-10vw', autoAlpha: 0, duration: 0.5, ease: 'power2.in', stagger: 0.06 }, 0.06);
   pose(0, 1.35, { ry: -1.2, rx: 0.02, s: m ? 0.72 : 1.3, y: m ? 0.3 : 0.1, rim: 6.5 });
 
   /* 1  Form: a full turn in sunlight */
   sky('form', 0.72);
-  ink(1.28, '#14110f', '#f4a012');
+  ink(1.28, 'var(--on-sun, #14110f)', 'var(--sun)');
   pose(0.85, 0.65, { amb: 1.5, ar: 1, ag: 0.72, ab: 0.34, env: 0.95, key: 3, rim: 2.6, shadow: m ? 0 : 0.5 });
   // Profile
   $('.word').forEach((el, i) => {
@@ -79,11 +79,12 @@ export function buildStory(S, m, $, geo) {
   pose(3.55, 0.42, { arc: 0.22, ry: -TAU - 1.12 }, 'power1.inOut');
 
   /* 2  Anatomy */
+  const wide = Math.min(1, innerWidth / innerHeight / 1.68); // the spread needs room on squarer screens
   sky('anatomy', 3.98);
-  ink(4.5, '#14110f', '#ccd4d6');
+  ink(4.5, 'var(--on-day, #14110f)', 'var(--day)');
   const open = m
     ? { rz: Math.PI / 2, ry: -TAU - 0.42, rx: 0.0, s: 0.47, x: -0.62, y: -1.44 }
-    : { rz: 0, ry: -TAU - 0.42, rx: 0.1, s: 0.96, x: -2.5, y: 0.42 };
+    : { rz: 0, ry: -TAU - 0.42, rx: 0.1, s: 0.96 * wide, x: -2.5 * wide, y: 0.42 };
   pose(4.0, 0.95, { ...open, arc: 1, env: 1.0, key: 3.4, rim: 2.4, amb: 1.2, ar: 0.92, ag: 0.97, ab: 1, tilt: 0.45, float: 0.4 });
   pose(4.55, 0.85, { explode: 1 }, 'power2.inOut');
   cross('#h-anatomy', 4.6, 6.75, { by: 12, drift: 0.8 });
@@ -98,7 +99,7 @@ export function buildStory(S, m, $, geo) {
   const full = m ? 0.95 : 1.62;
   pose(6.75, 0.95, { ry: -TAU - Math.PI / 2, rx: 0, rz: 0, x: 0, y: (m ? 1.12 : 1.12) * full + (m ? 0.35 : 0), s: full, tilt: 0.12, float: 0 });
   sky('totality', 6.95, 0.7, m ? '50% 45%' : '50% 50%');
-  ink(7.5, '#f3ede2', '#030303');
+  ink(7.5, 'var(--bone)', '#030303');
   pose(7.0, 0.65, { env: 0.02, key: 0, amb: 0, rim: 0.05, halo: 0.0, level: 1 });
   cross('.hush-a', 7.5, 7.92, { by: 6, drift: 0.4, fade: 0.14 });
   cross('.hush-b', 7.8, 8.18, { by: 6, drift: 0.4, fade: 0.14 });
@@ -120,7 +121,7 @@ export function buildStory(S, m, $, geo) {
 
   /* 5  Own it: a sun about to emerge */
   sky('own', 10.6, 0.65);
-  ink(11.12, '#f3ede2', '#0a0908');
+  ink(11.12, 'var(--bone)', 'var(--night)');
   pose(10.6, 1.1, { ry: -TAU * 2 - 0.36, rx: -0.12, s: geo.s, x: m ? 0 : 1.1, y: geo.y, env: 0.75, key: 1.8, rim: 7, amb: 0.12, ar: 1, ag: 0.6, ab: 0.3, shadow: 0 });
   tl.set(S, { free: 1, crescent: 1, sunX: m ? 0 : 0.17, sunY: geo.sunY, sunR: geo.sunR }, 10.5);
   pose(11.05, 0.7, { corona: 1.05 }, 'power2.out');

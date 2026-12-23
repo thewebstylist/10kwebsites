@@ -93,6 +93,8 @@ export function engraving() {
     const a = centre + (i - (text.length - 1) / 2) * step * (flip ? -1 : 1);
     x.save(); x.translate(S / 2, S / 2); x.rotate(a); x.translate(0, -S * 0.425); if (flip) x.rotate(Math.PI); x.fillText(ch, 0, 0); x.restore();
   });
-  ring('SOLENNE', 0, 0.125, false);
+  // The WordPress theme can set the name.
+  const name = (JSON.parse(document.querySelector('#solenne-config')?.textContent || '{}').engraving ?? 'SOLENNE').toUpperCase();
+  ring(name, 0, 0.125, false);
   const t = new THREE.CanvasTexture(c); t.anisotropy = 16; return t;
 }

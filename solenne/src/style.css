@@ -62,7 +62,7 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 #form .back, #finish .back, #own .back { display: none; }
 #approach .giant { --fs: 16vw; font-size: var(--fs); }
 .beat h2 { font-weight: 500; --fs: clamp(36px, 4.3vw, 84px); font-size: var(--fs); line-height: 1; letter-spacing: -.035em; margin-bottom: 12px; }
-#form { background: var(--sun); color: var(--ink); } #anatomy { background: var(--day); color: var(--ink); } #finish { background: var(--tone, #97a3a6); color: var(--finish-ink, var(--ink)); }
+section#form { background: var(--sun); color: var(--on-sun, var(--ink)); } section#anatomy { background: var(--day); color: var(--on-day, var(--ink)); } section#finish { background: var(--tone, #97a3a6); color: var(--finish-ink, var(--ink)); }
 .hush { --fs: clamp(24px, 2.6vw, 44px); font-size: var(--fs); line-height: 1.12; letter-spacing: -.02em; } .hush-d { --fs: clamp(16px, 1.18vw, 20px); font-size: var(--fs); line-height: 1.5; letter-spacing: 0; }
 .parts { list-style: none; padding: 0; display: grid; gap: 14px; } .parts b { font-weight: 600; } .parts span { display: block; }
 .finishes { border: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 26px; }
@@ -92,7 +92,7 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 .live #stage { z-index: 2; pointer-events: none; }
 .live .still { display: none !important; }
 .live .act { display: block; position: static; padding: 0; background: none !important; overflow: visible; color: var(--ink); }
-.live #approach, .live #totality, .live #own { color: var(--bone); }
+.live #approach, .live #totality, .live #own { color: var(--bone); } .live #form { color: var(--on-sun, var(--ink)); } .live #anatomy { color: var(--on-day, var(--ink)); }
 .live .back, .live .front { position: fixed; inset: 0; height: 100vh; height: 100svh; display: block !important; max-width: none; pointer-events: none; visibility: hidden; overflow: hidden; }
 .live .back { z-index: 1; height: 100vh; height: 100lvh; } .live .front { z-index: 3; }
 .live .front a, .live .front button, .live .front label { pointer-events: auto; }
@@ -104,7 +104,7 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 .live .at-l { left: var(--edge); top: 47%; } .live .at-r { right: var(--edge); top: 47%; }
 
 .live #approach .giant { --fs: min(16.9vw, 46vh); font-size: var(--fs); }
-.live .back .word { color: #7d3600; } .live .finish-name { color: var(--word, var(--bone)); } .live .final { color: var(--final, var(--bone)); }
+.live .back .word { color: var(--sun-word, #7d3600); } .live .finish-name { color: var(--word, var(--bone)); } .live .final { color: var(--final, var(--bone)); }
 .live .back .word { --fs: min(20.6vw, 50vh); font-size: var(--fs); }
 .live #own .back { place-content: start center; } .live .back .final { --fs: min(22.6vw, 42vh); font-size: var(--fs); margin-top: 11vh; }
 .live .hero span { display: inline-block; }
@@ -145,17 +145,20 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 .sheet .pill { width: 100%; } .sheet .pill::before { background: var(--ink); width: 130%; } .sheet .pill:hover { color: var(--bone); }
 .said:empty { display: none; }
 
+.pill[aria-busy] { opacity: .6; } .pill:disabled { opacity: .55; cursor: not-allowed; }
+.live .big, .live .mid, .live .hush-c { max-width: 42vw; }
+
 /* ---------- phone ---------- */
 @media (max-aspect-ratio: 1/1) {
-  .bar { grid-template-columns: 1fr auto; padding-block: 14px; }
+  .bar { grid-template-columns: 1fr auto; padding-block: 14px; } .live .big, .live .mid, .live .hush-c { max-width: calc(100vw - var(--edge) * 2); }
   .bar nav { display: none; }
   .tools { gap: 18px; } .sound-label { position: absolute; width: 1px; min-width: 0; height: 1px; overflow: hidden; clip-path: inset(50%); } .sound { padding: 12px 8px !important; }
    .live #approach .giant { white-space: normal; --fs: 32vw; font-size: var(--fs); line-height: .87; justify-self: start; margin: 74px 0 0 var(--edge); }
   .live #approach .back, .live #form .back { place-content: start center; } .live #approach .back { justify-content: start; }
-  .live #approach .hero span { display: block; width: fit-content; } .live #approach .hero span:nth-child(2) { margin-left: 23vw; } .live #approach .hero span:nth-child(3) { margin-left: -.02em; }
+  .live #approach .hero span { display: block; width: fit-content; white-space: nowrap; } .live #approach .hero span:nth-child(2) { margin-left: .72em; } .live #approach .hero span:nth-child(3) { margin-left: -.02em; }
   .live #approach .lede { width: auto; right: var(--edge); bottom: 116px; }
   .live #approach .hero-cta { right: auto; left: var(--edge); bottom: 28px; align-items: flex-start; } .cue { display: none; }
-  .live .back .word { color: #7d3600; } .live .finish-name { color: var(--word, var(--bone)); } .live .final { color: var(--final, var(--bone)); }
+  .live .back .word { color: var(--sun-word, #7d3600); } .live .finish-name { color: var(--word, var(--bone)); } .live .final { color: var(--final, var(--bone)); }
 .live .back .word { --fs: 21vw; font-size: var(--fs); margin-top: 13vh; }
   .live .beat, .live .part-note { width: auto; left: var(--edge); right: var(--edge); bottom: 34px; }
   .live .beat h2, .part-note b { --fs: 32px; font-size: var(--fs); }

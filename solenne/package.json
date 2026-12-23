@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:wp": "node scripts/build-wp.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

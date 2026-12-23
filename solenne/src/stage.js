@@ -172,6 +172,7 @@ export function createStage(canvas, S) {
   resize();
   return {
     render, resize, locate, viewH, renderer,
+    setGlow(c) { cu.uTint.value.set(c); rimL.color.set(c); rimR.color.set(c).multiply(new THREE.Color('#ffc3a0')); },
     setFinish(f, now) { finish = f; if (now) hp.paint(f, 1); },
     compile: () => renderer.compileAsync ? renderer.compileAsync(scene, camera) : Promise.resolve(),
     lower() { if (quality > 0.75) { quality -= 0.15; resize(); return true; } return false; },
