@@ -20,7 +20,7 @@ export const PARTS = [
 
 export function initialState(m) {
   return {
-    x: 0, y: m ? 0.12 : -0.12, s: m ? 0.62 : 1.18, rx: 0.1, ry: -0.5, rz: 0,
+    x: 0, y: m ? (innerHeight < 690 ? 0.3 : -0.12) : -0.12, s: m ? (innerHeight < 690 ? 0.52 : 0.62) : 1.18, rx: 0.1, ry: -0.5, rz: 0,
     explode: 0, env: 0.62, envR: 0.5, key: 1.1, rim: 5.2, amb: 0, ar: 1, ag: 1, ab: 1,
     halo: 1, arc: 1, corona: 0, diamond: 0, crescent: 0, free: 0, sunX: 0, sunY: 0, sunR: 0.5,
     shadow: 0, float: 1, tilt: 1, intro: 0, spin: 0, part: 0, labels: 0, level: 0,
@@ -29,7 +29,7 @@ export function initialState(m) {
 
 const TAU = Math.PI * 2;
 
-export function buildStory(S, m, $) {
+export function buildStory(S, m, $, geo) {
   const tl = gsap.timeline({ paused: true, defaults: { ease: 'none' } });
   const pose = (at, dur, vals, ease = 'power2.inOut') => tl.to(S, { ...vals, duration: dur, ease }, at);
   const sky = (name, at, dur = 0.75, from = '50% 50%') =>
@@ -65,8 +65,8 @@ export function buildStory(S, m, $) {
   // Profile
   $('.word').forEach((el, i) => {
     const a = 1.3 + i * 0.98, b = a + 0.97, far = m ? '135vw' : '100vw';
-    tl.fromTo(el, { x: far }, { x: m ? '18vw' : '5vw', duration: 0.42, ease: 'power3.out' }, a);
-    tl.to(el, { x: m ? '-18vw' : '-5vw', duration: b - a - 0.76 }, a + 0.42);
+    tl.fromTo(el, { x: far }, { x: m ? '3vw' : '5vw', duration: 0.42, ease: 'power3.out' }, a);
+    tl.to(el, { x: m ? '-3vw' : '-5vw', duration: b - a - 0.76 }, a + 0.42);
     tl.to(el, { x: `-${far}`, duration: 0.34, ease: 'power3.in' }, b - 0.34);
     cross($(`[data-beat="${i}"]`), a + 0.14, b - 0.02, { by: 8, drift: 0.6, fade: 0.24 });
   });
@@ -121,12 +121,12 @@ export function buildStory(S, m, $) {
   /* 5  Own it: a sun about to emerge */
   sky('own', 10.6, 0.65);
   ink(11.12, '#f3ede2', '#0a0908');
-  pose(10.6, 1.1, { ry: -TAU * 2 - 0.36, rx: -0.12, s: m ? 0.6 : 1.12, x: m ? 0 : 1.1, y: m ? 0.75 : -0.12, env: 0.75, key: 1.8, rim: 7, amb: 0.12, ar: 1, ag: 0.6, ab: 0.3, shadow: 0 });
-  tl.set(S, { free: 1, crescent: 1, sunX: m ? 0 : 0.17, sunY: m ? 0.24 : 0.06, sunR: m ? 0.4 : 0.72 }, 10.5);
+  pose(10.6, 1.1, { ry: -TAU * 2 - 0.36, rx: -0.12, s: geo.s, x: m ? 0 : 1.1, y: geo.y, env: 0.75, key: 1.8, rim: 7, amb: 0.12, ar: 1, ag: 0.6, ab: 0.3, shadow: 0 });
+  tl.set(S, { free: 1, crescent: 1, sunX: m ? 0 : 0.17, sunY: geo.sunY, sunR: geo.sunR }, 10.5);
   pose(11.05, 0.7, { corona: 1.05 }, 'power2.out');
   tl.fromTo('.final', { x: '70vw', autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: 0.6, ease: 'power3.out' }, 11.05);
   tl.fromTo('.offer > *', { x: '9vw', autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: 0.35, ease: 'power3.out', stagger: 0.05 }, 11.2);
-  tl.fromTo('.colophon', { autoAlpha: 0 }, { autoAlpha: 0.85, duration: 0.3 }, 11.6);
+  tl.fromTo('.colophon', { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.3 }, 11.6);
   tl.to({}, { duration: 0.001 }, LENGTH - 0.001);
   return tl;
 }

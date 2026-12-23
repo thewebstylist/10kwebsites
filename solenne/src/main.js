@@ -3,6 +3,7 @@ import gsap from 'gsap';
 import { PARTS, MARKS, SPANS, LENGTH, buildStory, initialState } from './story.js';
 import { FINISHES } from './headphone.js';
 import { createScore } from './audio.js';
+import { fitText } from './fit.js';
 
 const $ = (s) => [...document.querySelectorAll(s)];
 const one = (s) => document.querySelector(s);
@@ -10,7 +11,14 @@ const root = document.documentElement;
 const PRICE = 690;
 
 /* Background tone and text colour for each finish */
-const TONES = { umbra: ['#97a3a6', '#14110f'], moonrock: ['#26343a', '#f3ede2'], ember: ['#dba487', '#14110f'], dusk: ['#a9c0cb', '#14110f'] };
+// tone, small text, giant word behind the product, giant word in the last scene.
+// The giant word always contrasts with the headphones in front of it, not only the background.
+const TONES = {
+  umbra: ['#869397', '#14110f', '#f3ede2', '#f3ede2'],
+  moonrock: ['#26343a', '#f3ede2', '#f4a012', '#f4a012'],
+  ember: ['#dba487', '#14110f', '#3d0f08', '#f3ede2'],
+  dusk: ['#6a8ea2', '#14110f', '#f3ede2', '#f3ede2'],
+};
 let finish = 'umbra', stage = null;
 
 /* ---------- parts list ---------- */
@@ -20,6 +28,7 @@ one('.parts').innerHTML = PARTS.map(([id, name, text], i) => `<li class="${i % 2
 function setFinish(id) {
   finish = id; const f = FINISHES[id];
   root.style.setProperty('--tone', TONES[id][0]); root.style.setProperty('--finish-ink', TONES[id][1]);
+  root.style.setProperty('--word', TONES[id][2]); root.style.setProperty('--final', TONES[id][3]);
   one('.finish-note').textContent = f.note;
   one('[data-finish-name]').textContent = f.name;
   stage?.setFinish(f);
@@ -27,8 +36,9 @@ function setFinish(id) {
   const word = one('.finish-name');
   if (word.textContent === f.name) return;
   if (!root.classList.contains('live')) { word.textContent = f.name; return; }
-  gsap.timeline().to(word, { y: '-6vh', opacity: 0, duration: 0.2, ease: 'power2.in' }).add(() => { word.textContent = f.name; word.classList.toggle('long', f.name.length > 6); }).fromTo(word, { y: '6vh' }, { y: 0, opacity: 1, duration: 0.7, ease: 'expo.out' });
+  gsap.timeline().to(word, { y: '-6vh', opacity: 0, duration: 0.2, ease: 'power2.in' }).add(() => { word.textContent = f.name; fitText(word.parentNode); }).fromTo(word, { y: '6vh' }, { y: 0, opacity: 1, duration: 0.7, ease: 'expo.out' });
 }
+setFinish(finish);
 $('[name=finish]').forEach((r) => r.addEventListener('change', () => setFinish(r.value)));
 
 /* ---------- bag ---------- */
@@ -42,8 +52,8 @@ function drawBag() {
   one('.empty').hidden = count > 0; one('[data-checkout]').hidden = !count; one('.sum').hidden = !count;
   one('.lines').innerHTML = ids.map((k) => { const f = FINISHES[k]; return `<li><i style="--m:${f.metal};--k:${f.skin}"></i><div><b>Totality</b><br>${f.name}</div><div class="qty"><button type="button" data-less="${k}" aria-label="Remove one ${f.name}">−</button><span>${bag[k]}</span><button type="button" data-more="${k}" aria-label="Add one ${f.name}">+</button></div></li>`; }).join('');
 }
-one('[data-add]').addEventListener('click', () => { bag[finish] = (bag[finish] || 0) + 1; said.textContent = ''; drawBag(); sheet.showModal(); });
-one('.bag').addEventListener('click', () => { said.textContent = ''; sheet.showModal(); });
+one('[data-add]').addEventListener('click', () => { bag[finish] = (bag[finish] || 0) + 1; said.textContent = ''; drawBag(); sheet.showModal(); fitText(sheet); });
+one('.bag').addEventListener('click', () => { said.textContent = ''; sheet.showModal(); fitText(sheet); });
 one('.lines').addEventListener('click', (e) => {
   const { less, more } = e.target.dataset; const k = less || more; if (!k) return;
   bag[k] += less ? -1 : 1; drawBag();
@@ -56,6 +66,7 @@ drawBag();
 /* ---------- the film ---------- */
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const hasGL = (() => { try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; } })();
+document.fonts.ready.then(() => { if (!root.classList.contains('live')) fitText(); });
 if (!reduced && hasGL) film().catch((err) => { console.error(err); root.classList.remove('live'); });
 
 async function film() {
@@ -80,12 +91,27 @@ async function film() {
 
   const score = createScore();
   let ctx;
+  // Last scene: on a phone the product takes exactly the space between the title and the offer.
+  function finale() {
+    let geo = { s: 1.12, y: -0.12, sunY: 0.06, sunR: 0.72 }, sx = '58.5%';
+    const H = one('#stage').clientHeight;
+    if (phone) {
+      const px = H / stage.viewH;
+      const top = one('.final').getBoundingClientRect().bottom - 6, foot = one('.offer').getBoundingClientRect().top - 22;
+      const s = Math.max(0.3, Math.min(0.66, (foot - top) / px / 4.3)), y = (H / 2 - foot) / px + 2.17 * s;
+      geo = { s, y, sunY: (y + 0.12 * s) / (stage.viewH / 2), sunR: 0.56 * s }; sx = '50%';
+    }
+    root.style.setProperty('--sx', sx); root.style.setProperty('--sy', `${(0.5 - geo.sunY / 2) * H}px`); root.style.setProperty('--sr', `${(geo.sunR / 2) * H}px`);
+    return geo;
+  }
   function mount() {
     ctx?.revert();
     phone = isPhone();
     Object.assign(S, initialState(phone), { intro: S.intro });
+    fitText();
+    const geo = finale();
     ctx = gsap.context(() => {
-      tl = buildStory(S, phone, $);
+      tl = buildStory(S, phone, $, geo);
       ScrollTrigger.create({ trigger: '#reel', start: 'top top', end: 'bottom bottom', animation: tl, scrub: 0.9 });
     });
     tl.progress(0.0001).progress(0);
@@ -168,9 +194,9 @@ async function film() {
     if (held === null) { spin += vel; vel *= Math.exp(-dt * 3.2); }
     // Off the finish chapter the turntable eases home to the nearest full turn
     if (t < 9.3 || t > 10.7) { const home = Math.round(spin / (Math.PI * 2)) * Math.PI * 2; spin += (home - spin) * (1 - Math.exp(-dt * 5)); vel = 0; }
-    stage.render(time, pointer, spin, dt); labels(); chapters(t); score.at(t);
-    // Shed resolution on machines that cannot keep up
+    // Shed resolution on machines that cannot keep up. Before drawing: resizing clears the canvas.
     if (++frames > 60) { slow = slow * 0.95 + dt * 0.05; if (frames % 45 === 0 && slow > 0.026) { if (stage.lower()) slow = 0.016; } }
+    stage.render(time, pointer, spin, dt); labels(); chapters(t); score.at(t);
   }
   document.addEventListener('visibilitychange', () => { awake = !document.hidden; score.sleep(document.hidden); });
 

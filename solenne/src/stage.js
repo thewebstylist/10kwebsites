@@ -88,7 +88,7 @@ export function createStage(canvas, S) {
         float limb=exp(-k*46.)*1.5;
         float haze=exp(-k*1.5)*.13;
         // One side brighter: a sun that is only just hidden
-        float side=mix(1., smoothstep(-.35,1.,dot(dir,normalize(vec2(.35,1.)))), uCrescent);
+        float side=mix(1., smoothstep(-.35,1.,dot(dir,normalize(vec2(.85,-.53)))), uCrescent);
         float edge=smoothstep(-.004,.004,d);
         vec3 hot=vec3(1.,.97,.9);
         vec3 col=mix(uTint,hot,clamp(glow*1.1,0.,1.))*glow+hot*limb*side+uTint*haze;
@@ -109,7 +109,7 @@ export function createStage(canvas, S) {
   let W = 1, H = 1, dpr = 1, quality = 1;
   function resize() {
     W = innerWidth; H = canvas.clientHeight || innerHeight;
-    dpr = Math.min(devicePixelRatio || 1, lite ? 1.6 : 1.8) * quality;
+    dpr = Math.min(devicePixelRatio || 1, lite ? 2 : 1.8) * quality;
     renderer.setPixelRatio(dpr); renderer.setSize(W, H, false);
     camera.aspect = W / H; camera.updateProjectionMatrix();
     cu.uAspect.value = W / H;
@@ -171,9 +171,9 @@ export function createStage(canvas, S) {
 
   resize();
   return {
-    render, resize, locate, renderer,
+    render, resize, locate, viewH, renderer,
     setFinish(f, now) { finish = f; if (now) hp.paint(f, 1); },
     compile: () => renderer.compileAsync ? renderer.compileAsync(scene, camera) : Promise.resolve(),
-    lower() { if (quality > 0.55) { quality -= 0.15; resize(); return true; } return false; },
+    lower() { if (quality > 0.75) { quality -= 0.15; resize(); return true; } return false; },
   };
 }
