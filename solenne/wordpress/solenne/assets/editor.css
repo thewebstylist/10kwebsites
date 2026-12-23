@@ -1,0 +1,5 @@
+/* Block editor: the same type and paper as the site. */
+@font-face { font-family: 'Jost Variable'; font-weight: 100 900; src: url('jost.woff2') format('woff2-variations'); }
+body { font: 400 18px/1.5 'Jost Variable', Futura, 'Century Gothic', sans-serif; background: #f3ede2; color: #14110f; }
+h1, h2, h3, h4 { font-weight: 500; line-height: 1.08; letter-spacing: -.028em; }
+h2 { font-size: 40px; } h3 { font-size: 28px; }

@@ -1,0 +1,8 @@
+node_modules
+.shots
+dist
+wordpress/solenne/assets/film
+wordpress/solenne/assets/stills
+wordpress/solenne/assets/og.jpg
+wordpress/solenne/assets/icon.svg
+wordpress/solenne/assets/jost.woff2
