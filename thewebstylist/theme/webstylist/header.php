@@ -3,28 +3,17 @@
 <head>
 <meta charset="<?php bloginfo('charset'); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f1cf2f">
+<meta name="theme-color" content="#0b0c0e">
 <?php wp_head(); ?>
 </head>
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 <a class="skip" href="#main">Skip to content</a>
-<?php
-$words = array_filter(array_map('trim', explode('|', tws('tape'))));
-$inch = 1;
-ob_start();
-// One length of tape: two inches of numbers, then a printed phrase, and so on.
-foreach (array_merge($words, $words) as $w) {
-	for ($i = 0; $i < 3; $i++) echo '<i>' . $inch++ . '</i>';
-	echo '<b>' . esc_html($w) . '</b>';
-}
-$tape = ob_get_clean();
-?>
+<div class="line" data-line aria-hidden="true"></div>
 <header class="top" data-top>
-	<div class="tape" aria-hidden="true"><div class="tape__run" data-tape><span><?php echo $tape; ?></span><span><?php echo $tape; ?></span></div></div>
 	<div class="bar">
 		<a class="brand" href="<?php echo esc_url(home_url('/')); ?>" aria-label="The Web Stylist, home">
-			<?php echo tws_img('logo-light.webp', '', 'class="brand__l" loading="eager"'), tws_img('logo-dark.webp', '', 'class="brand__d" loading="eager"'); ?>
+			<?php echo tws_img('logo-dark.webp', '', 'loading="eager"'); ?>
 			<span>The Web Stylist</span>
 		</a>
 		<nav class="nav" aria-label="Main"><ul><?php tws_menu(); ?></ul></nav>

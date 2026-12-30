@@ -4,14 +4,14 @@ tws_need_form();
 $h = $args['level'] ?? 'h2';
 $types = ['Custom website', 'WordPress redesign', 'Brand identity + art direction', 'Vibe-coded prototype', 'Motion + media content', 'Something else'];
 ?>
-<section class="start" id="start">
+<section class="start sheet sheet--ink" id="start">
 	<div class="wrap start__grid">
 		<div class="start__side">
-			<?php echo "<$h class=\"display\" data-drop>"; tws_e('start_title'); echo "</$h>"; ?>
+			<?php echo "<$h class=\"display\" data-focus>"; tws_e('start_title'); echo "</$h>"; ?>
 			<p class="lead"><?php tws_e('start_text'); ?></p>
 			<div class="direct">
 				<?php $sub = $h === 'h1' ? 'h2' : 'h3'; echo "<$sub class=\"direct__h\">Rather talk first?</$sub>"; ?>
-				<a class="btn btn--line" href="<?php echo esc_url(tws('calendly')); ?>" target="_blank" rel="noopener">Book a call on Calendly <?php echo tws_arrow(); ?></a>
+				<a class="btn btn--ghost" href="<?php echo esc_url(tws('calendly')); ?>" target="_blank" rel="noopener">Book a call on Calendly <?php echo tws_arrow(); ?></a>
 				<p><a href="tel:<?php echo esc_attr(tws('tel')); ?>"><?php tws_e('phone'); ?></a><br><a href="mailto:<?php echo esc_attr(tws('email')); ?>"><?php tws_e('email'); ?></a></p>
 			</div>
 		</div>

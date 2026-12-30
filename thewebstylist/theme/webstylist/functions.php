@@ -2,7 +2,7 @@
 /** The Web Stylist theme. */
 if (!defined('ABSPATH')) exit;
 
-define('TWS_VER', '1.0.0');
+define('TWS_VER', '1.1.0');
 require get_template_directory() . '/inc/content.php';
 require get_template_directory() . '/inc/customizer.php';
 require get_template_directory() . '/inc/seo.php';
@@ -41,7 +41,6 @@ function tws_need_form() {
 add_action('wp_head', function () {
 	$f = get_template_directory_uri() . '/assets/fonts/';
 	echo '<link rel="preload" href="' . esc_url($f . 'montserrat.woff2') . '" as="font" type="font/woff2" crossorigin>' . "\n";
-	echo '<link rel="preload" href="' . esc_url($f . 'instrument-serif-italic.woff2') . '" as="font" type="font/woff2" crossorigin>' . "\n";
 	echo "<script>document.documentElement.classList.add('js')</script>\n";
 }, 1);
 
@@ -69,12 +68,17 @@ function tws_img($v, $alt = '', $attr = '') {
 	return '<img src="' . esc_url(tws_src($v)) . '" alt="' . esc_attr($alt) . '"' . $size . ' decoding="async" ' . trim($attr) . '>';
 }
 
-/** Editable text. *word* becomes the serif accent. */
+/** Editable text. *word* turns bold. */
 function tws($key) { return get_theme_mod('tws_' . $key, tws_default($key)); }
 /* "Ai" keeps its small i even inside uppercase headings. */
 function tws_ai($s) { return preg_replace('/\bAi\b/u', '<span class="ai">Ai</span>', $s); }
 function tws_rich($s) { return tws_ai(preg_replace('/\*(.+?)\*/u', '<em>$1</em>', esc_html($s))); }
 function tws_e($key) { echo tws_rich(tws($key)); }
+
+/** Smaller file of an opening eye for phones. */
+function tws_eye_set($n) {
+	return ' srcset="' . esc_url(tws_asset("img/$n-m.webp")) . ' 1100w, ' . esc_url(tws_asset("img/$n.webp")) . ' 1800w" sizes="(max-width:940px) 366px, 1800px"';
+}
 
 /** Site links accept "/services/" or a full URL. */
 function tws_url($u) { return $u !== '' && $u[0] === '/' ? home_url($u) : $u; }

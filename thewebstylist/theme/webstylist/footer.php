@@ -28,7 +28,7 @@
 			</ul>
 		</div>
 	</div>
-	<p class="foot__mark" aria-hidden="true">The Web <em>Stylist</em></p>
+	<p class="foot__mark" aria-hidden="true">the web <em>stylist</em></p>
 	<div class="wrap foot__legal"><p>© <?php echo esc_html(date_i18n('Y')); ?> Sterling Williams. The Web Stylist™</p><a href="<?php echo esc_url(home_url('/privacy-policy/')); ?>">Privacy</a></div>
 </footer>
 <?php wp_footer(); ?>
