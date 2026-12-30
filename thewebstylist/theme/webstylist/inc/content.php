@@ -43,11 +43,12 @@ function tws_fields() {
 		'hero' => ['Homepage: hero', [
 			'hero_kicker' => ['Line above the headline', 'text', 'Web designer in Pasadena, serving Los Angeles'],
 			'hero_title'  => ['Headline', 'text', 'Websites with *taste.*'],
-			'hero_text'   => ['Intro', 'area', 'Built to be remembered. Custom websites, branding and motion by Sterling Williams, designed from scratch and polished on a phone first.'],
+			'hero_text'   => ['Intro', 'area', 'Built to be remembered. Custom websites, branding and motion by Sterling Williams, designed from scratch.'],
 			'hero_cta2'   => ['Second button', 'text', 'See the work'],
 		]],
-		'rack' => ['Homepage: client work', array_merge([
+		'rack' => ['Homepage: client work (sites 1 to 5 open the page, the rest fill the gallery)', array_merge([
 			'rack_title' => ['Headline', 'text', 'Recent *client work*'],
+			'wall_title' => ['Headline above the gallery', 'text', 'From film sets *to job sites.*'],
 		], $rows('work', 'Site', ['name' => ['name', 'text'], 'note' => ['what it is', 'text'], 'url' => ['link', 'url'], 'img' => ['image', 'image']], [
 			['Joanna Cassidy', 'Actor and artist, official site', 'https://officialjoannacassidy.com/', 'work-joanna-cassidy.webp'],
 			['JMH Weiss', 'Real estate development engineering', 'https://jmhweiss.com/', 'work-jmh-weiss.webp'],
@@ -55,8 +56,13 @@ function tws_fields() {
 			['Ghazian Law Group', 'Trial law firm', 'https://ghazianlaw.com/', 'work-ghazian-law.webp'],
 			['Billy Gallo', 'Actor and mentor', 'https://billygallo.com/', 'work-billy-gallo.webp'],
 			['Oak & Steel Contracting', 'Luxury flooring and showers', 'https://oakandsteelcontracting.com/', 'work-oak-steel.webp'],
+			['Sterling Photography', 'Custom WordPress theme', 'https://newsite2027.com/', 'work-sterling-photography.webp'],
+			['Dianna Williams Design', 'Luxury interior design studio', 'https://diannawilliamsdesign.com/', 'work-dianna-williams.webp'],
 			['Jane Justice Park', 'Actor, author and voice artist', 'https://janejusticepark.com/', 'work-jane-justice-park.webp'],
 			['VideoListings.Ai', 'Real estate video platform', 'https://videolistings.ai/', 'work-videolistings.webp'],
+			['Smart Masonry Systems', 'Online store for masonry parts', 'https://masonrystore.com/', 'work-masonry.webp'],
+			['Devine Reps', 'Talent representation', 'https://devinereps.com/', 'work-devine-reps.webp'],
+			['Loosvelt DDS', 'Century City aesthetic dentistry', 'https://loosveltdds.com/', 'work-loosvelt.webp'],
 		]))],
 		'svc' => ['Homepage: services', array_merge([
 			'svc_title' => ['Headline', 'text', 'What needs *styling?*'],
@@ -138,7 +144,7 @@ function tws_default($key) {
 }
 
 /** Collect numbered rows (work1_, work2_...) and skip any whose first field was cleared. */
-function tws_rows($prefix, $cols, $max = 12) {
+function tws_rows($prefix, $cols, $max = 24) {
 	$out = [];
 	for ($n = 1; $n <= $max; $n++) {
 		if (tws_default("{$prefix}{$n}_{$cols[0]}") === '' || tws("{$prefix}{$n}_{$cols[0]}") === '') continue;

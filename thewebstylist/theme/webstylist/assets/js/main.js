@@ -129,7 +129,7 @@
 	if (!calm) $$('[data-eye]').forEach(function (eye) {
 		var iris = $('.eye__iris', eye), w = watch(eye), x = 0, y = 0, k = 0;
 		tasks.push(function (now, dt) {
-			if (!w.on) return;
+			if (!w.on || eye.classList.contains('world')) return;
 			if (!k) k = iris.offsetWidth * 0.012; // never far enough to uncover the still below
 			var idle = now - steer > 2600, gx = idle ? Math.sin(now * 0.0007) * 0.6 + Math.sin(now * 0.0019) * 0.3 : px, gy = idle ? Math.sin(now * 0.0011) * 0.45 : pyy * 0.7;
 			x += (gx - x) * Math.min(1, dt * 5); y += (gy - y) * Math.min(1, dt * 5);
@@ -141,9 +141,11 @@
 	/* opening: scroll into the pupil, and the work opens out of it */
 	var lens = $('[data-lens]');
 	if (lens) {
-		var eye = $('[data-eye]', lens), ball = $('.eye__ball', lens), film = $('video', lens), say = $('[data-say]', lens), show = $('[data-show]', lens),
+		var eye = $('[data-eye]', lens), ball = $('.eye__ball', lens), say = $('[data-say]', lens), show = $('[data-show]', lens),
 			cards = $$('[data-reel] a', lens), tags = $$('[data-tags] > div', lens), amb = $$('[data-amb] > div', lens), ticks = $$('[data-ticks] i', lens),
 			tagBox = $('[data-tags]', lens), ltop = 0, cx = 0, cy = 0, far = 0, pupil = 0, on = 0, lp = -1, lw = watch(lens);
+		var room = 0; // spare height around a card on the wheel: the first card leans up, the last one down
+		var q0 = function (p) { return clamp((p - OPEN - 0.12) / (STEP * (cards.length - 1)), 0, 1); };
 		var OPEN = 1.05, STEP = 0.56; // screens of scroll: until the work is open, then for each site
 		var sizeLens = function () {
 			ltop = lens.getBoundingClientRect().top + scrollY;
@@ -151,6 +153,7 @@
 			var b = ball.getBoundingClientRect(), e = eye.getBoundingClientRect();
 			cx = b.left - e.left + b.width * 0.535; cy = b.top - e.top + b.height * 0.517; pupil = b.width * 0.098;
 			far = Math.hypot(Math.max(cx, vw - cx), Math.max(cy, vh - cy)) + 4; lp = -1;
+			room = Math.max(0, (cards[0].parentNode.offsetHeight - cards[0].offsetHeight) / 2 - 24) * 0.8;
 		};
 		sizeLens(); onsize.push(sizeLens); addEventListener('load', sizeLens);
 		var at = function (i) { return ltop + vh * (OPEN + 0.12 + i * STEP); };
@@ -177,7 +180,7 @@
 				show.style.visibility = rad > 0 ? '' : 'hidden';
 				$('.show__in', show).style.transform = a < 1 ? 'scale(' + mix(0.55, 1, Math.pow(open, 0.7)).toFixed(4) + ')' : 'none';
 				/* 2. each site rises over the last, which tips back into the dark */
-				var q = clamp((p - OPEN - 0.12) / STEP, 0, cards.length - 1), whole = Math.floor(q), f = clamp((q - whole - 0.24) / 0.6, 0, 1), drum = vw <= 940;
+				var q = clamp((p - OPEN - 0.12) / STEP, 0, cards.length - 1), whole = Math.floor(q), f = clamp((q - whole - 0.24) / 0.6, 0, 1), drum = vw <= 940, lean = drum && cards.length > 1 ? (q0(p) * 2 - 1) * room : 0;
 				q = whole + f * f * (3 - 2 * f); // each site gets a moment of rest
 				var n = Math.round(q);
 				tagBox.style.opacity = clamp(1.5 - Math.abs(q - n) * 5, 0, 1).toFixed(3);
@@ -187,7 +190,7 @@
 						var g = Math.min(Math.abs(d), 2), side = d < 0 ? -1 : 1;
 						c.style.visibility = g >= 1.9 ? 'hidden' : '';
 						c.style.zIndex = Math.round(10 - g * 4);
-						c.style.transform = 'translate3d(0,' + (side * (g * 92 - g * g * 8)).toFixed(2) + '%,' + (-g * 130).toFixed(1) + 'px) rotateX(' + (-side * g * 46).toFixed(2) + 'deg)';
+						c.style.transform = 'translate3d(0,' + 'calc(' + (side * (g * 92 - g * g * 8)).toFixed(2) + '% + ' + lean.toFixed(1) + 'px),' + (-g * 130).toFixed(1) + 'px) rotateX(' + (-side * g * 46).toFixed(2) + 'deg)';
 						c.style.setProperty('--dark', clamp(g * 0.6, 0, 1).toFixed(3));
 					} else if (d > 0) {
 						c.style.zIndex = '';
@@ -207,16 +210,136 @@
 			});
 			$('[data-to-work]', lens).addEventListener('click', function (e) { e.preventDefault(); scrollTo({ top: at(0), behavior: 'smooth' }); });
 			cards.forEach(function (c, i) { c.addEventListener('focus', function () { if (c.matches(':focus-visible')) scrollTo({ top: at(i), behavior: 'instant' }); }); });
-			/* film: a trip around the world that ends on Los Angeles, then rests */
-			var rest = function () { film.classList.add('off'); setTimeout(function () { film.pause(); }, 500); };
-			if (scrollY < vh * 0.2) {
-				film.src = film.dataset.src;
-				film.addEventListener('playing', function () { film.classList.remove('off'); }, { once: true });
-				film.addEventListener('ended', rest);
-				film.play().catch(function () {});
-				tasks.push(function (n, d, y) { if (!film.paused && y > vh * 0.12 && !film.classList.contains('off')) rest(); });
-			}
 		}
+	}
+
+	/* the living eye: the pupil breathes, and every few seconds the next eye opens out of it.
+	   All the eyes share one pupil position, so the trip never jumps. WebGL draws it;
+	   where that is not available, two pictures and a growing circle do the same trip. */
+	(function () {
+		var root = $('[data-world]');
+		if (!root || calm) return;
+		var ball = $('.eye__ball', root), still = $('img', ball), dir = root.dataset.world, tail = vw <= 940 ? '-m.webp' : '.webp', w = watch(root, '0px');
+		var list = ['eye-la', 'eye-aurora', 'eye-dubai', 'eye-forest', 'eye-rio', 'eye-tokyo', 'eye-savanna', 'eye-london', 'eye-market', 'eye-harbor', 'eye-world'];
+		var HOLD = 1.9, TRIP = 1.7, cur = 0, wait = 1.5, p = -1, ready = false, gl = null, cv, tex = [], loc = {}, lookX = 0, lookY = 0, next, back, sharp = 1, pace = 0.016;
+		var VS = 'attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0.,1.);}';
+		var FS = 'precision highp float;varying vec2 v;uniform sampler2D A,B;uniform float p,t;uniform vec2 o;' +
+			'const vec2 C=vec2(.535,.517);' +
+			'vec2 fold(vec2 u){return 1.-abs(mod(u,2.)-1.);}' +
+			/* q: distance from the pupil, in picture widths */
+			'vec3 eye(sampler2D T,vec2 q,float z,float d){q/=z;float r=length(q),n=clamp(r/.29,0.,1.);' +
+			'q*=1.-d*(1.-n)*(1.-n);' + // pupil opens and closes
+			'float w=1.-smoothstep(.17,.29,r);q-=o*w;' + // iris turns
+			'q+=normalize(q+1e-5)*sin(r*70.-t*1.5)*.0011*w;' + // wet surface
+			'return texture2D(T,fold(C+q*vec2(1.,1.6667))).rgb;}' +
+			'void main(){vec2 q=(v-C)*vec2(1.,.6);float r=length(q);' +
+			'float d=.16*sin(t*.9)+.07*sin(t*2.3);' +
+			'if(p<=0.){gl_FragColor=vec4(eye(A,q,1.,d),1.);return;}' +
+			'float e=p*p*(3.-2.*p),R=.082*smoothstep(0.,.16,p)*(1.+p)+pow(p,2.3)*1.05,s=p*(1.-p)*4.;' +
+			'float za=1.+p*p*2.4,zb=mix(.24,1.,1.-pow(1.-e,1.6)),f=r-R;' +
+			'float m=1.-smoothstep(-.004,.004,f);vec3 c;' +
+			'float rim=exp(-abs(f)*38.);vec2 n=normalize(q+1e-5);' +
+			'if(m<1.){vec2 g=q-n*rim*.03;c=vec3(eye(A,g,za*(1.+.018*s),d-.5*p).r,eye(A,g,za,d-.5*p).g,eye(A,g,za*(1.-.018*s),d-.5*p).b);c*=1.-.35*p;}' +
+			'if(m>0.){vec2 g=q+n*rim*.045;float k=.022*s*(1.-p*.6);vec3 b=vec3(eye(B,g,zb*(1.+k),d).r,eye(B,g,zb,d).g,eye(B,g,zb*(1.-k),d).b);b*=1.-.96*smoothstep(.2,.3,r/zb)*(1.-smoothstep(.45,.95,p));c=mix(c,b,m);}' +
+			'c+=rim*s*.16*vec3(1.,.93,.8);gl_FragColor=vec4(c,1.);}';
+		function load(i, done) {
+			var im = new Image(); im.crossOrigin = 'anonymous';
+			im.onload = function () { (im.decode ? im.decode() : Promise.resolve()).catch(function () {}).then(function () { done(im); }); };
+			im.onerror = function () { if (im.crossOrigin) { im.crossOrigin = null; im.src = dir + list[i] + tail; if (gl) plain(); } };
+			im.src = dir + list[i] + tail;
+		}
+		function put(slot, im) {
+			var x = tex[slot] || (tex[slot] = gl.createTexture());
+			gl.bindTexture(gl.TEXTURE_2D, x);
+			gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, im);
+			[[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR]].forEach(function (k) { gl.texParameteri(gl.TEXTURE_2D, k[0], k[1]); });
+		}
+		function start() {
+			cv = document.createElement('canvas'); cv.className = 'eye__gl'; cv.setAttribute('aria-hidden', 'true');
+			var g = cv.getContext('webgl', { alpha: false, antialias: false, depth: false, powerPreference: 'low-power' });
+			if (!g) return false;
+			var pr = g.createProgram();
+			[[g.VERTEX_SHADER, VS], [g.FRAGMENT_SHADER, FS]].forEach(function (k) { var s = g.createShader(k[0]); g.shaderSource(s, k[1]); g.compileShader(s); g.attachShader(pr, s); });
+			g.bindAttribLocation(pr, 0, 'a'); g.linkProgram(pr);
+			if (!g.getProgramParameter(pr, g.LINK_STATUS)) return false;
+			g.useProgram(pr); g.bindBuffer(g.ARRAY_BUFFER, g.createBuffer()); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), g.STATIC_DRAW);
+			g.enableVertexAttribArray(0); g.vertexAttribPointer(0, 2, g.FLOAT, false, 0, 0);
+			['A', 'B', 'p', 't', 'o'].forEach(function (n) { loc[n] = g.getUniformLocation(pr, n); });
+			g.uniform1i(loc.A, 0); g.uniform1i(loc.B, 1);
+			cv.addEventListener('webglcontextlost', plain);
+			gl = g; return true;
+		}
+		function plain() { // the same trip without WebGL
+			gl = null; if (cv) cv.remove(); cv = null;
+			if (next) return;
+			back = still.cloneNode(); next = still.cloneNode(); [back, next].forEach(function (m) { m.removeAttribute('srcset'); m.src = dir + list[cur] + tail; m.alt = ''; ball.appendChild(m); });
+			next.className = 'eye__next'; next.style.transformOrigin = back.style.transformOrigin = '53.5% 51.7%'; ready = false; p = -1; fetchNext();
+		}
+		function fetchNext() {
+			ready = false;
+			load((cur + 1) % list.length, function (im) {
+				if (gl) { try { put(1, im); } catch (e) { plain(); return; } } else { next.src = im.src; }
+				ready = true;
+			});
+		}
+		function size() { if (cv) { var k = Math.min(devicePixelRatio || 1, 2), wd = Math.round(Math.min(ball.offsetWidth * k, vw <= 940 ? 1000 : 1440) * sharp); if (cv.width !== wd) { cv.width = wd; cv.height = Math.round(wd * 0.6); gl.viewport(0, 0, cv.width, cv.height); } } }
+		onsize.push(size);
+		function begin() {
+			if (!start()) { root.classList.add('world'); plain(); return; }
+			load(0, function (im) {
+				if (!gl) { root.classList.add('world'); return; }
+				try { put(0, im); } catch (e) { root.classList.add('world'); plain(); return; }
+				ball.appendChild(cv); size(); draw(0); root.classList.add('world'); cv.classList.add('on'); fetchNext();
+			});
+		}
+		function draw(now) {
+			gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tex[0]);
+			gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, tex[1] || tex[0]);
+			gl.uniform1f(loc.p, Math.max(0, p)); gl.uniform1f(loc.t, now * 0.001); gl.uniform2f(loc.o, lookX * 0.011, lookY * 0.007);
+			gl.drawArrays(gl.TRIANGLES, 0, 3);
+		}
+		function land() {
+			p = -1; cur = (cur + 1) % list.length; wait = HOLD;
+			if (gl) tex.reverse(); else { back.src = next.src; back.style.transform = ''; next.style.visibility = 'hidden'; }
+			fetchNext();
+		}
+		tasks.push(function (now, dt, y) {
+			if (!w.on || !root.classList.contains('world') || document.hidden) return;
+			if (y > vh * 1.05) return; // the work covers it from here
+			var idle = now - steer > 2600, k = Math.min(1, dt * 5);
+			lookX += ((idle ? Math.sin(now * 0.0007) * 0.7 + Math.sin(now * 0.0019) * 0.3 : px) - lookX) * k;
+			lookY += ((idle ? Math.sin(now * 0.0011) * 0.5 : pyy * 0.8) - lookY) * k;
+			if (p < 0) { wait -= dt; if (wait <= 0 && ready && y < vh * 0.08) p = 0; } else p += dt / TRIP;
+			if (p >= 1) land();
+			if (gl) {
+				pace += (dt - pace) * 0.03; // a slow device gets a lighter picture, not a slower page
+				if (pace > 0.03 && sharp > 0.4) { sharp *= 0.7; pace = 0.016; size(); }
+				draw(now);
+			}
+			else if (p >= 0) {
+				var e = p * p * (3 - 2 * p), z = mix(0.3, 1, e);
+				next.style.visibility = 'visible'; next.style.transform = 'scale(' + z.toFixed(4) + ')'; back.style.transform = 'scale(' + (1 + p * p * 1.6).toFixed(4) + ')';
+				var edge = 0.28 + Math.pow(clamp((p - 0.7) / 0.3, 0, 1), 2) * 0.6; // stay inside the picture until it fills the frame
+				next.style.clipPath = 'circle(' + (Math.min(edge, (0.075 * Math.min(1, p * 6) * (1 + p) + Math.pow(p, 2.3)) / z) * ball.offsetWidth).toFixed(1) + 'px at 53.5% 51.7%)';
+			}
+		});
+		if (document.readyState === 'complete') begin(); else addEventListener('load', begin);
+	})();
+
+	/* client gallery: each site stands up as it arrives */
+	var wall = $('[data-wall]');
+	if (wall && !calm) {
+		var ww = watch(wall, '200px'), tiles = $$('li', wall), spot = [];
+		var place = function () { spot = tiles.map(function (l) { var y = l.offsetTop, o = l.offsetParent; while (o) { y += o.offsetTop; o = o.offsetParent; } return [y, l.offsetLeft]; }); };
+		place(); onsize.push(place); addEventListener('load', place);
+		tasks.push(function (n, d, y) {
+			if (!ww.on) return;
+			tiles.forEach(function (l, i) {
+				var t = clamp((y + vh * 1.02 - spot[i][0] - spot[i][1] / vw * vh * 0.12) / (vh * 0.5), 0, 1), e = Math.pow(1 - t, 2.4);
+				l.style.transform = e ? 'translate3d(0,' + (e * 90).toFixed(1) + 'px,0) rotateX(' + (-e * 42).toFixed(2) + 'deg) scale(' + (1 - e * 0.08).toFixed(4) + ')' : 'none';
+				l.style.opacity = clamp(t * 3, 0, 1).toFixed(3);
+			});
+		});
 	}
 
 	/* services: the scroll picks the line, the line opens its picture */
@@ -298,21 +421,30 @@
 	}
 	$$('video[data-play]').forEach(function (v) { watch(v, '200px').fn = function (on) { if (on) play(v); else v.pause(); }; });
 
-	/* bolts of cloth */
+	/* concept sites: one open at a time. On phones the tapped name stays under the finger */
 	var bolts = $('[data-bolts]');
 	if (bolts) {
-		var items = $$('li', bolts), open = items.filter(function (l) { return l.classList.contains('on'); })[0], bw = watch(bolts, '0px');
+		var items = $$('li', bolts), open = items[0], bw = watch(bolts, '0px'), hold = null;
 		var filmOf = function (l) { return $('video', l); };
-		bw.fn = function (on) { if (on) play(filmOf(open)); else filmOf(open).pause(); };
-		var unroll = function (l) {
-			if (l === open) return;
-			open.classList.remove('on'); $('button', open).setAttribute('aria-expanded', 'false'); filmOf(open).pause();
-			open = l; l.classList.add('on'); $('button', l).setAttribute('aria-expanded', 'true'); setTimeout(function () { fitType(l); }, 800);
+		var set = function (l, on) { l.classList.toggle('on', on); $('button', l).setAttribute('aria-expanded', on); if (!on) filmOf(l).pause(); };
+		bw.fn = function (on) { if (open) { if (on) play(filmOf(open)); else filmOf(open).pause(); } };
+		var unroll = function (l, tap) {
+			var small = vw <= 940;
+			if (l === open) { if (small && tap) { set(l, false); open = null; } return; }
+			if (small) hold = { b: l, y: l.getBoundingClientRect().top + scrollY, end: performance.now() + 800 };
+			if (open) set(open, false);
+			open = l; set(l, true); setTimeout(function () { fitType(l); }, 800);
 			if (bw.on) play(filmOf(l));
 		};
+		tasks.push(function (now) {
+			if (!hold) return;
+			var y = hold.b.getBoundingClientRect().top + scrollY, by = y - hold.y;
+			if (Math.abs(by) >= 1) { scrollBy({ top: by, behavior: 'instant' }); hold.y = y; }
+			if (now > hold.end) hold = null;
+		});
 		items.forEach(function (l) {
-			l.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') unroll(l); });
-			$('button', l).addEventListener('click', function () { unroll(l); });
+			l.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse' && vw > 940) unroll(l); });
+			$('button', l).addEventListener('click', function () { unroll(l, true); });
 		});
 	}
 

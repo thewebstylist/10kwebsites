@@ -3,7 +3,7 @@
 if (!defined('ABSPATH')) exit;
 
 add_action('customize_register', function ($wp) {
-	$wp->add_panel('tws', ['title' => 'The Web Stylist', 'priority' => 20, 'description' => 'Edit the words, links and images. The design stays put. Put *stars* around a word in a headline to set it in the serif accent.']);
+	$wp->add_panel('tws', ['title' => 'The Web Stylist', 'priority' => 20, 'description' => 'Edit the words, links and images. The design stays put. Put *stars* around a word in a headline to make it bold.']);
 	foreach (tws_fields() as $id => $section) {
 		$wp->add_section("tws_$id", ['title' => $section[0], 'panel' => 'tws']);
 		foreach ($section[1] as $key => $field) {

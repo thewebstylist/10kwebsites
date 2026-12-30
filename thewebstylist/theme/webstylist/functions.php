@@ -2,7 +2,7 @@
 /** The Web Stylist theme. */
 if (!defined('ABSPATH')) exit;
 
-define('TWS_VER', '1.1.0');
+define('TWS_VER', '1.2.0');
 require get_template_directory() . '/inc/content.php';
 require get_template_directory() . '/inc/customizer.php';
 require get_template_directory() . '/inc/seo.php';
@@ -66,6 +66,14 @@ function tws_img($v, $alt = '', $attr = '') {
 	}
 	if (strpos($attr, 'loading=') === false && strpos($attr, 'fetchpriority') === false) $attr .= ' loading="lazy"';
 	return '<img src="' . esc_url(tws_src($v)) . '" alt="' . esc_attr($alt) . '"' . $size . ' decoding="async" ' . trim($attr) . '>';
+}
+
+/** Width over height, so the gallery can give every picture its whole shape. */
+function tws_ratio($v) {
+	$f = get_template_directory() . '/assets/img/' . $v;
+	$s = !preg_match('~^(https?:)?//~', $v) && is_file($f) ? getimagesize($f) : false;
+	if (!$s && ($id = attachment_url_to_postid($v)) && ($m = wp_get_attachment_metadata($id)) && !empty($m['height'])) $s = [$m['width'], $m['height']];
+	return $s ? round($s[0] / $s[1], 4) : 1.8;
 }
 
 /** Editable text. *word* turns bold. */

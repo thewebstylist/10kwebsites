@@ -1,12 +1,11 @@
-<?php get_header(); $work = array_slice(tws_rows('work', ['name', 'note', 'url', 'img']), 0, 5); ?>
+<?php get_header(); $all = tws_rows('work', ['name', 'note', 'url', 'img']); $work = array_slice($all, 0, 5); $wall = array_slice($all, 5); ?>
 
 <section class="lens" data-lens style="--n:<?php echo count($work); ?>">
 	<div class="lens__pin">
-		<div class="eye" data-eye>
+		<div class="eye" data-eye data-world="<?php echo esc_url(tws_asset('img/')); ?>">
 			<div class="eye__ball">
 				<?php echo tws_img('eye-la.webp', '', 'fetchpriority="high"' . tws_eye_set('eye-la')); ?>
 				<div class="eye__iris"><?php echo tws_img('eye-la.webp', '', 'loading="eager"' . tws_eye_set('eye-la')); ?></div>
-				<video class="off" muted playsinline preload="none" aria-hidden="true" data-src="<?php echo esc_url(tws_asset('video/hero.mp4')); ?>"></video>
 			</div>
 		</div>
 		<div class="lens__say"><div class="wrap" data-say>
@@ -30,6 +29,23 @@
 		</div>
 	</div>
 </section>
+
+<?php if ($wall) : ?>
+<section class="wall" aria-labelledby="w-h">
+	<div class="wrap">
+		<h2 class="display display--m" id="w-h" data-focus><?php tws_e('wall_title'); ?></h2>
+		<ul class="wall__grid" data-wall>
+			<?php foreach ($wall as $w) : ?>
+			<li style="--ar:<?php echo tws_ratio($w['img']); ?>"><a <?php echo tws_link_attr($w['url']); ?>>
+				<span class="wall__pic"><?php echo tws_img($w['img'], $w['name'] . ' website on desktop and phone'); ?><i aria-hidden="true"><?php echo tws_arrow(); ?></i></span>
+				<h3><?php echo esc_html($w['name']); ?></h3><p><?php echo esc_html($w['note']); ?></p>
+			</a></li>
+			<?php endforeach; ?>
+		</ul>
+		<a class="btn btn--paper" href="<?php echo esc_url(home_url('/client-sites/')); ?>">See all the work <?php echo tws_arrow(); ?></a>
+	</div>
+</section>
+<?php endif; ?>
 
 <section class="svc sheet" aria-labelledby="svc-h">
 	<div class="wrap">
@@ -74,15 +90,18 @@
 		<h2 class="display display--m" id="d-h" data-focus><?php tws_e('demos_title'); ?></h2>
 		<p class="lead"><?php tws_e('demos_text'); ?></p>
 	</div>
-	<ul class="bolts" data-bolts>
-		<?php foreach (tws_rows('demo', ['name', 'note', 'url', 'file']) as $i => $d) : $f = sanitize_file_name($d['file']); ?>
-		<li<?php echo $i === 1 ? ' class="on"' : ''; ?>>
-			<div class="bolts__film"><?php echo tws_img("$f.webp"); ?><video muted loop playsinline preload="none" aria-hidden="true" data-src="<?php echo esc_url(tws_asset("video/$f.mp4")); ?>"></video></div>
-			<button type="button" aria-expanded="<?php echo $i === 1 ? 'true' : 'false'; ?>"><span><?php echo esc_html($d['name']); ?></span></button>
-			<div class="bolts__info"><p><strong><?php echo esc_html($d['name']); ?></strong> <?php echo esc_html($d['note']); ?></p><a class="btn" <?php echo tws_link_attr($d['url']); ?>>Open the site <?php echo tws_arrow(); ?></a></div>
+	<?php $demos = tws_rows('demo', ['name', 'note', 'url', 'file']); ?>
+	<div class="wrap"><div class="bolts__run"><ul class="bolts" data-bolts style="--shut:<?php echo max(0, count($demos) - 1); ?>">
+		<?php foreach ($demos as $i => $d) : $f = sanitize_file_name($d['file']); ?>
+		<li<?php echo $i ? '' : ' class="on"'; ?>>
+			<button type="button" aria-expanded="<?php echo $i ? 'false' : 'true'; ?>" aria-controls="demo-<?php echo $i; ?>"><span><?php echo esc_html($d['name']); ?></span></button>
+			<div class="bolts__pane" id="demo-<?php echo $i; ?>"><div>
+				<div class="bolts__film"><?php echo tws_img("$f.webp"); ?><video muted loop playsinline preload="none" aria-hidden="true" data-src="<?php echo esc_url(tws_asset("video/$f.mp4")); ?>"></video></div>
+				<div class="bolts__info"><p><strong><?php echo esc_html($d['name']); ?></strong> <?php echo esc_html($d['note']); ?></p><a class="btn" <?php echo tws_link_attr($d['url']); ?>>Open the site<span class="sr">, <?php echo esc_html($d['name']); ?></span> <?php echo tws_arrow(); ?></a></div>
+			</div></div>
 		</li>
 		<?php endforeach; ?>
-	</ul>
+	</ul></div></div>
 </section>
 
 <section class="about sheet sheet--mist" aria-labelledby="a-h">
