@@ -1,7 +1,408 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-31",
   "base": "https://sterlingcdn.b-cdn.net",
   "sites": [
+    {
+      "slug": "michael-shapiro",
+      "name": "Michael Shapiro",
+      "kind": "Redesign",
+      "blurb": "The official site of singer, songwriter and Reckless In Vegas frontman Michael Shapiro. Stage-black, red accents and a set list you scroll through.",
+      "industry": [
+        "Music",
+        "Artist"
+      ],
+      "style": [
+        "Bold Type",
+        "Scroll-Scrub Video",
+        "Parallax"
+      ],
+      "date": "2026-12-30",
+      "poster": "media/michael-shapiro.webp",
+      "video": "media/michael-shapiro.mp4"
+    },
+    {
+      "slug": "stumptown-brewery",
+      "name": "Stumptown Brewery",
+      "kind": "Redesign",
+      "blurb": "A riverside brewery, smokehouse and beer garden in Guerneville. Illustrated redwoods, string lights and a moon that rises as you scroll.",
+      "industry": [
+        "Restaurant",
+        "Food & Drink"
+      ],
+      "style": [
+        "Bold Type",
+        "Canvas Animation"
+      ],
+      "date": "2026-12-30",
+      "poster": "media/stumptown-brewery.webp",
+      "video": "media/stumptown-brewery.mp4"
+    },
+    {
+      "slug": "utilitari",
+      "name": "Utilitarí",
+      "kind": "Concept Brand",
+      "blurb": "A studio that sells the furniture, designs the room and organizes what goes in it. Blueprint grids, a toy truck and a dial that resizes the space.",
+      "industry": [
+        "Architecture",
+        "Products"
+      ],
+      "style": [
+        "Canvas Animation",
+        "Interactive"
+      ],
+      "date": "2026-12-30",
+      "poster": "media/utilitari.webp",
+      "video": "media/utilitari.mp4"
+    },
+    {
+      "slug": "liv-beautiful",
+      "name": "Liv Beautiful",
+      "kind": "Redesign",
+      "blurb": "Natural aesthetics for women and men in Las Vegas. Soft skin tones, a handwritten logo and smooth, unhurried motion that feels like a spa day.",
+      "industry": [
+        "Beauty",
+        "Healthcare"
+      ],
+      "style": [
+        "WebGL / 3D",
+        "Smooth Scroll",
+        "Editorial Type"
+      ],
+      "feature": true,
+      "date": "2026-12-30",
+      "poster": "media/liv-beautiful.webp",
+      "video": "media/liv-beautiful.mp4"
+    },
+    {
+      "slug": "brittyrose",
+      "name": "Britty Rose",
+      "kind": "Redesign",
+      "blurb": "Raising babies and a business: stories, travel and encouragement from Britty Rose. Blush pinks, a cut-out portrait and a journal you want to read.",
+      "industry": [
+        "Creative Studio",
+        "Fashion"
+      ],
+      "style": [
+        "Video Hero",
+        "Smooth Scroll",
+        "Editorial Type"
+      ],
+      "date": "2026-12-30",
+      "poster": "media/brittyrose.webp",
+      "video": "media/brittyrose.mp4"
+    },
+    {
+      "slug": "zaza-productions",
+      "name": "Zaza Productions",
+      "kind": "Redesign",
+      "blurb": "An award-winning Los Angeles production company. Deep teal, bold headlines and footage framed inside a hand-cut flower.",
+      "industry": [
+        "Film & TV",
+        "Entertainment"
+      ],
+      "style": [
+        "Bold Type",
+        "Parallax"
+      ],
+      "date": "2026-12-29",
+      "poster": "media/zaza-productions.webp",
+      "video": "media/zaza-productions.mp4"
+    },
+    {
+      "slug": "poseidon-international-site",
+      "name": "Poseidon International",
+      "kind": "Redesign",
+      "blurb": "Maritime engineering since 2007: ship husbandry, dry docking and heavy lift. Excellence under pressure, told through a porthole that opens onto the sea.",
+      "industry": [
+        "Engineering"
+      ],
+      "style": [
+        "Video Hero",
+        "Scroll-Scrub Video",
+        "Parallax"
+      ],
+      "date": "2026-12-29",
+      "poster": "media/poseidon-international-site.webp",
+      "video": "media/poseidon-international-site.mp4"
+    },
+    {
+      "slug": "ascend-aesthetics-and-wellness",
+      "name": "Ascend Aesthetics & Wellness",
+      "kind": "Redesign",
+      "blurb": "Injectables, microneedling, medical weight loss and hormone therapy in Little Rock. Airy neutrals, an oversized serif and a calm, confident tone.",
+      "industry": [
+        "Beauty",
+        "Healthcare"
+      ],
+      "style": [
+        "Editorial Type",
+        "Smooth Scroll"
+      ],
+      "date": "2026-12-29",
+      "poster": "media/ascend-aesthetics-and-wellness.webp",
+      "video": "media/ascend-aesthetics-and-wellness.mp4"
+    },
+    {
+      "slug": "marikaberoukas",
+      "name": "Marika Beroukas",
+      "kind": "Redesign",
+      "blurb": "Creative director, content curator and brand builder in Los Angeles and Seattle. A giant name, a portrait and a smile that pops out of the type.",
+      "industry": [
+        "Creative Studio"
+      ],
+      "style": [
+        "Bold Type",
+        "Smooth Scroll",
+        "Parallax"
+      ],
+      "date": "2026-12-29",
+      "poster": "media/marikaberoukas.webp",
+      "video": "media/marikaberoukas.mp4"
+    },
+    {
+      "slug": "sterlingwilliams-runwaysite",
+      "name": "Sterling Williams",
+      "kind": "Concept Experience",
+      "blurb": "Brand creation, web design and Ai-assisted content from Pasadena, by a former fashion model. Black and white, a runway spotlight and a walk down the catwalk.",
+      "industry": [
+        "Creative Studio",
+        "Fashion"
+      ],
+      "style": [
+        "Video Hero",
+        "Parallax"
+      ],
+      "date": "2026-12-23",
+      "poster": "media/sterlingwilliams-runwaysite.webp",
+      "video": "media/sterlingwilliams-runwaysite.mp4"
+    },
+    {
+      "slug": "nesting-la-rebuild",
+      "name": "Nesting LA",
+      "kind": "Redesign",
+      "blurb": "Award-winning Berkshire Hathaway agents Debbie Edwards and Davina O'Donnell. Classic homes, italic serifs and an experience that moves you home.",
+      "industry": [
+        "Real Estate"
+      ],
+      "style": [
+        "Editorial Type",
+        "Parallax"
+      ],
+      "date": "2026-12-22",
+      "poster": "media/nesting-la-rebuild.webp",
+      "video": "media/nesting-la-rebuild.mp4"
+    },
+    {
+      "slug": "optica-vision-center",
+      "name": "Optica Vision Center",
+      "kind": "Pitch",
+      "blurb": "Eye exams and glasses inside Northgate Market in Paramount. A pair of 3D frames turns a blur of color into perfect focus.",
+      "industry": [
+        "Healthcare",
+        "Local Services"
+      ],
+      "style": [
+        "WebGL / 3D",
+        "Interactive"
+      ],
+      "date": "2026-12-22",
+      "poster": "media/optica-vision-center.webp",
+      "video": "media/optica-vision-center.mp4"
+    },
+    {
+      "slug": "grinwell-dental",
+      "name": "Grinwell Dental",
+      "kind": "Concept Brand",
+      "blurb": "A Los Angeles dentist with a sense of humor. Bubblegum pink and a 3D smile you can straighten, clean and whiten with one tap.",
+      "industry": [
+        "Healthcare",
+        "Local Services"
+      ],
+      "style": [
+        "WebGL / 3D",
+        "Interactive",
+        "Bold Type"
+      ],
+      "date": "2026-12-22",
+      "poster": "media/grinwell-dental.webp",
+      "video": "media/grinwell-dental.mp4"
+    },
+    {
+      "slug": "rapid-flow-plumbing",
+      "name": "Rapid Flow Plumbing",
+      "kind": "Concept Brand",
+      "blurb": "A 24/7 Austin plumber that never looks boring. Electric blue, copper pipes in 3D and a pressure gauge that spins as you scroll.",
+      "industry": [
+        "Local Services"
+      ],
+      "style": [
+        "WebGL / 3D",
+        "Bold Type"
+      ],
+      "date": "2026-12-22",
+      "poster": "media/rapid-flow-plumbing.webp",
+      "video": "media/rapid-flow-plumbing.mp4"
+    },
+    {
+      "slug": "onedrop",
+      "name": "One Drop",
+      "kind": "Concept Experience",
+      "blurb": "Follow one drop of water from a storm cloud to the sea, through five worlds drawn live in code. Scroll lets it fall.",
+      "industry": [
+        "Nonprofit",
+        "Education"
+      ],
+      "style": [
+        "WebGL / 3D",
+        "Canvas Animation",
+        "Scroll Story"
+      ],
+      "feature": true,
+      "date": "2026-12-22",
+      "poster": "media/onedrop.webp",
+      "video": "media/onedrop.mp4"
+    },
+    {
+      "slug": "craigarant2027",
+      "name": "Craig Arant Design Build",
+      "kind": "Redesign",
+      "blurb": "Remodels, additions, ADUs and fine woodworking across the Bay Area since 2001. Architect's line drawings, olive and cream, from first sketch to final walkthrough.",
+      "industry": [
+        "Architecture",
+        "Real Estate"
+      ],
+      "style": [
+        "GSAP ScrollTrigger",
+        "Scroll-Scrub Video",
+        "Smooth Scroll"
+      ],
+      "date": "2026-12-20",
+      "poster": "media/craigarant2027.webp",
+      "video": "media/craigarant2027.mp4"
+    },
+    {
+      "slug": "iguana-python",
+      "name": "Verdant: Green Tree Python",
+      "kind": "Concept Experience",
+      "blurb": "A cinematic, scroll-driven field guide to the green tree python. Jungle green, giant type and a snake that coils through the headline.",
+      "industry": [
+        "Education"
+      ],
+      "style": [
+        "Scroll Story",
+        "Bold Type",
+        "Parallax"
+      ],
+      "feature": true,
+      "date": "2026-12-19",
+      "poster": "media/iguana-python.webp",
+      "video": "media/iguana-python.mp4"
+    },
+    {
+      "slug": "crazysiblingsvending",
+      "name": "Crazy Siblings Vending",
+      "kind": "Redesign",
+      "blurb": "Family-owned vending in Rancho Mirage, run by a brother and sister. Sunny cream, a tappable snack machine and copy with a wink.",
+      "industry": [
+        "Local Services",
+        "Food & Drink"
+      ],
+      "style": [
+        "Bold Type",
+        "Interactive"
+      ],
+      "date": "2026-12-17",
+      "poster": "media/crazysiblingsvending.webp",
+      "video": "media/crazysiblingsvending.mp4"
+    },
+    {
+      "slug": "centurycityconcierge-redesign",
+      "name": "Century City Concierge",
+      "kind": "Redesign",
+      "blurb": "Private nurses and caregivers across Los Angeles, from a Beverly Hills referral agency. Deep green, a golden-hour skyline and white-glove trust.",
+      "industry": [
+        "Healthcare",
+        "Local Services"
+      ],
+      "style": [
+        "Scroll-Scrub Video",
+        "Editorial Type"
+      ],
+      "date": "2026-12-16",
+      "poster": "media/centurycityconcierge-redesign.webp",
+      "video": "media/centurycityconcierge-redesign.mp4"
+    },
+    {
+      "slug": "learnwithsterling",
+      "name": "Learn with Sterling",
+      "kind": "Concept",
+      "blurb": "A hands-on Ai design studio: build award-level websites, Ai video and automations with the tools the pros use. Learn. Create. Get paid.",
+      "industry": [
+        "Education",
+        "Tech"
+      ],
+      "style": [
+        "WebGL / 3D",
+        "GSAP ScrollTrigger",
+        "Smooth Scroll"
+      ],
+      "date": "2026-12-16",
+      "poster": "media/learnwithsterling.webp",
+      "video": "media/learnwithsterling.mp4"
+    },
+    {
+      "slug": "shelfmade",
+      "name": "Shelfmade",
+      "kind": "Product Prototype",
+      "blurb": "A virtual product photo studio: studio-quality shots before your packaging exists. Try it live with Zest, a fictional blood orange soda.",
+      "industry": [
+        "Tech",
+        "Products"
+      ],
+      "style": [
+        "Interactive",
+        "Bold Type"
+      ],
+      "date": "2026-12-15",
+      "poster": "media/shelfmade.webp",
+      "video": "media/shelfmade.mp4"
+    },
+    {
+      "slug": "indigoreignfilms2",
+      "name": "Indigo Reign Films",
+      "kind": "Redesign",
+      "blurb": "Multicultural stories for film, television, commercials, podcasts, games and music videos, from a Los Angeles production house. Indigo dusk and a reel up front.",
+      "industry": [
+        "Film & TV",
+        "Entertainment"
+      ],
+      "style": [
+        "Video Hero",
+        "Bold Type",
+        "Scroll-Scrub Video"
+      ],
+      "date": "2026-12-15",
+      "poster": "media/indigoreignfilms2.webp",
+      "video": "media/indigoreignfilms2.mp4"
+    },
+    {
+      "slug": "sterling-mints",
+      "name": "Sterling Mints",
+      "kind": "Concept Brand",
+      "blurb": "Sugar-free mints: five flavors, fifty mints, one pocket-sized tin. Coral and gold, a tin that spins between flavors and add-to-bag in one tap.",
+      "industry": [
+        "Products",
+        "Food & Drink",
+        "E-commerce"
+      ],
+      "style": [
+        "Interactive",
+        "Bold Type"
+      ],
+      "date": "2026-12-14",
+      "poster": "media/sterling-mints.webp",
+      "video": "media/sterling-mints.mp4"
+    },
     {
       "slug": "morganfairchilddemosite2027",
       "name": "Morgan Fairchild",
