@@ -1267,7 +1267,8 @@
       "Bold Type",
       "Scroll-Scrub Video",
       "Parallax"
-    ]
+    ],
+    "hide": true
   },
   "stumptown-brewery": {
     "name": "Stumptown Brewery",

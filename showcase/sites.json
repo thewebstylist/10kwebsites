@@ -21,24 +21,6 @@
       "video": "media/headliner-v4.mp4"
     },
     {
-      "slug": "michael-shapiro",
-      "name": "Michael Shapiro",
-      "kind": "Redesign",
-      "blurb": "The official site of singer, songwriter and Reckless In Vegas frontman Michael Shapiro. Stage-black, red accents and a set list you scroll through.",
-      "industry": [
-        "Music",
-        "Artist"
-      ],
-      "style": [
-        "Bold Type",
-        "Scroll-Scrub Video",
-        "Parallax"
-      ],
-      "date": "2026-12-30",
-      "poster": "media/michael-shapiro.webp",
-      "video": "media/michael-shapiro.mp4"
-    },
-    {
       "slug": "stumptown-brewery",
       "name": "Stumptown Brewery",
       "kind": "Redesign",
