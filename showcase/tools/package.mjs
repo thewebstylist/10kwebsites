@@ -1,7 +1,7 @@
 // Build what goes live:
-//   dist/bunny/showcase/          -> data.js (sites + translations), og.jpg, media/   (Bunny storage: sterling-media/showcase/)
-//   dist/siteground/showcase/     -> index.html + picks.txt + assets/sc-logo.webp      (sterlingcreations.ai/showcase/, uploaded once)
-// The page reads its data from Bunny, so adding sites only means re-running this and tools/deploy-bunny.mjs.
+//   dist/bunny/showcase/          -> data.js (page + sites + translations), og.jpg, assets/, media/  (Bunny storage: sterling-media/showcase/)
+//   dist/siteground/showcase/     -> index.html (permanent loader) + picks.txt         (sterlingcreations.ai/showcase/, uploaded once)
+// Every later change (design, sites, translations) is this + tools/deploy-bunny.mjs; SiteGround is never touched again.
 // Usage: node showcase/tools/package.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -38,9 +38,30 @@ i18n.blurbs = Object.fromEntries(Object.entries(i18n.blurbs).filter(([slug]) => 
 fs.writeFileSync(path.join(bunny, 'data.js'), `window.SC_DATA=${JSON.stringify({ data, i18n })};\n`);
 fs.copyFileSync(path.join(root, 'assets/og.jpg'), path.join(bunny, 'og.jpg'));
 
-// index.html: data source, canonical and social preview tags for the live address
+// The live page splits in two so updates never need the web host:
+//  - dist/siteground/showcase/index.html is a small permanent loader: title, SEO and share tags, and a script
+//    that loads data.js from Bunny. Upload it once; it never changes.
+//  - data.js carries the sites, the translations AND the page itself (window.SC_APP: styles, markup, code),
+//    so design fixes, new demos and translations all ship with one Bunny upload + purge.
+const src = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const cut = (a, b, from = 0) => { const i = src.indexOf(a, from); const j = src.indexOf(b, i + a.length); if (i < 0 || j < 0) throw new Error(`index.html: ${a}…${b} not found`); return [src.slice(i + a.length, j), j + b.length]; };
+const [headInner] = cut('<head>', '</head>');
+const styleStart = headInner.indexOf('<style>');
+const appHead = headInner.slice(styleStart, headInner.indexOf('</style>') + 8);
+const [bodyInner] = cut('<body>', '</body>');
+const jsStart = bodyInner.lastIndexOf('<script>');
+const appJs = bodyInner.slice(jsStart + 8, bodyInner.lastIndexOf('</script>'));
+const appBody = bodyInner.slice(0, jsStart) + bodyInner.slice(bodyInner.lastIndexOf('</script>') + 9);
+if (/<script/i.test(appBody)) throw new Error('page body has a second <script>: scripts in markup do not run when the loader injects it');
+const toCdn = (h) => h.replace(/(["'(])assets\//g, `$1${CDN}assets/`);
+const app = { head: toCdn(appHead), body: toCdn(appBody), js: appJs };
+fs.writeFileSync(path.join(bunny, 'data.js'),
+  `window.SC_DATA=${JSON.stringify({ data, i18n })};\nwindow.SC_APP=${JSON.stringify(app).replace(/<\/script/gi, '<\\/script')};\n`);
+fs.mkdirSync(path.join(bunny, 'assets'), { recursive: true });
+fs.copyFileSync(path.join(root, 'assets/sc-logo.webp'), path.join(bunny, 'assets/sc-logo.webp'));
+
+// loader: everything in <head> before the page styles (meta, fonts, theme script) + live tags + boot script
 const head = [
-  `<meta name="sc:data" content="${CDN}data.js">`,
   `<link rel="canonical" href="${PAGE_URL}">`,
   `<meta property="og:type" content="website">`,
   `<meta property="og:url" content="${PAGE_URL}">`,
@@ -52,9 +73,38 @@ const head = [
   `<meta name="twitter:card" content="summary_large_image">`,
   `<link rel="preconnect" href="https://sterlingcdn.b-cdn.net" crossorigin>`,
 ].join('\n');
-const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8')
-  .replace('<meta name="theme-color"', `${head}\n<meta name="theme-color"`);
-fs.writeFileSync(path.join(page, 'index.html'), html);
+const boot = `<style>html{background:#07091A}html[data-theme="light"]{background:#F6F7FB}.sc-boot{min-height:100vh;display:grid;place-items:center;font:500 13px/1.5 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#8b93b8;padding:24px;text-align:center}.sc-boot a{color:#FF2EC4}</style>`;
+const loader = `<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+${toCdn(headInner.slice(0, styleStart).trim())}
+${head}
+${boot}
+</head>
+<body>
+<div class="sc-boot" id="scBoot">Loading the work…</div>
+<noscript><div class="sc-boot">This showcase needs JavaScript. <a href="https://sterlingcreations.ai/">sterlingcreations.ai</a></div></noscript>
+<script>
+// Permanent loader: the page itself (design, code, sites, translations) lives in data.js on the Bunny CDN.
+// The CDN ignores the query string; it only makes browsers refetch at most every 10 minutes.
+(function () {
+  var fail = function () { var b = document.getElementById('scBoot'); if (b) b.innerHTML = 'Couldn\\u2019t load the showcase. <a href="">Try again</a>'; };
+  var s = document.createElement('script');
+  s.src = '${CDN}data.js?v=' + Math.floor(Date.now() / 600000);
+  s.onerror = fail;
+  s.onload = function () {
+    var a = window.SC_APP; if (!a) return fail();
+    document.head.insertAdjacentHTML('beforeend', a.head);
+    document.body.innerHTML = a.body;
+    var j = document.createElement('script'); j.textContent = a.js; document.body.appendChild(j);
+  };
+  document.head.appendChild(s);
+})();
+</script>
+</body>
+</html>
+`;
+fs.writeFileSync(path.join(page, 'index.html'), loader);
 fs.copyFileSync(path.join(root, 'assets/sc-logo.webp'), path.join(page, 'assets/sc-logo.webp'));
 fs.copyFileSync(path.join(root, 'picks.txt'), path.join(page, 'picks.txt'));
 

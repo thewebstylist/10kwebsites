@@ -440,7 +440,8 @@ body.curating .card__rec{display:none}
   const picksTxt = fetch('picks.txt', { cache: 'no-cache' }).then((r) => (r.ok ? r.text() : '')).catch(() => '');
   const dataSrc = document.querySelector('meta[name="sc:data"]')?.content;
   // the CDN ignores the query string; it only makes browsers refetch at most every 10 minutes
-  const remote = dataSrc ? await fromScript(`${dataSrc}?v=${Math.floor(Date.now() / 600000)}`) : null;
+  // window.SC_DATA is already set when the live loader page booted the app from data.js
+  const remote = window.SC_DATA || (dataSrc ? await fromScript(`${dataSrc}?v=${Math.floor(Date.now() / 600000)}`) : null);
   const [data, i18n] = remote ? [remote.data, remote.i18n] : await Promise.all([load('sites.json', { sites: [], base: '' }), load('i18n.json', { langs: { en: 'English' }, ui: { en: {} }, kinds: {}, tags: {}, blurbs: {} })]);
   const sites = data.sites.slice().sort((a, b) => b.date.localeCompare(a.date));
   const liveUrl = (s) => s.url || `${data.base}/${encodeURIComponent(s.slug)}/index.html`;

@@ -20,9 +20,9 @@ const list = async (dir) => {
   return r.json();
 };
 const remote = new Map();
-for (const dir of ['', 'media/']) for (const o of await list(dir)) if (!o.IsDirectory) remote.set(dir + o.ObjectName, o.Length);
+for (const dir of ['', 'assets/', 'media/']) for (const o of await list(dir)) if (!o.IsDirectory) remote.set(dir + o.ObjectName, o.Length);
 
-const files = ['data.js', 'og.jpg', ...fs.readdirSync(path.join(local, 'media')).map((f) => 'media/' + f)];
+const files = ['data.js', 'og.jpg', 'assets/sc-logo.webp', ...fs.readdirSync(path.join(local, 'media')).map((f) => 'media/' + f)];
 const changed = files.filter((f) => {
   if (f === 'data.js' || f === 'og.jpg') return true; // small, always refreshed
   return remote.get(f) !== fs.statSync(path.join(local, f)).size;
