@@ -1679,15 +1679,6 @@
    "ja": "ロサンゼルスとシアトルを拠点とするクリエイティブディレクター、コンテンツキュレーター、ブランドビルダー。巨大な名前、ポートレート、文字から飛び出すスマイル。",
    "zh": "常驻洛杉矶与西雅图的创意总监、内容策展人与品牌打造者。巨幅名字、人像，以及从字体中跳出的笑脸。"
   },
-  "sterlingwilliams-runwaysite": {
-   "es": "Creación de marca, diseño web y contenido asistido por Ai desde Pasadena, por un exmodelo. Blanco y negro, un foco de pasarela y un paseo por el catwalk.",
-   "fr": "Création de marque, design web et contenu assisté par l'Ai depuis Pasadena, par un ancien mannequin. Noir et blanc, un projecteur de défilé et une marche sur le podium.",
-   "de": "Markenentwicklung, Webdesign und Ai-gestützter Content aus Pasadena, von einem ehemaligen Model. Schwarz-Weiß, Laufsteg-Spotlight und ein Gang über den Catwalk.",
-   "pt": "Criação de marca, web design e conteúdo assistido por Ai em Pasadena, por um ex-modelo. Preto e branco, um holofote de passarela e um desfile pelo catwalk.",
-   "it": "Brand creation, web design e contenuti assistiti dall'Ai da Pasadena, firmati da un ex modello. Bianco e nero, un riflettore da passerella e una sfilata in pedana.",
-   "ja": "元ファッションモデルによる、パサデナ発のブランド制作、Webデザイン、Ai活用コンテンツ。モノクロ、ランウェイのスポットライト、キャットウォークを歩く演出。",
-   "zh": "前时装模特在帕萨迪纳打造的品牌创建、网页设计与 Ai 辅助内容。黑白基调、T 台聚光灯，以及一段走秀。"
-  },
   "nesting-la-rebuild": {
    "es": "Las galardonadas agentes de Berkshire Hathaway Debbie Edwards y Davina O'Donnell. Casas clásicas, serif en cursiva y una experiencia que te lleva a casa.",
    "fr": "Les agentes primées de Berkshire Hathaway Debbie Edwards et Davina O'Donnell. Maisons classiques, empattements italiques et une expérience qui vous ramène chez vous.",
@@ -1813,6 +1804,15 @@
    "it": "Mentine senza zucchero: cinque gusti, cinquanta mentine, una scatolina da tasca. Corallo e oro, una latta che ruota tra i gusti e aggiunta al carrello con un tocco.",
    "ja": "シュガーフリーのミント。5つのフレーバー、50粒、ポケットサイズの缶。コーラルとゴールド、フレーバーごとに回転する缶、ワンタップでカートへ。",
    "zh": "无糖薄荷糖：五种口味、五十粒、一只口袋小铁盒。珊瑚色配金色，铁盒随口味旋转，一点即可加入购物袋。"
+  },
+  "headliner-v4": {
+   "es": "Un tema web para músicos que se abre como un videoclip. Canciones, videos y conciertos en un solo scroll, con seis estilos para cambiar en vivo.",
+   "fr": "Un thème web pour musiciens qui s'ouvre comme un clip. Chansons, vidéos et concerts en un seul scroll, avec six styles à changer en direct.",
+   "de": "Ein Website-Theme für Musiker, das wie ein Musikvideo beginnt. Songs, Videos und Shows in einem Scroll, mit sechs live umschaltbaren Stilen.",
+   "pt": "Um tema de site para músicos que abre como um videoclipe. Músicas, vídeos e shows em um só scroll, com seis estilos para trocar ao vivo.",
+   "it": "Un tema web per musicisti che si apre come un videoclip. Canzoni, video e concerti in un unico scroll, con sei stili da cambiare dal vivo.",
+   "ja": "ミュージックビデオのように始まる、ミュージシャンのためのウェブテーマ。曲、動画、ライブ情報をひとつのスクロールに。6つのスタイルをその場で切り替え。",
+   "zh": "一款为音乐人打造的网站主题，开场如同音乐视频。歌曲、视频与演出尽在一次滚动之中，六种风格可即时切换。"
   }
  }
 }

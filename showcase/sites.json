@@ -3,6 +3,24 @@
   "base": "https://sterlingcdn.b-cdn.net",
   "sites": [
     {
+      "slug": "headliner-v4",
+      "name": "Headliner",
+      "kind": "Product Prototype",
+      "blurb": "A website theme for musicians that opens like a music video. Songs, videos and shows in one scroll, with six styles to switch between live.",
+      "industry": [
+        "Music",
+        "Entertainment"
+      ],
+      "style": [
+        "Video Hero",
+        "Bold Type",
+        "Parallax"
+      ],
+      "date": "2026-12-31",
+      "poster": "media/headliner-v4.webp",
+      "video": "media/headliner-v4.mp4"
+    },
+    {
       "slug": "michael-shapiro",
       "name": "Michael Shapiro",
       "kind": "Redesign",
@@ -158,23 +176,6 @@
       "date": "2026-12-29",
       "poster": "media/marikaberoukas.webp",
       "video": "media/marikaberoukas.mp4"
-    },
-    {
-      "slug": "sterlingwilliams-runwaysite",
-      "name": "Sterling Williams",
-      "kind": "Concept Experience",
-      "blurb": "Brand creation, web design and Ai-assisted content from Pasadena, by a former fashion model. Black and white, a runway spotlight and a walk down the catwalk.",
-      "industry": [
-        "Creative Studio",
-        "Fashion"
-      ],
-      "style": [
-        "Video Hero",
-        "Parallax"
-      ],
-      "date": "2026-12-23",
-      "poster": "media/sterlingwilliams-runwaysite.webp",
-      "video": "media/sterlingwilliams-runwaysite.mp4"
     },
     {
       "slug": "nesting-la-rebuild",
