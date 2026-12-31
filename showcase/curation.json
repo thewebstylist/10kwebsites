@@ -1267,7 +1267,8 @@
       "Bold Type",
       "Scroll-Scrub Video",
       "Parallax"
-    ]
+    ],
+    "hide": true
   },
   "stumptown-brewery": {
     "name": "Stumptown Brewery",
@@ -1387,7 +1388,8 @@
     "style": [
       "Video Hero",
       "Parallax"
-    ]
+    ],
+    "hide": true
   },
   "nesting-la-rebuild": {
     "name": "Nesting LA",
@@ -1575,6 +1577,20 @@
     "style": [
       "Interactive",
       "Bold Type"
+    ]
+  },
+  "headliner-v4": {
+    "name": "Headliner",
+    "kind": "Product Prototype",
+    "blurb": "A website theme for musicians that opens like a music video. Songs, videos and shows in one scroll, with six styles to switch between live.",
+    "industry": [
+      "Music",
+      "Entertainment"
+    ],
+    "style": [
+      "Video Hero",
+      "Bold Type",
+      "Parallax"
     ]
   }
 }

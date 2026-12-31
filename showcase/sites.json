@@ -3,22 +3,22 @@
   "base": "https://sterlingcdn.b-cdn.net",
   "sites": [
     {
-      "slug": "michael-shapiro",
-      "name": "Michael Shapiro",
-      "kind": "Redesign",
-      "blurb": "The official site of singer, songwriter and Reckless In Vegas frontman Michael Shapiro. Stage-black, red accents and a set list you scroll through.",
+      "slug": "headliner-v4",
+      "name": "Headliner",
+      "kind": "Product Prototype",
+      "blurb": "A website theme for musicians that opens like a music video. Songs, videos and shows in one scroll, with six styles to switch between live.",
       "industry": [
         "Music",
-        "Artist"
+        "Entertainment"
       ],
       "style": [
+        "Video Hero",
         "Bold Type",
-        "Scroll-Scrub Video",
         "Parallax"
       ],
-      "date": "2026-12-30",
-      "poster": "media/michael-shapiro.webp",
-      "video": "media/michael-shapiro.mp4"
+      "date": "2026-12-31",
+      "poster": "media/headliner-v4.webp",
+      "video": "media/headliner-v4.mp4"
     },
     {
       "slug": "stumptown-brewery",
@@ -158,23 +158,6 @@
       "date": "2026-12-29",
       "poster": "media/marikaberoukas.webp",
       "video": "media/marikaberoukas.mp4"
-    },
-    {
-      "slug": "sterlingwilliams-runwaysite",
-      "name": "Sterling Williams",
-      "kind": "Concept Experience",
-      "blurb": "Brand creation, web design and Ai-assisted content from Pasadena, by a former fashion model. Black and white, a runway spotlight and a walk down the catwalk.",
-      "industry": [
-        "Creative Studio",
-        "Fashion"
-      ],
-      "style": [
-        "Video Hero",
-        "Parallax"
-      ],
-      "date": "2026-12-23",
-      "poster": "media/sterlingwilliams-runwaysite.webp",
-      "video": "media/sterlingwilliams-runwaysite.mp4"
     },
     {
       "slug": "nesting-la-rebuild",
