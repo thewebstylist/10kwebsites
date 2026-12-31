@@ -160,7 +160,7 @@ img,video{display:block;max-width:100%}
 .cue{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--fg-3)}
 .cue::after{content:"";width:1px;height:30px;background:linear-gradient(var(--pink),transparent);animation:cue 2.2s var(--ease) infinite;transform-origin:top}
 @keyframes cue{0%{transform:scaleY(0)}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
-@media (max-width:1000px){.hero__grid{grid-template-columns:1fr}.hero h1::before{display:none}.reel{transform:none}.cue{display:none}}
+@media (max-width:1000px){.hero__grid{grid-template-columns:minmax(0,1fr)}.hero h1::before{display:none}.reel{transform:none}.cue{display:none}}
 @media (max-width:700px){
   .hero{min-height:0;justify-content:flex-start;padding:28px var(--pad) 56px}
   .hero::before{background:linear-gradient(180deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 62%,transparent) 22%,color-mix(in srgb,var(--bg) 80%,transparent) 55%,var(--bg) 100%)}
@@ -196,6 +196,7 @@ img,video{display:block;max-width:100%}
 .eyebrow{display:flex;align-items:center;gap:12px;color:var(--pink)}
 .eyebrow::before{content:"";width:24px;height:1px;background:var(--pink)}
 .shead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.shead > div{min-width:0;max-width:100%}
 .shead h2{margin:14px 0 0;font-weight:900;font-size:clamp(40px,5.6vw,92px);line-height:.98;letter-spacing:-.045em}
 .shead h2 .it,.close h2 .it{display:inline-block}
 .count{text-align:right;color:var(--fg-3)}
@@ -506,11 +507,29 @@ body.curating .card__rec{display:none}
     $('#statSites').textContent = pad(sites.length);
     $('#statInd').textContent = pad(industries.size);
     syncThemeBtn();
+    if (typeof fitHeads === 'function') fitHeads();
   }
 
   // Keep the sticky filter bar right under the sticky header
   const setTop = () => document.documentElement.style.setProperty('--topH', $('#top').offsetHeight + 'px');
   setTop(); addEventListener('resize', setTop);
+
+  // Big headings: if a word is wider than its column (a long translation, or a phone set to larger text),
+  // step the size down until it fits instead of letting it run off the screen.
+  const fitEls = () => [$('#h1'), $('.shead h2'), $('.close h2')].filter(Boolean);
+  // Widest word edge minus the column width. offsetLeft/offsetWidth ignore the words' fly-in transforms.
+  const over = (el) => {
+    let right = 0;
+    $$('span', el).forEach((c) => { if (c.offsetParent === el) right = Math.max(right, c.offsetLeft + c.offsetWidth); });
+    return Math.max(right, el.offsetParent === null ? 0 : (getComputedStyle(el).position === 'static' ? el.scrollWidth : 0)) - el.clientWidth;
+  };
+  const fitHeads = () => fitEls().forEach((el) => {
+    el.style.fontSize = '';
+    let fs = parseFloat(getComputedStyle(el).fontSize), n = 0;
+    while (over(el) > 1 && fs > 18 && n++ < 40) { fs *= 0.94; el.style.fontSize = fs + 'px'; }
+  });
+  let fitT; addEventListener('resize', () => { clearTimeout(fitT); fitT = setTimeout(fitHeads, 120); });
+  document.fonts?.ready.then(fitHeads);
 
   /* ---------- Poster wall (hero background) ---------- */
   const wall = $('#wall');
