@@ -3,7 +3,7 @@
   "base": "https://sterlingcdn.b-cdn.net",
   "sites": [
     {
-      "slug": "headliner-v4",
+      "slug": "headliner",
       "name": "Headliner",
       "kind": "Product Prototype",
       "blurb": "A website theme for musicians that opens like a music video. Songs, videos and shows in one scroll, with six styles to switch between live.",
@@ -17,8 +17,8 @@
         "Parallax"
       ],
       "date": "2026-12-31",
-      "poster": "media/headliner-v4.webp",
-      "video": "media/headliner-v4.mp4"
+      "poster": "media/headliner.webp",
+      "video": "media/headliner.mp4"
     },
     {
       "slug": "stumptown-brewery",
