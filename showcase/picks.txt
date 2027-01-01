@@ -1,0 +1,7 @@
+# Hero reel: up to 6 sites, top plays first. Edit freely; lines after # are notes.
+porsche911               # Porsche 911 Cabriolet
+1985forever              # 1985 Forever
+abyssal                  # ABYSSAL
+sterlingx                # Sterling X
+croissantsite            # LAMINA Croissant Pro
+nayavoss                 # Naya Voss

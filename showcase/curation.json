@@ -1,0 +1,1596 @@
+{
+  "1985forever": {
+    "name": "1985 Forever",
+    "kind": "Concept Experience",
+    "blurb": "A walk-through time capsule. Press play and step back into 1985: your bedroom, Maple Street at dusk, the mall, all glowing in neon VHS.",
+    "industry": [
+      "Entertainment"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "GSAP",
+      "Interactive"
+    ],
+    "feature": true
+  },
+  "jmhweiss": {
+    "name": "JMH Weiss",
+    "kind": "Redesign",
+    "blurb": "A cinematic welcome for a real estate development engineering firm: the architect's model dissolves into the finished, green-roofed building.",
+    "industry": [
+      "Real Estate",
+      "Engineering"
+    ],
+    "style": [
+      "Video Hero",
+      "Cinematic Intro"
+    ]
+  },
+  "manhattanmodelstudio": {
+    "name": "Manhattan Model Studio",
+    "kind": "Redesign",
+    "blurb": "Modeling courses with Diana Gallo in Manhattan Beach. Editorial script type, a soft studio palette and video-scrubbed sections that move like a lookbook.",
+    "industry": [
+      "Fashion",
+      "Education"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger",
+      "Smooth Scroll"
+    ]
+  },
+  "manhattanactorstudio": {
+    "name": "Manhattan Actor Studio",
+    "kind": "Redesign",
+    "blurb": "Acting classes with veteran actor Billy Gallo, pitched loud: \"Go after your dreams with a vengeance\" in poster-size type over cinematic footage.",
+    "industry": [
+      "Film & TV",
+      "Education"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger",
+      "Smooth Scroll"
+    ]
+  },
+  "joannacassidy2027": {
+    "name": "Joanna Cassidy",
+    "kind": "Redesign",
+    "blurb": "The official site of Golden Globe winner Joanna Cassidy. Black-and-white portraiture and a gallery-quiet layout that lets a legendary career speak.",
+    "industry": [
+      "Film & TV",
+      "Artist"
+    ],
+    "style": [
+      "Parallax",
+      "Editorial Type"
+    ]
+  },
+  "gourmetcobblerfactory": {
+    "name": "The Gourmet Cobbler Factory",
+    "kind": "Redesign",
+    "blurb": "Southern-style cobblers, pies and Clifton's barbecue in Pasadena. Warm editorial type and food photography you can almost smell.",
+    "industry": [
+      "Restaurant"
+    ],
+    "style": [
+      "Video Hero",
+      "Editorial Type"
+    ]
+  },
+  "aadap2027": {
+    "name": "AADAP",
+    "kind": "Redesign",
+    "blurb": "\"People need people.\" A bold, hopeful redesign for a community nonprofit celebrating 50+ years of healing, recovery and youth programs.",
+    "industry": [
+      "Nonprofit",
+      "Healthcare"
+    ],
+    "style": [
+      "Parallax",
+      "Bold Type"
+    ]
+  },
+  "neonfuelstudio": {
+    "name": "Neon Fuel Studio",
+    "kind": "Concept Brand",
+    "blurb": "An AI-powered film studio concept. Bullet-time action, neon type and a work reel that cuts like a trailer.",
+    "industry": [
+      "Film & TV",
+      "Creative Studio"
+    ],
+    "style": [
+      "Video Hero",
+      "Scroll-Scrub Video",
+      "Parallax"
+    ]
+  },
+  "griffinsgrill": {
+    "name": "Griffin's Grill",
+    "kind": "Redesign",
+    "blurb": "Good food, loud nights, local always. A Los Alamitos hometown hangout with game-day energy and a live weekly lineup.",
+    "industry": [
+      "Restaurant"
+    ],
+    "style": [
+      "Bold Type",
+      "Video Hero"
+    ]
+  },
+  "blairspangler": {
+    "name": "Blair Spangler Collection",
+    "kind": "Redesign",
+    "blurb": "Owner-designed luxury villas in Napa and Sonoma. Gold on deep forest green, with availability search built right into the hero.",
+    "industry": [
+      "Travel & Luxury",
+      "Real Estate"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "patientview3d": {
+    "name": "Patient View 3D",
+    "kind": "Product Prototype",
+    "blurb": "A veterinary records prototype: every patient as a rotatable 3D model, with color-coded markers for biopsies, procedures and vaccines.",
+    "industry": [
+      "Tech",
+      "Healthcare"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Interactive App"
+    ]
+  },
+  "ghazianlaw": {
+    "name": "Ghazian Law Group",
+    "kind": "Pitch",
+    "blurb": "\"Billion-dollar opponents. Proven results.\" A Century City trial firm dressed in emerald and confidence.",
+    "industry": [
+      "Legal"
+    ],
+    "style": [
+      "Parallax",
+      "Editorial Type"
+    ]
+  },
+  "BAM": {
+    "name": "BAM: Brian Alexander Morgan",
+    "kind": "Redesign",
+    "blurb": "Grammy-nominated producer and songwriter, the most sampled producer of the '90s, with a scroll that plays like his catalog.",
+    "industry": [
+      "Music",
+      "Artist"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Smooth Scroll",
+      "Video Hero"
+    ]
+  },
+  "kilnandleaf": {
+    "name": "Kiln & Leaf",
+    "kind": "Concept Brand",
+    "blurb": "Small-batch tea and wood-fired ceramics. Walk a dawn tea garden over a koi pond and follow one hand-picked leaf all the way to the bowl.",
+    "industry": [
+      "Products"
+    ],
+    "style": [
+      "Scroll Story",
+      "WebGL / 3D"
+    ]
+  },
+  "pinnaclerefund": {
+    "name": "Pinnacle Refund",
+    "kind": "Redesign",
+    "blurb": "Unclaimed-funds recovery made trustworthy: public-records audits, owner search and claim guidance, explained step by step.",
+    "industry": [
+      "Finance"
+    ],
+    "style": [
+      "Parallax"
+    ]
+  },
+  "neonfuel": {
+    "name": "Neon Fuel",
+    "kind": "Concept Brand",
+    "blurb": "Four bold flavors, one electric launch. The Neon Fuel energy-drink site, straight out of the Sterling Creations brand kit.",
+    "industry": [
+      "Products",
+      "Food & Drink"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "allaboutthecinnamon": {
+    "name": "All About The Cinnamon",
+    "kind": "Redesign",
+    "blurb": "LA's dopest cinnamon rolls, baked by hand every morning in Sherman Oaks, where hip-hop and baking collide.",
+    "industry": [
+      "Restaurant",
+      "Food & Drink"
+    ],
+    "style": [
+      "Parallax",
+      "Bold Type"
+    ]
+  },
+  "heliabeauty": {
+    "name": "Helia",
+    "kind": "Pitch",
+    "blurb": "Consultation-led skin and aesthetic medicine in a six-room Pasadena Craftsman. Calm, clinical and quietly luxurious.",
+    "industry": [
+      "Beauty",
+      "Healthcare"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Canvas Animation"
+    ]
+  },
+  "ply-spacial-workspace": {
+    "name": "PLY Spatial Workspace",
+    "kind": "Product Prototype",
+    "blurb": "An interactive demo of PLY, a collaborative spatial workspace you can actually click around in.",
+    "industry": [
+      "Tech"
+    ],
+    "style": [
+      "Interactive App"
+    ]
+  },
+  "luxuryprivateairport": {
+    "name": "Morrow",
+    "kind": "Concept Brand",
+    "blurb": "A more pleasurable future of flight. A cinematic private-aviation concept for Santa Monica.",
+    "industry": [
+      "Travel & Luxury"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Canvas Animation",
+      "Video Hero"
+    ]
+  },
+  "northform": {
+    "name": "NORTH/FORM",
+    "kind": "Concept Brand",
+    "blurb": "An independent design studio building brand systems, motion and digital product. Swiss-precise type and silky scroll.",
+    "industry": [
+      "Creative Studio"
+    ],
+    "style": [
+      "GSAP ScrollTrigger",
+      "Smooth Scroll",
+      "Scroll-Scrub Video"
+    ]
+  },
+  "carwin-detailing-pasadena": {
+    "name": "CarWin Auto Detailing",
+    "kind": "Pitch",
+    "blurb": "Patient, meticulous auto detailing in Pasadena, sold with glossy close-ups and a showroom finish.",
+    "industry": [
+      "Automotive"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "nayavoss": {
+    "name": "Naya Voss",
+    "kind": "Concept Brand",
+    "blurb": "Live above the noise. A recording artist's world of records and rooftop tour dates, wrapped in WebGL atmosphere.",
+    "industry": [
+      "Music",
+      "Artist"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Scroll-Scrub Video",
+      "Smooth Scroll"
+    ],
+    "feature": true
+  },
+  "howtheystarted": {
+    "name": "How They Started",
+    "kind": "Redesign",
+    "blurb": "You know their name, not their story. Brandon Kamei's interview show, from New York to Old Town Pasadena, lit like a neon marquee.",
+    "industry": [
+      "Film & TV",
+      "Entertainment"
+    ],
+    "style": [
+      "Video Hero",
+      "Bold Type"
+    ]
+  },
+  "nowthatsawrap-2": {
+    "name": "Now That's a Wrap!",
+    "kind": "Concept Brand",
+    "blurb": "Healthy, fresh, to go. A modern Los Angeles wrap concept with scroll-scrubbed food shots that build the order as you go.",
+    "industry": [
+      "Restaurant"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger"
+    ]
+  },
+  "nowthatsawrap": {
+    "name": "Now That's a Wrap! (v1)",
+    "kind": "Concept Brand",
+    "blurb": "",
+    "industry": [
+      "Restaurant"
+    ],
+    "style": [],
+    "hide": true
+  },
+  "lavisualstudio": {
+    "name": "La Visual Studios",
+    "kind": "Redesign",
+    "blurb": "Love your hood. Independent Los Angeles streetwear for the next generation of creatives.",
+    "industry": [
+      "Fashion"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "mariaquinonez": {
+    "name": "Maria L. Quinonez",
+    "kind": "Redesign",
+    "blurb": "Mobile notary services across Southern California in English and Spanish, made clear, warm and easy to book.",
+    "industry": [
+      "Local Services"
+    ],
+    "style": [
+      "Parallax"
+    ]
+  },
+  "fable-showcase": {
+    "name": "FABLE x25",
+    "kind": "Experiment",
+    "blurb": "Twenty-five fundamentally different websites with zero images. Every visual is generated in code.",
+    "industry": [
+      "Tech",
+      "Creative Studio"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Canvas Animation"
+    ]
+  },
+  "porsche911": {
+    "name": "Porsche 911 Cabriolet",
+    "kind": "Concept",
+    "blurb": "The 911 Carrera GTS Cabriolet from every angle. Scroll to drive through the film, the stills and the specs.",
+    "industry": [
+      "Automotive"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Canvas Animation"
+    ],
+    "feature": true,
+    "manual_media": true
+  },
+  "nocturne": {
+    "name": "NOCTÚRNE",
+    "kind": "Concept Brand",
+    "blurb": "A Paris maison de parfum with a single extrait, worn after midnight. Velvet darkness and a slow, perfumed scroll.",
+    "industry": [
+      "Beauty",
+      "Travel & Luxury"
+    ],
+    "style": [
+      "GSAP ScrollTrigger",
+      "Smooth Scroll",
+      "Scroll-Scrub Video"
+    ]
+  },
+  "atlas-brut": {
+    "name": "ATLAS BRUT",
+    "kind": "Concept Brand",
+    "blurb": "A field guide to 20th-century concrete monuments, published as a numbered print edition of 500.",
+    "industry": [
+      "Architecture"
+    ],
+    "style": [
+      "GSAP ScrollTrigger",
+      "Smooth Scroll",
+      "Scroll-Scrub Video"
+    ]
+  },
+  "onyx": {
+    "name": "ONYX Supply",
+    "kind": "Concept Brand",
+    "blurb": "The Midnight Drop: heavyweight hoodies, cargo pants and a chrome-accent puffer. Built heavy, cut clean.",
+    "industry": [
+      "Fashion"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Video Hero"
+    ]
+  },
+  "abyssal": {
+    "name": "ABYSSAL",
+    "kind": "Concept Brand",
+    "blurb": "Eight civilians a year, 3,800 meters down. A descent to the ocean floor aboard the submersible EREBUS, told in one long scroll.",
+    "industry": [
+      "Travel & Luxury"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Canvas Animation"
+    ],
+    "feature": true
+  },
+  "offbookacting2026": {
+    "name": "Off Book Acting",
+    "kind": "Redesign",
+    "blurb": "A 2026 sales page for Off Book Acting's Story First 90-day intensive, built to convert working actors.",
+    "industry": [
+      "Film & TV",
+      "Education"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "myhairhelpersshopifywelcome": {
+    "name": "My Hair Helpers",
+    "kind": "Redesign",
+    "blurb": "America's most trusted lice products, rebuilt as a friendly, family-first Shopify welcome page.",
+    "industry": [
+      "E-commerce",
+      "Healthcare"
+    ],
+    "style": [
+      "Parallax"
+    ]
+  },
+  "blackonyxfinancial": {
+    "name": "Black Onyx Financial",
+    "kind": "Notice",
+    "blurb": "",
+    "industry": [
+      "Finance"
+    ],
+    "style": [],
+    "hide": true
+  },
+  "imageandvideogenerator": {
+    "name": "Sterling Creations Studio",
+    "kind": "Tool",
+    "blurb": "",
+    "industry": [
+      "Tech"
+    ],
+    "style": [],
+    "hide": true
+  },
+  "sterlingestates": {
+    "name": "Sterling Estates",
+    "kind": "Concept Brand",
+    "blurb": "Oceanfront and ocean-view homes from Corona del Mar to Dana Point, presented like a Laguna Beach gallery opening.",
+    "industry": [
+      "Real Estate",
+      "Travel & Luxury"
+    ],
+    "style": [
+      "Editorial Type",
+      "Parallax"
+    ]
+  },
+  "sophiechoice": {
+    "name": "Sophie Choice",
+    "kind": "Concept Brand",
+    "blurb": "Actress, model, activist and a Sterling Creations original. Make yours: a personality-first site with cinematic video at its core.",
+    "industry": [
+      "Film & TV",
+      "Artist"
+    ],
+    "style": [
+      "Video Hero"
+    ]
+  },
+  "vantaloop": {
+    "name": "VANTA/LOOP",
+    "kind": "Concept Brand",
+    "blurb": "An immersive creative-technology studio demo. Loud motion, looping visuals and a scroll that never sits still.",
+    "industry": [
+      "Creative Studio",
+      "Tech"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger",
+      "Parallax"
+    ],
+    "feature": true
+  },
+  "thewatch": {
+    "name": "AURUM & NOIR",
+    "kind": "Concept Brand",
+    "blurb": "The Eclipse tourbillon chronograph, an edition of 88 crafted in darkness in Genève. Every scroll turns the movement.",
+    "industry": [
+      "Travel & Luxury",
+      "Products"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger",
+      "Smooth Scroll"
+    ]
+  },
+  "vincesauto": {
+    "name": "Vince's Auto Service",
+    "kind": "Redesign",
+    "blurb": "Family-owned Pasadena auto repair since 1994, rebuilt with scroll-scrubbed shop footage and a free-estimate call to action that never gets lost.",
+    "industry": [
+      "Automotive",
+      "Local Services"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger",
+      "Canvas Animation"
+    ]
+  },
+  "pinkladycreamery": {
+    "name": "Pink Lady Creamery",
+    "kind": "Redesign",
+    "blurb": "Boutique ice cream catering blending Mediterranean flavors, pistachio, saffron and Dubai chocolate, scooped at weddings and events across Southern California.",
+    "industry": [
+      "Food & Drink",
+      "Restaurant"
+    ],
+    "style": [
+      "Split-Text Reveals",
+      "Parallax"
+    ],
+    "page": "pinkladycreamery-standalone.html",
+    "feature": true
+  },
+  "harley": {
+    "name": "Harley-Davidson: A Century of Thunder",
+    "kind": "Concept",
+    "blurb": "120 years of American legend as an interactive visual timeline, from 1903 to the electric era.",
+    "industry": [
+      "Automotive",
+      "Entertainment"
+    ],
+    "style": [
+      "Video Hero",
+      "Interactive"
+    ]
+  },
+  "imaginegroupai": {
+    "name": "IMAGINE",
+    "kind": "Concept Brand",
+    "blurb": "AI-powered narrative infrastructure, presented with generative canvas motion and the confidence of a deep-tech launch.",
+    "industry": [
+      "Tech"
+    ],
+    "style": [
+      "Canvas Animation"
+    ]
+  },
+  "neonfranks": {
+    "name": "NEON FRANK",
+    "kind": "Pitch",
+    "blurb": "A live, investor-style pitch deck website for the organic hot dog glow-up. Every scroll is the next slide.",
+    "industry": [
+      "Food & Drink"
+    ],
+    "style": [
+      "Parallax",
+      "Bold Type"
+    ]
+  },
+  "centurycityconcierge": {
+    "name": "Century City Concierge Nursing",
+    "kind": "Redesign",
+    "blurb": "Private nursing care and companion support in Century City, presented with warmth, calm and white-glove trust.",
+    "industry": [
+      "Healthcare",
+      "Local Services"
+    ],
+    "style": [
+      "Editorial Type"
+    ],
+    "hide": true
+  },
+  "astervalehouse": {
+    "name": "Aster Vale Studio",
+    "kind": "Concept Brand",
+    "blurb": "A fictional ultra-luxury Palm Springs architecture studio. Desert light, long shadows and mid-century calm.",
+    "industry": [
+      "Architecture",
+      "Real Estate"
+    ],
+    "style": [
+      "Editorial Type",
+      "Parallax"
+    ],
+    "hide": true
+  },
+  "ilanrubin": {
+    "name": "Ilan Rubin",
+    "kind": "Redesign",
+    "blurb": "Grammy-winning multi-instrumentalist, Nine Inch Nails drummer, composer and producer, with a stage-lit site that hits like a drum fill.",
+    "industry": [
+      "Music",
+      "Artist"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "lush": {
+    "name": "LUSH Living",
+    "kind": "Product Prototype",
+    "blurb": "A premium plant-care tracker: watering schedules, plant health and a botanical collection that grows beautifully.",
+    "industry": [
+      "Tech",
+      "Products"
+    ],
+    "style": [
+      "Interactive App"
+    ]
+  },
+  "christinaschweighofer": {
+    "name": "Christina Schweighofer",
+    "kind": "Redesign",
+    "blurb": "An award-winning journalist and Los Angeles memoir ghostwriter, with a site that invites you to finally tell your story.",
+    "industry": [
+      "Artist",
+      "Local Services"
+    ],
+    "style": [
+      "Video Hero",
+      "Editorial Type"
+    ]
+  },
+  "livechosen": {
+    "name": "LIVE CHOSEN",
+    "kind": "Redesign",
+    "blurb": "Bold faith, unashamed identity. Premium faith-based streetwear and a sanctuary space, shot like a campaign film.",
+    "industry": [
+      "Fashion"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax",
+      "Bold Type"
+    ]
+  },
+  "ilanrubinmusic": {
+    "name": "Ilan Rubin (duplicate)",
+    "kind": "Redesign",
+    "blurb": "",
+    "industry": [
+      "Music"
+    ],
+    "style": [],
+    "hide": true
+  },
+  "specstacular": {
+    "name": "Specstacular Fine Eyewear",
+    "kind": "Redesign",
+    "blurb": "Family-owned fine eyewear in Old Pasadena: lenses crafted onsite, independent designer frames and master repair, styled like a boutique window.",
+    "industry": [
+      "Fashion",
+      "Local Services"
+    ],
+    "style": [
+      "Editorial Type",
+      "Parallax"
+    ],
+    "feature": true
+  },
+  "wildcargopets": {
+    "name": "Wild Cargo Pets & Supplies",
+    "kind": "Redesign",
+    "blurb": "For over fifty years, West Palm Beach's family-run home for reptiles, exotics, fish and farm, shown with editorial calm and close-up nature footage.",
+    "industry": [
+      "Products",
+      "Local Services"
+    ],
+    "style": [
+      "Video Hero",
+      "Editorial Type"
+    ],
+    "page": "WildCargoPetsindex.html"
+  },
+  "subhue": {
+    "name": "SUBHUE One",
+    "kind": "Concept Brand",
+    "blurb": "A fictional sculptural wireless speaker. Scroll and a single bass hit launches eight colors of paint from its woofer.",
+    "industry": [
+      "Products",
+      "Tech"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "WebGL / 3D",
+      "Smooth Scroll"
+    ],
+    "feature": true
+  },
+  "shackwhipper": {
+    "name": "SHACK WHIPPER",
+    "kind": "Concept",
+    "blurb": "An original AI-native sitcom concept. Big charm, questionable timing and a complete Santa Monica sitcom world built for its close-up.",
+    "industry": [
+      "Film & TV",
+      "Entertainment"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Bold Type"
+    ]
+  },
+  "riveroforangeproductions": {
+    "name": "River of Orange Productions",
+    "kind": "Redesign",
+    "blurb": "A publishing house launching its latest graphic novel, Sweet Raven, with comic-book drama and art that leaps off the page.",
+    "industry": [
+      "Artist",
+      "Entertainment"
+    ],
+    "style": [
+      "Parallax",
+      "Bold Type"
+    ]
+  },
+  "room": {
+    "name": "Room",
+    "kind": "Product Prototype",
+    "blurb": "Make a little more room. A calm personal organization and decluttering companion, designed to feel like exhaling.",
+    "industry": [
+      "Tech"
+    ],
+    "style": [
+      "Interactive App"
+    ]
+  },
+  "russellsdemosite": {
+    "name": "Russell's",
+    "kind": "Pitch",
+    "blurb": "Pie, coffee and a booth with your name on it. An Old Pasadena diner and pie shop since 1930, served with warm nostalgia.",
+    "industry": [
+      "Restaurant",
+      "Food & Drink"
+    ],
+    "style": [
+      "Parallax",
+      "Editorial Type"
+    ]
+  },
+  "trishandmark": {
+    "name": "Trish & Mark",
+    "kind": "Redesign",
+    "blurb": "Partners, speakers and authors with a hope-filled message: it's never too late for love, purpose and connection. Told in warm, scroll-scrubbed film.",
+    "industry": [
+      "Education",
+      "Artist"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Parallax"
+    ]
+  },
+  "unionstreetfrenchcafe": {
+    "name": "Union Street French Café",
+    "kind": "Redesign",
+    "blurb": "Bonjour, Old Town. A French café and bakery on East Union Street, with buttery video and the easy charm of a Paris corner spot.",
+    "industry": [
+      "Restaurant",
+      "Food & Drink"
+    ],
+    "style": [
+      "Video Hero",
+      "Editorial Type"
+    ]
+  },
+  "videolistingsai": {
+    "name": "VideoListings.Ai",
+    "kind": "Concept Brand",
+    "blurb": "From static to cinematic: a service that turns real estate listing photos into AI-assisted property films.",
+    "industry": [
+      "Real Estate",
+      "Tech"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "yachtclub": {
+    "name": "Newport Royal Yacht Club",
+    "kind": "Concept Brand",
+    "blurb": "Where the finest traditions of seamanship meet the open sea. Est. 1892 in Newport, Rhode Island, and scrolled like a regatta.",
+    "industry": [
+      "Travel & Luxury",
+      "Hospitality"
+    ],
+    "style": [
+      "GSAP ScrollTrigger",
+      "Smooth Scroll",
+      "Scroll-Scrub Video"
+    ],
+    "feature": true
+  },
+  "wendypan": {
+    "name": "In Loving Memory of Wendy Pan",
+    "kind": "Memorial",
+    "blurb": "",
+    "industry": [],
+    "style": [],
+    "hide": true
+  },
+  "e-lonsmusk": {
+    "name": "E-Lons Musk",
+    "kind": "Concept Brand",
+    "blurb": "A luxury-tech fragrance for people who launch things. The scent of disruption, bottled beside a rocket on the pad.",
+    "industry": [
+      "Beauty",
+      "Products"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ],
+    "page": "e-lonsmusk.html"
+  },
+  "sterlingportfoliositedemo": {
+    "name": "Sterling Williams",
+    "kind": "Concept",
+    "blurb": "A personal portfolio for a web designer, visual artist and Ai content creator, told as a scroll film in neon green.",
+    "industry": [
+      "Creative Studio",
+      "Artist"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger",
+      "Smooth Scroll"
+    ]
+  },
+  "studiopalette": {
+    "name": "Studio Palette",
+    "kind": "Concept Brand",
+    "blurb": "An editorial branding studio with a point of view. A ring of fashion frames orbits the name, then the work takes over.",
+    "industry": [
+      "Creative Studio",
+      "Fashion"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Editorial Type"
+    ]
+  },
+  "taksati": {
+    "name": "Taksati",
+    "kind": "Redesign",
+    "blurb": "White-glove security for media and entertainment. Protecting the studios, pipelines and people behind every frame.",
+    "industry": [
+      "Tech",
+      "Film & TV"
+    ],
+    "style": [
+      "Canvas Animation"
+    ]
+  },
+  "emberandoak": {
+    "name": "Ember & Oak",
+    "kind": "Concept Brand",
+    "blurb": "A wood-fire steakhouse in Asheville. Six dishes, one fire, and a seared close-up that sizzles as you scroll.",
+    "industry": [
+      "Restaurant"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Video Hero"
+    ]
+  },
+  "sterlingvrvision": {
+    "name": "Sterling Vision",
+    "kind": "Product Prototype",
+    "blurb": "A spatial computing headset launch. A new point of view, shown in clean white light and slow product turns.",
+    "industry": [
+      "Tech",
+      "Products"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "space-walkers": {
+    "name": "Space Walkers",
+    "kind": "Concept Brand",
+    "blurb": "A sneaker drop from AETHER Footwear: a pressure-cast exo-shell on a gel chassis. 3,000 pairs, then the mould is destroyed.",
+    "industry": [
+      "Fashion",
+      "Products"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Video Hero"
+    ]
+  },
+  "poseyfoundation": {
+    "name": "Posey Family Foundation",
+    "kind": "Pitch",
+    "blurb": "Scholarship funding that follows students from senior year to their first paycheck, told with warmth and a campus walk.",
+    "industry": [
+      "Nonprofit",
+      "Education"
+    ],
+    "style": [
+      "Video Hero",
+      "Canvas Animation"
+    ],
+    "page": "Posey Family Foundation.dc.html"
+  },
+  "croissantsite": {
+    "name": "LAMINA Croissant Pro",
+    "kind": "Concept Brand",
+    "blurb": "A fictional bakery launches a croissant like a flagship phone: 81 layers, 27 sheets of butter and a keynote-style reveal.",
+    "industry": [
+      "Food & Drink",
+      "Products"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger"
+    ]
+  },
+  "sculptures": {
+    "name": "Sculpting Futures",
+    "kind": "Concept Brand",
+    "blurb": "Hands-on sculpting workshops that teach focus. Walk a sculpture garden over still water and get your hands back in the clay.",
+    "industry": [
+      "Education",
+      "Artist"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Scroll Story"
+    ]
+  },
+  "studio": {
+    "name": "Sterling Creations Studio",
+    "kind": "Product Prototype",
+    "blurb": "An Ai image and video studio: pick a model, write the shot, see the cost before you render. Make it unforgettable.",
+    "industry": [
+      "Tech",
+      "Creative Studio"
+    ],
+    "style": [
+      "Interactive App"
+    ]
+  },
+  "winattheline": {
+    "name": "Win at the Line",
+    "kind": "Pitch",
+    "blurb": "Executive coaching and team building run the way a world-championship club runs its season. Bold type, game-day energy.",
+    "industry": [
+      "Education"
+    ],
+    "style": [
+      "Bold Type",
+      "Parallax"
+    ],
+    "page": "Win At The Line.dc.html"
+  },
+  "timingdragonsnewhomepage": {
+    "name": "Timing Dragons",
+    "kind": "Redesign",
+    "blurb": "A new homepage for an award-winning production company, from the Super Bowl to a Prime Video documentary series.",
+    "industry": [
+      "Film & TV"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ]
+  },
+  "sterlingx": {
+    "name": "Sterling X",
+    "kind": "Concept Experience",
+    "blurb": "Leave the ground. A scroll-flown mission from the launch pad to Mars, with the countdown running in the corner.",
+    "industry": [
+      "Tech"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Canvas Animation"
+    ]
+  },
+  "ctrlcollective": {
+    "name": "CTRL Collective",
+    "kind": "Redesign",
+    "blurb": "Pasadena coworking with 39 offices, a podcast studio and event space. Warm color, playful type and a 3D tour.",
+    "industry": [
+      "Real Estate",
+      "Local Services"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger"
+    ],
+    "hide": true
+  },
+  "stratofilms2027": {
+    "name": "Strato Films",
+    "kind": "Redesign",
+    "blurb": "Commercials, music videos and films from director Paula Walker and DP Rolf Kestermann, cut like a moody trailer.",
+    "industry": [
+      "Film & TV"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger",
+      "Smooth Scroll"
+    ],
+    "feature": true
+  },
+  "diannawilliamsdesign": {
+    "name": "Dianna Williams Design",
+    "kind": "Redesign",
+    "blurb": "Thirty years of interior design for discerning clients, presented with the calm of a finished room.",
+    "industry": [
+      "Architecture"
+    ],
+    "style": [
+      "Video Hero",
+      "Editorial Type"
+    ]
+  },
+  "driftwave": {
+    "name": "Driftwave",
+    "kind": "Product Prototype",
+    "blurb": "Generative rain, forest and deep-space soundscapes for deep focus. The page drifts as slowly as the sound.",
+    "industry": [
+      "Tech",
+      "Music"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Scroll-Scrub Video"
+    ]
+  },
+  "silvra": {
+    "name": "Silvra",
+    "kind": "Concept Brand",
+    "blurb": "A digital treasury for independent studios: old-world craft, new-world ledger. A robot hand pays the first advance.",
+    "industry": [
+      "Finance",
+      "Tech"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Smooth Scroll"
+    ]
+  },
+  "grandmasterrecorders": {
+    "name": "Grandmaster Recorders",
+    "kind": "Redesign",
+    "blurb": "Private events and filming inside a legendary 1971 Hollywood studio: the Main Room, the Studio 71 disco bar and the Rooftop.",
+    "industry": [
+      "Music",
+      "Hospitality"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger"
+    ]
+  },
+  "themaskedtrucker": {
+    "name": "The Masked Trucker",
+    "kind": "Redesign",
+    "blurb": "A podcast of honest, masked stories from the people who move America, with a big rig rolling through the hero.",
+    "industry": [
+      "Entertainment"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Video Hero"
+    ]
+  },
+  "bernsteinfinancial": {
+    "name": "Bernstein Financial Services",
+    "kind": "Redesign",
+    "blurb": "A Van Nuys tax and accounting firm, rebuilt to feel as clear and steady as a well-kept set of books.",
+    "industry": [
+      "Finance"
+    ],
+    "style": [
+      "Parallax"
+    ]
+  },
+  "genxtrapower": {
+    "name": "GenXtra Power",
+    "kind": "Redesign",
+    "blurb": "UPS systems, power distribution and edge data centers. From the closet to the cloud, powering the Ai revolution.",
+    "industry": [
+      "Tech"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Parallax"
+    ],
+    "page": "genxtra-power-v2.html"
+  },
+  "charmaine-pr": {
+    "name": "Charmaine Blake PR",
+    "kind": "Redesign",
+    "blurb": "A design concept for a Beverly Hills publicity firm. Publicity is the specialty, and the page lands like a press moment.",
+    "industry": [
+      "Entertainment"
+    ],
+    "style": [
+      "Bold Type",
+      "Editorial Type"
+    ]
+  },
+  "aggs": {
+    "name": "A Girl's Gotta Spa",
+    "kind": "Redesign",
+    "blurb": "Spa gifts that bring joy: perfume, body care and aromatherapy, wrapped in soft light and gentle motion.",
+    "industry": [
+      "Beauty",
+      "E-commerce"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Editorial Type"
+    ],
+    "page": "Main.dc.html"
+  },
+  "FRBD": {
+    "name": "FRBD",
+    "kind": "Concept Brand",
+    "blurb": "Luxe streetwear for one breed only: the French bulldog. Chest-first sizing, built low, dressed loud under neon.",
+    "industry": [
+      "Fashion",
+      "Products"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Scroll-Scrub Video",
+      "GSAP ScrollTrigger"
+    ],
+    "feature": true
+  },
+  "headphones": {
+    "name": "Sona One",
+    "kind": "Product Prototype",
+    "blurb": "Wireless headphones you can rotate, compare in three finishes and test in an interactive listening room.",
+    "industry": [
+      "Products",
+      "Music"
+    ],
+    "style": [
+      "Interactive",
+      "Video Hero"
+    ]
+  },
+  "titanxsystems": {
+    "name": "TITAN X Systems",
+    "kind": "Redesign",
+    "blurb": "Premium HVAC for Orange County, designed and installed by engineers, not salespeople. Built for the long run.",
+    "industry": [
+      "Local Services"
+    ],
+    "style": [
+      "Video Hero",
+      "Scroll-Scrub Video"
+    ],
+    "page": "site/index.html"
+  },
+  "9thStPartners": {
+    "name": "9th St. Partners",
+    "kind": "Redesign",
+    "blurb": "A California developer focused on infill industrial projects, presented with the confidence of a finished building.",
+    "industry": [
+      "Real Estate"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ],
+    "page": "9thst-redesign/index.html"
+  },
+  "stulkportfolio": {
+    "name": "Paul Hamilton",
+    "kind": "Experiment",
+    "blurb": "An endless gallery wall of character art.",
+    "industry": [
+      "Artist"
+    ],
+    "style": [
+      "Interactive"
+    ],
+    "hide": true
+  },
+  "the3dcreator": {
+    "name": "Jack, 3D Creator",
+    "kind": "Concept",
+    "blurb": "A 3D creator's portfolio.",
+    "industry": [
+      "Artist"
+    ],
+    "style": [
+      "Bold Type"
+    ],
+    "hide": true
+  },
+  "morganfairchilddemosite2027": {
+    "name": "Morgan Fairchild",
+    "kind": "Redesign",
+    "blurb": "The official site of actress, author and advocate Morgan Fairchild. Burgundy and gold, a portrait slideshow hero, and a career from Dallas to Friends told like a classic film.",
+    "industry": [
+      "Film & TV",
+      "Artist"
+    ],
+    "style": [
+      "Editorial Type",
+      "Smooth Scroll"
+    ]
+  },
+  "michael-shapiro": {
+    "name": "Michael Shapiro",
+    "kind": "Redesign",
+    "blurb": "The official site of singer, songwriter and Reckless In Vegas frontman Michael Shapiro. Stage-black, red accents and a set list you scroll through.",
+    "industry": [
+      "Music",
+      "Artist"
+    ],
+    "style": [
+      "Bold Type",
+      "Scroll-Scrub Video",
+      "Parallax"
+    ],
+    "hide": true
+  },
+  "stumptown-brewery": {
+    "name": "Stumptown Brewery",
+    "kind": "Redesign",
+    "blurb": "A riverside brewery, smokehouse and beer garden in Guerneville. Illustrated redwoods, string lights and a moon that rises as you scroll.",
+    "industry": [
+      "Restaurant",
+      "Food & Drink"
+    ],
+    "style": [
+      "Bold Type",
+      "Canvas Animation"
+    ]
+  },
+  "utilitari": {
+    "name": "Utilitarí",
+    "kind": "Concept Brand",
+    "blurb": "A studio that sells the furniture, designs the room and organizes what goes in it. Blueprint grids, a toy truck and a dial that resizes the space.",
+    "industry": [
+      "Architecture",
+      "Products"
+    ],
+    "style": [
+      "Canvas Animation",
+      "Interactive"
+    ]
+  },
+  "liv-beautiful": {
+    "name": "Liv Beautiful",
+    "kind": "Redesign",
+    "blurb": "Natural aesthetics for women and men in Las Vegas. Soft skin tones, a handwritten logo and smooth, unhurried motion that feels like a spa day.",
+    "industry": [
+      "Beauty",
+      "Healthcare"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Smooth Scroll",
+      "Editorial Type"
+    ],
+    "feature": true
+  },
+  "brittyrose": {
+    "name": "Britty Rose",
+    "kind": "Redesign",
+    "blurb": "Raising babies and a business: stories, travel and encouragement from Britty Rose. Blush pinks, a cut-out portrait and a journal you want to read.",
+    "industry": [
+      "Creative Studio",
+      "Fashion"
+    ],
+    "style": [
+      "Video Hero",
+      "Smooth Scroll",
+      "Editorial Type"
+    ]
+  },
+  "zaza-productions": {
+    "name": "Zaza Productions",
+    "kind": "Redesign",
+    "blurb": "An award-winning Los Angeles production company. Deep teal, bold headlines and footage framed inside a hand-cut flower.",
+    "industry": [
+      "Film & TV",
+      "Entertainment"
+    ],
+    "style": [
+      "Bold Type",
+      "Parallax"
+    ]
+  },
+  "poseidon-international-site": {
+    "name": "Poseidon International",
+    "kind": "Redesign",
+    "blurb": "Maritime engineering since 2007: ship husbandry, dry docking and heavy lift. Excellence under pressure, told through a porthole that opens onto the sea.",
+    "industry": [
+      "Engineering"
+    ],
+    "style": [
+      "Video Hero",
+      "Scroll-Scrub Video",
+      "Parallax"
+    ]
+  },
+  "ascend-aesthetics-and-wellness": {
+    "name": "Ascend Aesthetics & Wellness",
+    "kind": "Redesign",
+    "blurb": "Injectables, microneedling, medical weight loss and hormone therapy in Little Rock. Airy neutrals, an oversized serif and a calm, confident tone.",
+    "industry": [
+      "Beauty",
+      "Healthcare"
+    ],
+    "style": [
+      "Editorial Type",
+      "Smooth Scroll"
+    ]
+  },
+  "marikaberoukas": {
+    "name": "Marika Beroukas",
+    "kind": "Redesign",
+    "blurb": "Creative director, content curator and brand builder in Los Angeles and Seattle. A giant name, a portrait and a smile that pops out of the type.",
+    "industry": [
+      "Creative Studio"
+    ],
+    "style": [
+      "Bold Type",
+      "Smooth Scroll",
+      "Parallax"
+    ]
+  },
+  "sterlingwilliams-runwaysite": {
+    "name": "Sterling Williams",
+    "kind": "Concept Experience",
+    "blurb": "Brand creation, web design and Ai-assisted content from Pasadena, by a former fashion model. Black and white, a runway spotlight and a walk down the catwalk.",
+    "industry": [
+      "Creative Studio",
+      "Fashion"
+    ],
+    "style": [
+      "Video Hero",
+      "Parallax"
+    ],
+    "hide": true
+  },
+  "nesting-la-rebuild": {
+    "name": "Nesting LA",
+    "kind": "Redesign",
+    "blurb": "Award-winning Berkshire Hathaway agents Debbie Edwards and Davina O'Donnell. Classic homes, italic serifs and an experience that moves you home.",
+    "industry": [
+      "Real Estate"
+    ],
+    "style": [
+      "Editorial Type",
+      "Parallax"
+    ]
+  },
+  "optica-vision-center": {
+    "name": "Optica Vision Center",
+    "kind": "Pitch",
+    "blurb": "Eye exams and glasses inside Northgate Market in Paramount. A pair of 3D frames turns a blur of color into perfect focus.",
+    "industry": [
+      "Healthcare",
+      "Local Services"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Interactive"
+    ]
+  },
+  "optica-2027": {
+    "name": "Optica",
+    "kind": "Pitch",
+    "blurb": "Eye exams, glasses and contacts with Dr. Terry Khraishi inside Northgate Market in Paramount. Clean, bilingual and easy to book.",
+    "industry": [
+      "Healthcare",
+      "Local Services"
+    ],
+    "style": [
+      "Editorial Type"
+    ],
+    "hide": true
+  },
+  "grinwell-dental": {
+    "name": "Grinwell Dental",
+    "kind": "Concept Brand",
+    "blurb": "A Los Angeles dentist with a sense of humor. Bubblegum pink and a 3D smile you can straighten, clean and whiten with one tap.",
+    "industry": [
+      "Healthcare",
+      "Local Services"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Interactive",
+      "Bold Type"
+    ]
+  },
+  "rapid-flow-plumbing": {
+    "name": "Rapid Flow Plumbing",
+    "kind": "Concept Brand",
+    "blurb": "A 24/7 Austin plumber that never looks boring. Electric blue, copper pipes in 3D and a pressure gauge that spins as you scroll.",
+    "industry": [
+      "Local Services"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Bold Type"
+    ]
+  },
+  "onedrop": {
+    "name": "One Drop",
+    "kind": "Concept Experience",
+    "blurb": "Follow one drop of water from a storm cloud to the sea, through five worlds drawn live in code. Scroll lets it fall.",
+    "industry": [
+      "Nonprofit",
+      "Education"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "Canvas Animation",
+      "Scroll Story"
+    ],
+    "feature": true
+  },
+  "craigarant2027": {
+    "name": "Craig Arant Design Build",
+    "kind": "Redesign",
+    "blurb": "Remodels, additions, ADUs and fine woodworking across the Bay Area since 2001. Architect's line drawings, olive and cream, from first sketch to final walkthrough.",
+    "industry": [
+      "Architecture",
+      "Real Estate"
+    ],
+    "style": [
+      "GSAP ScrollTrigger",
+      "Scroll-Scrub Video",
+      "Smooth Scroll"
+    ]
+  },
+  "iguana-python": {
+    "name": "Verdant: Green Tree Python",
+    "kind": "Concept Experience",
+    "blurb": "A cinematic, scroll-driven field guide to the green tree python. Jungle green, giant type and a snake that coils through the headline.",
+    "industry": [
+      "Education"
+    ],
+    "style": [
+      "Scroll Story",
+      "Bold Type",
+      "Parallax"
+    ],
+    "feature": true
+  },
+  "crazysiblingsvending": {
+    "name": "Crazy Siblings Vending",
+    "kind": "Redesign",
+    "blurb": "Family-owned vending in Rancho Mirage, run by a brother and sister. Sunny cream, a tappable snack machine and copy with a wink.",
+    "industry": [
+      "Local Services",
+      "Food & Drink"
+    ],
+    "style": [
+      "Bold Type",
+      "Interactive"
+    ]
+  },
+  "centurycityconcierge-redesign": {
+    "name": "Century City Concierge",
+    "kind": "Redesign",
+    "blurb": "Private nurses and caregivers across Los Angeles, from a Beverly Hills referral agency. Deep green, a golden-hour skyline and white-glove trust.",
+    "industry": [
+      "Healthcare",
+      "Local Services"
+    ],
+    "style": [
+      "Scroll-Scrub Video",
+      "Editorial Type"
+    ]
+  },
+  "learnwithsterling": {
+    "name": "Learn with Sterling",
+    "kind": "Concept",
+    "blurb": "A hands-on Ai design studio: build award-level websites, Ai video and automations with the tools the pros use. Learn. Create. Get paid.",
+    "industry": [
+      "Education",
+      "Tech"
+    ],
+    "style": [
+      "WebGL / 3D",
+      "GSAP ScrollTrigger",
+      "Smooth Scroll"
+    ]
+  },
+  "shelfmade": {
+    "name": "Shelfmade",
+    "kind": "Product Prototype",
+    "blurb": "A virtual product photo studio: studio-quality shots before your packaging exists. Try it live with Zest, a fictional blood orange soda.",
+    "industry": [
+      "Tech",
+      "Products"
+    ],
+    "style": [
+      "Interactive",
+      "Bold Type"
+    ]
+  },
+  "indigoreignfilms2": {
+    "name": "Indigo Reign Films",
+    "kind": "Redesign",
+    "blurb": "Multicultural stories for film, television, commercials, podcasts, games and music videos, from a Los Angeles production house. Indigo dusk and a reel up front.",
+    "industry": [
+      "Film & TV",
+      "Entertainment"
+    ],
+    "style": [
+      "Video Hero",
+      "Bold Type",
+      "Scroll-Scrub Video"
+    ]
+  },
+  "sterling-mints": {
+    "name": "Sterling Mints",
+    "kind": "Concept Brand",
+    "blurb": "Sugar-free mints: five flavors, fifty mints, one pocket-sized tin. Coral and gold, a tin that spins between flavors and add-to-bag in one tap.",
+    "industry": [
+      "Products",
+      "Food & Drink",
+      "E-commerce"
+    ],
+    "style": [
+      "Interactive",
+      "Bold Type"
+    ]
+  },
+  "headliner": {
+    "name": "Headliner",
+    "kind": "Product Prototype",
+    "blurb": "A website theme for musicians that opens like a music video. Songs, videos and shows in one scroll, with six styles to switch between live.",
+    "industry": [
+      "Music",
+      "Entertainment"
+    ],
+    "style": [
+      "Video Hero",
+      "Bold Type",
+      "Parallax"
+    ]
+  }
+}

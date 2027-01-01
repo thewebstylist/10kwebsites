@@ -1,0 +1,13 @@
+{
+  "note": "Folders that never appear in the showcase (private client work, tools, notices). A trailing * matches any folder starting with that text.",
+  "exclude": [
+    "clients",
+    "clientboard*",
+    "financials",
+    "money",
+    "moneytracker",
+    "organizer",
+    "showcase",
+    "mipiace*"
+  ]
+}

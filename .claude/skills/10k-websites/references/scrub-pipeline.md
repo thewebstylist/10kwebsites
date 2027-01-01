@@ -491,6 +491,7 @@ The engineering floor keeps the site from breaking. This bar keeps it from looki
 - `:focus-visible` styled in the accent. Touch targets at least 44px under `(pointer: coarse)`, added without changing layout: `@media (pointer:coarse){ .btn { min-height:44px; display:inline-flex; align-items:center; justify-content:center } }`. Never swap an element's display type without re-declaring its alignment; a bare `display:inline-flex` left-aligns button labels and shrinks full-width rows to their text.
 - Real `<title>`, meta description, `theme-color`, and an inline SVG favicon of the brand mark.
 - `og:image` and `og:url` need absolute URLs, which do not exist until deploy. Leave a clearly marked `<!-- DEPLOY STEP -->` comment and patch them with the live URL at deploy time (see `deploy.md`).
+- `assets/og.jpg` exists: the 1200×630 social card made by `scripts/og-card.mjs`, checked by eye (a real hero moment, not a blank intro frame).
 - Decorations never collide with content: absolutely positioned elements get reserved space and hide on short screens with a `max-height` media query.
 - Rows of text align on the baseline (`align-items: baseline`), not centered boxes.
 
